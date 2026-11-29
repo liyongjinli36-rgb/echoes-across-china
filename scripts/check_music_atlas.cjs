@@ -204,6 +204,55 @@ for (const [id,snapshot] of Object.entries(snapshots)) {
     if (/\p{Script=Han}/u.test(polity.title)) assert.ok(english.dict[polity.title],polity.title);
   }
 }
+for (const record of records) {
+  if (!record.relatedWorks) continue;
+  assert.ok(Array.isArray(record.relatedWorks) && record.relatedWorks.length > 0, `${record.id} relatedWorks`);
+  for (const targetId of record.relatedWorks) {
+    assert.notEqual(targetId, record.id, `${record.id} self relatedWork`);
+    assert.ok(records.some(candidate => candidate.id === targetId), `${record.id} missing relatedWork ${targetId}`);
+  }
+}
+
+const narrative = json('data/music/history-narrative.json');
+localized(narrative.pedagogicalNote, 'history-narrative pedagogicalNote');
+assert.ok(!/\p{Script=Han}/u.test(narrative.pedagogicalNote.en), 'narrative.pedagogicalNote.en has Han');
+assert.equal(narrative.phases.length, 5, 'Expected 5 developmental phases');
+const narrativePhaseEras = [];
+for (const phase of narrative.phases) {
+  for (const field of ['title','periodLabel','coreTheme','summary','continuityNote']) {
+    localized(phase[field], `phase ${phase.id} ${field}`);
+    assert.ok(!/\p{Script=Han}/u.test(phase[field].en), `phase ${phase.id} ${field}.en has Han`);
+  }
+  assert.ok(Array.isArray(phase.eraIds) && phase.eraIds.length > 0, `phase ${phase.id} eraIds`);
+  narrativePhaseEras.push(...phase.eraIds);
+  citations(phase);
+}
+assert.deepEqual(narrativePhaseEras, eras.map(era => era.id), 'Phases must partition all 19 eras in order');
+assert.deepEqual(Object.keys(narrative.periods), eras.map(era => era.id), 'Periods must key all 19 eras in order');
+const eventIds = new Set(events.map(event => event.id));
+for (const era of eras) {
+  const period = narrative.periods[era.id];
+  assert.equal(period.eraId, era.id);
+  const matchingPhase = narrative.phases.find(phase => phase.id === period.phaseId);
+  assert.ok(matchingPhase && matchingPhase.eraIds.includes(era.id), `${era.id} phaseId mismatch`);
+  for (const field of ['spanLabel','theme','summary','historicalContext','historicalDrivers','musicalTransformations','interpretation','reflectionQuestion']) {
+    localized(period[field], `period ${era.id} ${field}`);
+    assert.ok(!/\p{Script=Han}/u.test(period[field].en), `period ${era.id} ${field}.en has Han`);
+  }
+  assert.ok(Array.isArray(period.musicalEvidence) && period.musicalEvidence.length >= 2, `${era.id} musicalEvidence`);
+  for (const evidence of period.musicalEvidence) {
+    localized(evidence.label, `${era.id} evidence ${evidence.id} label`);
+    localized(evidence.note, `${era.id} evidence ${evidence.id} note`);
+    assert.ok(!/\p{Script=Han}/u.test(evidence.label.en), `${era.id} evidence ${evidence.id} label.en has Han`);
+    assert.ok(!/\p{Script=Han}/u.test(evidence.note.en), `${era.id} evidence ${evidence.id} note.en has Han`);
+    if (evidence.kind === 'record') assert.ok(core.some(r => r.id === evidence.id), `${era.id} missing record ${evidence.id}`);
+    else if (evidence.kind === 'historical') assert.ok(historical.some(r => r.id === evidence.id), `${era.id} missing hist ${evidence.id}`);
+    else if (evidence.kind === 'event') assert.ok(eventIds.has(evidence.id), `${era.id} missing event ${evidence.id}`);
+    else assert.fail(`Invalid evidence kind ${evidence.kind} in ${era.id}`);
+  }
+  citations({ id: `period:${era.id}`, sources: period.sources });
+}
+
 const { loadSources } = require('./build_atlas.js');
 const { doc,index } = loadSources();
 for (const [id,snapshot] of Object.entries(doc.snapshots)) {
@@ -212,4 +261,5 @@ for (const [id,snapshot] of Object.entries(doc.snapshots)) {
 assert.equal(Object.keys(snapshots).length,index.order.length);
 console.log(`${core.length} course records, ${historical.length} historical records, ${events.filter(event=>event.type !== 'heritage').length} timeline milestones and ${comparisons.length} regional comparisons.`);
 console.log(`${registry.registrations.length} registry entries, ${projects.size} project codes and ${eras.length} represented periods checked.`);
+console.log(`${narrative.phases.length} developmental phases and ${Object.keys(narrative.periods).length} period narratives verified.`);
 console.log('Snapshot IDs, translations, media references and geographic layer exclusions verified.');

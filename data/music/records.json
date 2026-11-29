@@ -156,8 +156,8 @@
       "en": "Voice, with accompaniment varying by setting and version"
     },
     "uncertainty": {
-      "zh": "起始年份未定，地图以选定地区的传承或活动为参照。",
-      "en": "The origin year is undetermined. The map uses an associated place of practice or activity."
+      "zh": "起始年份未定，地图以选定地区的传承或活动为参照。本条目前关联中国非遗网青浦田山歌纪录片页面，暂未内置独立嵌入式音频（待核补充）。",
+      "en": "The origin year is undetermined. The map uses an associated place of practice or activity. This card links to the China ICH documentary page for Qingpu field songs rather than an embedded standalone audio track."
     },
     "sources": [
       {
@@ -331,6 +331,11 @@
       }
     ],
     "confidence": "course-example",
+    "relatedWorks": [
+      "zhongshan-luo-yu-da",
+      "zhongshan-song-lang",
+      "hong-kong-ketu-qiuhen"
+    ],
     "region": "south"
   },
   {
@@ -388,7 +393,11 @@
       }
     ],
     "confidence": "course-example",
-    "region": "east-central"
+    "region": "east-central",
+    "relatedWorks": [
+      "lichuan-longchuan-diao",
+      "sangzhi-masang-dengtai"
+    ]
   },
   {
     "id": "dizi",
@@ -941,7 +950,12 @@
       }
     ],
     "confidence": "course-example",
-    "region": "south"
+    "region": "south",
+    "relatedWorks": [
+      "chaozhou-hanya-xishui",
+      "yuncheng-siduanjin",
+      "dengzhou-naoyuanxiao"
+    ]
   },
   {
     "id": "dragon-drum",
@@ -1112,7 +1126,10 @@
       }
     ],
     "confidence": "course-example",
-    "region": "east-central"
+    "region": "east-central",
+    "relatedWorks": [
+      "bainiao-chaofeng"
+    ]
   },
   {
     "id": "shifan-luogu",
@@ -1159,8 +1176,8 @@
       "en": "Drums, gongs, cymbals and others"
     },
     "uncertainty": {
-      "zh": "起始年份未定，地图以选定地区的传承或活动为参照。",
-      "en": "The origin year is undetermined. The map uses an associated place of practice or activity."
+      "zh": "起始年份未定，地图以选定地区的传承或活动为参照。站内暂未收录楚州十番锣鼓音视频录音（待核补充），建议先阅读织体分析并与山东鼓吹、绛州鼓乐条目对照。",
+      "en": "The origin year is undetermined. The map uses an associated place of practice or activity. No Chuzhou shifan luogu field recording is currently bundled in the atlas (pending verification/addition); compare the texture notes with other percussion traditions on the map."
     },
     "sources": [
       {
@@ -1245,7 +1262,10 @@
     ],
     "confidence": "documented-association",
     "listen": "https://lib.zgysyjy.org.cn/ting_detail/596857.html",
-    "region": "east-central"
+    "region": "east-central",
+    "relatedWorks": [
+      "jiangnan-zhonghua-liuban"
+    ]
   },
   {
     "id": "guangdong-music",
@@ -1308,7 +1328,14 @@
       }
     ],
     "confidence": "documented-association",
-    "region": "south"
+    "region": "south",
+    "relatedWorks": [
+      "panyu-yu-da-bajiao",
+      "shawan-sailong-duojin",
+      "zhuhai-hantianlei",
+      "zhongshan-pinghu-qiuyue",
+      "guangzhou-niao-tou-lin"
+    ]
   },
   {
     "id": "orchestra",
@@ -1371,7 +1398,12 @@
       }
     ],
     "confidence": "documented-association",
-    "region": "east-central"
+    "region": "east-central",
+    "relatedWorks": [
+      "shawan-sailong-duojin",
+      "zhuhai-hantianlei",
+      "bainiao-chaofeng"
+    ]
   },
   {
     "id": "kuaiban",
@@ -1777,7 +1809,11 @@
     ],
     "watch": "https://ich.unesco.org/en/RL/nanyin-00199?RL=00199",
     "confidence": "documented-association",
-    "region": "east-central"
+    "region": "east-central",
+    "relatedWorks": [
+      "bainiao-guichao",
+      "nanyin-meihuacao"
+    ]
   },
   {
     "id": "suzhou-pingtan",
@@ -1845,7 +1881,10 @@
       }
     ],
     "confidence": "documented-association",
-    "region": "east-central"
+    "region": "east-central",
+    "relatedWorks": [
+      "liumengmei-shihua"
+    ]
   },
   {
     "id": "kunqu",
@@ -1927,7 +1966,10 @@
       "zh": "汤显祖",
       "en": "Tang Xianzu"
     },
-    "region": "east-central"
+    "region": "east-central",
+    "relatedWorks": [
+      "mudanting-youyuan"
+    ]
   },
   {
     "id": "peking-opera",
@@ -2117,7 +2159,10 @@
     ],
     "watch": "https://music.si.edu/story/sync-ancient-chinese-bronze-bells-smithsonian",
     "confidence": "documented-association",
-    "region": "east-central"
+    "region": "east-central",
+    "relatedWorks": [
+      "suizhou-chu-shang"
+    ]
   },
   {
     "id": "liuhe-molihua",
@@ -2254,12 +2299,12 @@
       }
     },
     "period": {
-      "zh": "传统曲调，成曲年份待考。",
-      "en": "Traditional piece, date of formation undetermined."
+      "zh": "传统曲调，成曲年代待考；试听选自2025年10月20日中央音乐学院音乐会录影。",
+      "en": "Traditional repertory, formation date undetermined; excerpt from the 20 October 2025 concert recording at CCOM."
     },
     "description": {
-      "zh": "《中花六板》是江南丝竹代表曲目，地图标在太仓的江南丝竹传承地。试听采用与日内瓦高等音乐学院相关的丝竹合奏项目所发布的演出。",
-      "en": "Zhonghua Liuban is part of the core Jiangnan silk-and-bamboo repertoire. The map marks Taicang as a place of transmission. The listening version was published by the HEM Geneva silk-and-bamboo project."
+      "zh": "《中花六板》是江南丝竹核心曲目，地图标在太仓传承地。所选2025年10月20日“丝路青年音韵会”录影实含三段连奏：前段（02:50–06:00）为俞玲玲独奏刘德海版《浔阳夜月》，06:05起乐团齐奏进入《中花六板》与《行街》片段。",
+      "en": "Zhonghua Liuban is core Jiangnan silk-and-bamboo repertory, mapped at Taicang. The 20 October 2025 Silk Road Youth Concert recording actually presents three excerpts: solo pipa Xunyang Moonlit Night (02:50–06:00) precedes the full ensemble entry at 06:05 for Zhonghua Liuban and Xingjie."
     },
     "instruments": {
       "zh": "丝竹乐中的弦乐与竹管",
@@ -2279,27 +2324,27 @@
     },
     "media": {
       "type": "embed",
-      "source": "https://www.youtube.com/watch?v=J2WkQyzwSv4",
+      "source": "https://www.youtube.com/watch?v=J2WkQyzwSv4&t=365s",
       "performer": {
-        "zh": "日内瓦高等音乐学院相关项目的丝竹合奏团",
-        "en": "Silk and Bamboo Ensemble, HEM Geneva project"
+        "zh": "日内瓦高等音乐学院丝竹乐团（俞玲玲、顾文麒、Clément Zanni、Elena Haira、Angelo Chardonnet、Elodie Schneiter、Felix Bransbourg）",
+        "en": "HEM Geneva Silk and Bamboo Ensemble (Lingling Yu, Wenqi Gu, Clément Zanni, Elena Haira, Angelo Chardonnet, Elodie Schneiter, Felix Bransbourg)"
       },
-      "embed": "https://www.youtube-nocookie.com/embed/J2WkQyzwSv4?rel=0",
+      "embed": "https://www.youtube-nocookie.com/embed/J2WkQyzwSv4?rel=0&start=365",
       "title": {
-        "zh": "中花六板",
-        "en": "Zhonghua Liuban"
+        "zh": "中花六板（06:05丝竹合奏段）",
+        "en": "Zhonghua Liuban (ensemble entry 06:05)"
       },
       "credit": {
-        "zh": "丝竹合奏团发布。原页标题标明日内瓦高等音乐学院，录制日期待考。",
-        "en": "Published by the Silk and Bamboo Ensemble, identified with HEM Geneva in the source title. Recording date unconfirmed."
+        "zh": "日内瓦高等音乐学院丝竹乐团，2025年10月20日中央音乐学院“丝路青年音韵会”实况：俞玲玲（琵琶）、顾文麒（古筝）、Clément Zanni（笛子）、Elena Haira（二胡）、Angelo Chardonnet（箫）、Elodie Schneiter（古筝）、Felix Bransbourg（二胡）。",
+        "en": "HEM Geneva Silk and Bamboo Ensemble, 20 October 2025, CCOM Opera & Concert Hall: Lingling Yu (pipa), Wenqi Gu (guzheng), Clément Zanni (dizi), Elena Haira (erhu), Angelo Chardonnet (xiao), Elodie Schneiter (guzheng), Felix Bransbourg (erhu)."
       },
       "prompt": {
         "zh": "先哼一句最容易记住的旋律，再听：哪里有小音符绕着它转？",
         "en": "Hum the easiest part to remember. Where do extra notes curl around it?"
       },
       "excerpt": {
-        "zh": "原发布方的单曲版本，从开头听伴奏与主旋律如何加花。",
-        "en": "Standalone performance from the ensemble. Follow the melody and its ornaments from the opening."
+        "zh": "自06:05（365秒）丝竹合奏起奏播放，已跳过前段介绍及俞玲玲琵琶独奏《浔阳夜月》（02:50–06:00）。约08:36–08:56后转入《行街》片段，两曲精确切换秒数待核。",
+        "en": "Playback begins at 06:05 (365s) when the ensemble enters, skipping the intro and Lingling Yu’s solo Xunyang Moonlit Night (02:50–06:00). Around 08:36–08:56 the medley shifts toward Xingjie; the exact split second between the two ensemble excerpts remains pending verification."
       }
     },
     "category": "ensemble",
@@ -2310,16 +2355,16 @@
       "era": null
     },
     "uncertainty": {
-      "zh": "这首作品的创作年待考。上方年代说明分别记录地方传统与所选版本的已知时间。",
-      "en": "The composition date is undetermined. The period note identifies dated evidence about the tradition and the selected performance."
+      "zh": "本曲成曲年代待考。原视频无分章标记且含三首片段联奏；06:05（365秒）为合奏进入起点，《中花六板》与后段《行街》精确切换时间待核。",
+      "en": "Composition date undetermined. The unchaptered video presents three excerpts; 06:05 (365s) is the confirmed ensemble entry, while the exact timestamp separating Zhonghua Liuban from Xingjie remains pending verification."
     },
     "analysis": {
       "zh": "先哼一条较长的旋律线，再把快速的加花音放回这条线上。",
       "en": "Hum the main contour, then fit the quicker ornamental notes back around it."
     },
     "people": {
-      "zh": "日内瓦高等音乐学院相关项目的丝竹合奏团",
-      "en": "Silk and Bamboo Ensemble, HEM Geneva project"
+      "zh": "日内瓦高等音乐学院丝竹乐团（俞玲玲、顾文麒、Clément Zanni、Elena Haira、Angelo Chardonnet、Elodie Schneiter、Felix Bransbourg）",
+      "en": "HEM Geneva Silk and Bamboo Ensemble (Lingling Yu, Wenqi Gu, Clément Zanni, Elena Haira, Angelo Chardonnet, Elodie Schneiter, Felix Bransbourg)"
     },
     "sources": [
       {
@@ -3295,28 +3340,32 @@
     },
     "media": {
       "type": "embed",
-      "source": "https://www.youtube.com/watch?v=B7rDQZMqOoM&t=1291s",
+      "source": "https://www.youtube.com/watch?v=B7rDQZMqOoM&t=2040s",
       "performer": {
-        "zh": "叶圭安、魏美惠、赖红绫、陈家琦、卢盈妤",
+        "zh": "叶圭安、魏美慧、赖虹绫、陈家琦、卢盈妤",
         "en": "Ye Gui’an, Wei Meihui, Lai Hongling, Chen Jiaqi and Lu Yingyu"
       },
-      "embed": "https://www.youtube-nocookie.com/embed/B7rDQZMqOoM?rel=0&start=1291",
+      "embed": "https://www.youtube-nocookie.com/embed/B7rDQZMqOoM?rel=0&start=2040&end=3355",
       "title": {
         "zh": "梅花操",
         "en": "Plum Blossom Melody"
       },
       "credit": {
-        "zh": "叶圭安洞箫、魏美惠琵琶、赖红绫三弦、陈家琦二弦、卢盈妤拍板。台大演讲网发布。",
-        "en": "Xiao, Ye Gui’an; pipa, Wei Meihui; sanxian, Lai Hongling; erxian, Chen Jiaqi; clappers, Lu Yingyu. Published by NTU Speech."
+        "zh": "拍板／卢盈妤、琵琶／魏美慧、洞箫／叶圭安、三弦／赖虹绫、二弦／陈家琦。2016年5月5日台湾大学音乐学研究所二十周年音乐会实况，台大演讲网发布。",
+        "en": "Clappers, Lu Yingyu; pipa, Wei Meihui; dongxiao, Ye Gui’an; sanxian, Lai Hongling; erxian, Chen Jiaqi. Recorded live at NTU Graduate Institute of Musicology 20th-anniversary concert (5 May 2016); published by NTU Speech."
       },
       "prompt": {
         "zh": "请跟着旋律哼一小句：在哪儿会多停一拍，在哪儿又会接连走过几个音？",
         "en": "Hum a short phrase. Where does it linger on a note, and where do several notes follow in quick succession?"
       },
       "excerpt": {
-        "zh": "整场音乐会从21:31进入《梅花操》所在部分，留意首段缓慢的合奏。",
-        "en": "The concert recording opens at 21:31, for the Meihua Cao section. Follow the first slow ensemble passage."
-      }
+        "zh": "原片34:00–55:55（2040–3355秒，修正此前误指向《冬天寒》的21:31起点）。34:00起入第一乐章〈酿雪争春〉，约45:35入〈临风妍笑〉，55:55全曲终了谢幕。",
+        "en": "Concert video 34:00–55:55 (2040–3355s), correcting the earlier 21:31 timestamp that opened Dongtian Han. Chapter I (Niangxue Zhengchun) opens at 34:00, passes Chapter II (Linfeng Yanxiao) around 45:35, and concludes with bows at 55:55."
+      },
+      "originalRangeSeconds": [
+        2040,
+        3355
+      ]
     },
     "category": "ensemble",
     "time": {
@@ -3334,7 +3383,7 @@
       "en": "Hum the long and short notes of this instrumental line and compare its phrasing with A Hundred Birds Return to the Nest."
     },
     "people": {
-      "zh": "叶圭安、魏美惠、赖红绫、陈家琦、卢盈妤",
+      "zh": "叶圭安、魏美慧、赖虹绫、陈家琦、卢盈妤",
       "en": "Ye Gui’an, Wei Meihui, Lai Hongling, Chen Jiaqi and Lu Yingyu"
     },
     "sources": [
@@ -4726,10 +4775,14 @@
         "en": "Listen to the short notes just after the ensemble begins. How do they give way to a longer melodic phrase?"
       },
       "excerpt": {
-        "zh": "央视整集原页，第1项《雨打芭蕉》，听曲目起奏至结束。",
-        "en": "Full CCTV episode, item 1. Listen from the start of the piece to its end."
+        "zh": "央视原片 01:16–05:25（76–325秒），跳过片头并在第1曲《雨打芭蕉》演奏结束后自动截停（不连播后段其他曲目）。",
+        "en": "CCTV episode 01:16–05:25 (76–325s), skipping the opening intro and auto-stopping after item 1 (Rain on the Plantain Leaves) finishes."
       },
-      "cctv": "d661e9ea5319451a28cfb19ec6b4aa62"
+      "cctv": "d661e9ea5319451a28cfb19ec6b4aa62",
+      "originalRangeSeconds": [
+        76,
+        325
+      ]
     }
   },
   {

@@ -1,0 +1,2216 @@
+{
+  "schemaVersion": 1,
+  "pedagogicalNote": {
+    "zh": "以下五个音乐史发展阶段为教学性的主题框架，用来梳理不同时代社会制度、文化交流、传播媒介与表演场所如何重塑音乐实践，并非互不连通的断裂分期。多地民间歌谣、戏曲声腔、琴学文脉与宫廷或地方乐种常跨越多个朝代并存、流变与互渗；本图谱同时严格区分乐种形成年代、文献首见年代、谱本刊刻年代、具体作品创作年代、近代录音年代与非遗登录年代。",
+    "en": "The five developmental phases below serve as a pedagogical thematic framework highlighting how changing institutions, transregional exchange, media, and venues reshaped musical practice—rather than implying rigid chronological ruptures. Folk songs, opera vocal systems, literati qin lineages, and regional ensembles routinely overlap and adapt across dynasties. Throughout, this narrative distinguishes tradition formation, earliest textual attestation, score publication, composition date, selected recording or performance, and heritage inscription."
+  },
+  "phases": [
+    {
+      "id": "pre-qin",
+      "order": 1,
+      "title": {
+        "zh": "先秦：礼乐制度与社会秩序",
+        "en": "Pre-Qin: Ritual Music Systems and Social Order"
+      },
+      "periodLabel": {
+        "zh": "约公元前1000–前222年",
+        "en": "c. 1000–222 BCE"
+      },
+      "eraIds": [
+        "early",
+        "zhanguo"
+      ],
+      "coreTheme": {
+        "zh": "礼制分层、八音材料分类与青铜编钟律制构建的早期声学秩序",
+        "en": "Hierarchical ritual codification, Eight-Sound organology, and bronze bell-chime pitch order"
+      },
+      "summary": {
+        "zh": "周代以降至战国时期，音乐与宗法礼制、宇宙观念及阶层规范紧密相连。朝廷与诸侯不仅将八类材质乐器统合为‘八音’，更通过大型青铜编钟的铸造与律管推算建立起精密的音高与转调体系；地方诸侯墓葬与楚、巴蜀出土乐器亦显示出跨越中原与南方的礼乐交流。",
+        "en": "From the Zhou centuries through the Warring States, court and ancestral-temple music anchored cosmological harmony and political hierarchy. Specialists systematized instruments by material into the Eight Sounds (bayin), while monumental cast-bronze bell sets and mathematical tube calculations established multi-octave transposition lattices—both echoed and localized across Chu, Zeng, and Bashu courts."
+      },
+      "continuityNote": {
+        "zh": "西周礼乐实践与战国礼崩乐坏并行演进，《周礼》《礼记·乐记》等追述文本成型于战国至汉代；曾侯乙墓（约前433年）在年代上属于战国早期，在本图谱中置于先秦考古时段以便与早期青铜礼乐一并观照。",
+        "en": "Zhou ritual norms and Warring States transformations overlapped continuously, and classical treatises such as Zhouli and Liji (Yueji) attained received form from the Warring States into the Han. The Tomb of Marquis Yi of Zeng (c. 433 BCE) belongs chronologically to the early Warring States and is positioned in this atlas's Early China archaeological span alongside earlier Zhou bronze chimes."
+      },
+      "sources": [
+        {
+          "id": "course2",
+          "pages": "4–5"
+        },
+        {
+          "id": "course5",
+          "pages": "6–7"
+        },
+        {
+          "id": "primary-zhouli-bayin"
+        },
+        {
+          "id": "primary-liji-yueji"
+        },
+        {
+          "id": "zeng"
+        },
+        {
+          "id": "hist-lushi-dating"
+        }
+      ]
+    },
+    {
+      "id": "qin-tang",
+      "order": 2,
+      "title": {
+        "zh": "秦汉至唐：跨地域文化交流与音乐融合",
+        "en": "Qin–Han to Tang: Transregional Exchange and Musical Synthesis"
+      },
+      "periodLabel": {
+        "zh": "公元前221–公元906年",
+        "en": "221 BCE–906 CE"
+      },
+      "eraIds": [
+        "qin",
+        "xihan",
+        "donghan",
+        "sanguo",
+        "xijin",
+        "dongjin",
+        "nanbei",
+        "sui",
+        "tang"
+      ],
+      "coreTheme": {
+        "zh": "采诗乐府、文人琴学与丝路佛教胡汉乐舞的千年汇流",
+        "en": "Imperial Music Bureau collection, literati guqin individuation, and Silk Road Buddhist-Central Asian integration"
+      },
+      "summary": {
+        "zh": "大一统帝国与陆海交通网络彻底改写了中原礼乐独占的格局。秦汉延续官署乐制并设乐府采录民间歌辞，东汉庄园与市井兴起百戏及击鼓说唱；魏晋南北朝战乱迁徙则催生了独立自省的士人琴学、清商南迁与胡汉、佛教乐舞交融，最终经隋代七部九部整理，在唐代发展为宏阔开放的燕乐体系。",
+        "en": "Unified empires, frontier trade, and demographic upheavals broke early court exclusivity. Qin–Han state agencies formalized Music Bureau ballad gathering while Han reliefs and figurines record baixi variety entertainment and drum-accompanied storytelling. Wei–Jin migrations then nurtured autonomous literati guqin thought alongside Northern-Southern-Silk Road Buddhist exchange, leading via Sui court codification into cosmopolitan Tang Banquet Music (Yanyue)."
+      },
+      "continuityNote": {
+        "zh": "士人雅乐与民间相和歌、百戏并非此消彼长，而常在同一时期分化共存；如汉代采风诗调经魏晋发展为清商乐，再融入隋唐宫廷燕乐首部，同时文人古琴则不断提炼‘清微淡远’的个体美学。",
+        "en": "Court ritual, literati chamber practice, and popular spectacle never formed simple linear replacements: Han-derived Xianghe tunes matured into Qingshang music and entered the lead division of Sui–Tang court banquets, even as guqin players cultivated solitary inward aesthetics."
+      },
+      "sources": [
+        {
+          "id": "course1",
+          "pages": "15"
+        },
+        {
+          "id": "course2",
+          "pages": "5, 10"
+        },
+        {
+          "id": "course3",
+          "pages": "4"
+        },
+        {
+          "id": "course6",
+          "pages": "7"
+        },
+        {
+          "id": "primary-hanshu-liyue"
+        },
+        {
+          "id": "primary-suishu-yinyue"
+        },
+        {
+          "id": "primary-xintangshu-liyue"
+        }
+      ]
+    },
+    {
+      "id": "wudai-song-yuan",
+      "order": 3,
+      "title": {
+        "zh": "五代宋元：城市文化与表演艺术",
+        "en": "Five Dynasties, Song & Yuan: Urban Culture and Performing Arts"
+      },
+      "periodLabel": {
+        "zh": "公元907–1367年",
+        "en": "907–1367 CE"
+      },
+      "eraIds": [
+        "wudai",
+        "beisong",
+        "nansong",
+        "yuan"
+      ],
+      "coreTheme": {
+        "zh": "市民瓦舍勾栏兴起、词乐记谱成熟与南北戏曲体制成型",
+        "en": "Commercial urban entertainment precincts, notated literati ci songs, and formation of Nanxi and Zaju theatre"
+      },
+      "summary": {
+        "zh": "唐室倾覆后，宫廷乐人分散至五代十国政权与江南私第，并在敦煌保留了珍贵的十世纪琵琶记谱。宋元商品经济与城市扩张打破坊市宵禁，汴京与临安等都市出现常态化售票的瓦舍勾栏，使讲唱、小唱与南戏走向职业化；与此同时，姜夔等文人为词调附注工尺俗字谱，元代北方杂剧与散曲更将戏曲推向完整的剧诗与曲牌联套体制。",
+        "en": "After the Tang collapse, court ensembles dispersed to Five Dynasties regional kingdoms while tenth-century notation survived at Dunhuang. Urban commercialization in Song capitals lifted spatial curfews and created ticketed market precincts (washe goulan), professionalizing storytelling, balladry, and Southern drama (nanxi). Parallel currents saw Jiang Kui preserve notated ci lyrics and Yuan playwrights forge four-act zaju suites."
+      },
+      "continuityNote": {
+        "zh": "本阶段最显著的结构转向在于演出赞助者从皇室与门阀扩展至市民阶层，但文人听琴修身（如北宋传本《听琴图》）及北方金辽汉多族群乐舞（如宣化散乐图、侯马戏俑）亦在同一时空并行。",
+        "en": "Although sponsorship broadened from courts to commercial ticket-paying townsfolk, literati guqin self-cultivation and multi-ethnic Liao–Jin theatrical and sanyue traditions flourished concurrently across North and South."
+      },
+      "sources": [
+        {
+          "id": "course1",
+          "pages": "17"
+        },
+        {
+          "id": "course6",
+          "pages": "7"
+        },
+        {
+          "id": "course7",
+          "pages": "6, 13"
+        },
+        {
+          "id": "primary-dongjing-menghualu"
+        },
+        {
+          "id": "hist-han-xizai"
+        },
+        {
+          "id": "hist-jiang-kui-songs"
+        },
+        {
+          "id": "hist-yuan-zaju"
+        }
+      ]
+    },
+    {
+      "id": "ming-qing",
+      "order": 4,
+      "title": {
+        "zh": "明清：地域音乐与戏曲发展",
+        "en": "Ming & Qing: Regionalization of Music and Opera"
+      },
+      "periodLabel": {
+        "zh": "公元1368–1911年",
+        "en": "1368–1911 CE"
+      },
+      "eraIds": [
+        "ming",
+        "qing"
+      ],
+      "coreTheme": {
+        "zh": "刊刻琴谱与乐律突破、雅部昆曲精炼与方言地方戏曲、丝竹曲艺百花齐放",
+        "en": "Print qinpu scores and temperament theory, Kunqu refinement, and the efflorescence of regional operas, silk-and-bamboo ensembles, and quyi"
+      },
+      "summary": {
+        "zh": "明清手工业商业网络与印书业普及，使琴谱、琵琶谱和戏曲传奇剧目得以跨省定型并流传，朱载堉更于1584年写定十二平均律理论。戏曲舞台由明代昆山‘水磨腔’之精致文雅走向清代‘花雅之争’，徽班、秦腔、梆子与各地地方剧种汲取口语与高腔/板腔结构，催生京剧与各地大戏、花鼓、彩调；同时茶馆、会馆与行会推动江南丝竹、广东音乐早期器乐传统及评弹、大鼓等说唱繁荣。",
+        "en": "Expanding commercial print culture and merchant networks during the Ming and Qing standardized guqin and pipa scores, spurred Zhu Zaiyu's 1584 equal-temperament calculation, and enabled regional theatre proliferation. Kunqu perfected delicate qupai chamber-opera craft before Qing contests between refined Ya and vibrant regional Hua styles catalyzed Peking opera, bangzi, Qinqiang, and Sichuan/Yunnan/Hainan traditions alongside teahouse silk-and-bamboo ensembles and quyi storytelling."
+      },
+      "continuityNote": {
+        "zh": "明清大量民间合奏（如江南丝竹、广东音乐）及地方说唱往往经由数百年口传与近代整理才形成今天听到的典型编制，不可将曲目今貌简单等同于明清初创状态。",
+        "en": "Many silk-and-bamboo and regional narrative traditions documented as Ming or Qing formations continued evolving orally and canonized their familiar instrumentation only in the nineteenth and twentieth centuries."
+      },
+      "sources": [
+        {
+          "id": "course1",
+          "pages": "8, 17"
+        },
+        {
+          "id": "course5",
+          "pages": "7"
+        },
+        {
+          "id": "course6",
+          "pages": "7, 10–11, 14–16"
+        },
+        {
+          "id": "course7",
+          "pages": "6, 14"
+        },
+        {
+          "id": "primary-nanci-xulu"
+        },
+        {
+          "id": "hist-ming-qin-score"
+        },
+        {
+          "id": "hist-ming-zhu-pitch"
+        },
+        {
+          "id": "jingju"
+        }
+      ]
+    },
+    {
+      "id": "modern-contemporary",
+      "order": 5,
+      "title": {
+        "zh": "近现代：音乐记录、改编与全球传播",
+        "en": "Republican & Modern Era: Documentation, Adaptation, and Global Circulation"
+      },
+      "periodLabel": {
+        "zh": "1912年至今",
+        "en": "1912–Present"
+      },
+      "eraIds": [
+        "roc",
+        "prc"
+      ],
+      "coreTheme": {
+        "zh": "近代音乐教育与记谱定型、现代民族管弦乐建制、田野录音抢救与非遗全球对话",
+        "en": "Conservatory education and print/disc circulation, the modern Chinese orchestra, field recording preservation, and global heritage dialogue"
+      },
+      "summary": {
+        "zh": "二十世纪以来，现代音乐学院建立、五线谱与简谱普及、唱片广播兴起，使传统音乐首次获得系统记音与跨地域大众传媒传播。民国时期广东音乐、刘天华式器乐独奏革新及大同乐会等乐团探索奠定了现代国乐规模，延安新歌剧与梅兰芳海外巡演则重构舞台与跨文化对话；1950年代起阿炳《二泉映月》及新疆木卡姆等大批民间与少数民族音乐获录音抢救，2000年代以降更在非遗名录保护与跨界舞台中连接传统与当代世界。",
+        "en": "From 1912 onward, conservatory pedagogy, cipher/staff notation, phonographs, and radio transformed how music was taught, fixed, and circulated. Republican Guangdong instrumentalists, pioneer soloists, Datong orchestral experiments, Mei Lanfang's 1930 international tour, and new folk operas reshaped public listening. After 1949, wire/tape fieldwork preserved Abing's erhu recordings and Xinjiang Muqam epics, modern orchestras expanded concert craft, Voyager carried guqin abroad, and 21st-century ICH initiatives link preservation with global contemporary staging."
+      },
+      "continuityNote": {
+        "zh": "民国与当代曲卡中大量标记的是印刷刊谱时间、首次改编或1950年后采录与舞台演出年份；它们常反映古老口传母题在现代录音工业、学院教学及非遗申报语境下的再创作与定格。",
+        "en": "Dates displayed across Republican and Modern entries largely identify printed editions, premieres, 1950s–present field recordings, or staged broadcasts through which long-standing oral melodies entered modern sound archives."
+      },
+      "sources": [
+        {
+          "id": "course1",
+          "pages": "18–19"
+        },
+        {
+          "id": "course2",
+          "pages": "6, 12–13"
+        },
+        {
+          "id": "course3",
+          "pages": "4"
+        },
+        {
+          "id": "course5",
+          "pages": "26–28"
+        },
+        {
+          "id": "course6",
+          "pages": "7, 9, 12, 17"
+        },
+        {
+          "id": "course7",
+          "pages": "6"
+        },
+        {
+          "id": "hist-shcm-founding"
+        },
+        {
+          "id": "abing"
+        },
+        {
+          "id": "nasa"
+        },
+        {
+          "id": "ich-guqin"
+        }
+      ]
+    }
+  ],
+  "periods": {
+    "early": {
+      "eraId": "early",
+      "phaseId": "pre-qin",
+      "spanLabel": {
+        "zh": "约公元前1000–前404年",
+        "en": "c. 1000–404 BCE"
+      },
+      "theme": {
+        "zh": "礼乐等级制度与‘八音’材质分类共同构筑最早的系统化乐器与声律秩序。",
+        "en": "Ritual-political hierarchy and Eight-Sound (bayin) material taxonomy established China's earliest codified musical order."
+      },
+      "summary": {
+        "zh": "西周至春秋诸侯宗庙与朝聘礼仪需要宏大、秩序井然的仪典音响，促使青铜铸钟与玉石琢磬成为政权合法性的核心乐器，并归纳为金、石、土、革、丝、木、匏、竹‘八音’体系；约前433年曾侯乙墓更以65件双音编钟展现高超音律实绩。",
+        "en": "Zhou-period ancestral rituals and interstate diplomacy demanded monumental, orderly sound, making bronze bell sets and stone chimes markers of ritual legitimacy. Craftsmen and music masters organized ensembles across the Eight Sounds (metal, stone, earth, skin, silk, wood, gourd, bamboo), culminating archaeologically in Marquis Yi of Zeng's dual-tone bell rack (c. 433 BCE)."
+      },
+      "historicalContext": {
+        "zh": "西周宗法分封制度将祭祀、燕飨、射礼等邦国活动与音乐等级紧绑，随后经传世儒家礼书《周礼·春官》《礼记·乐记》整理追记为‘声音之道与政通’；同时蜀地金沙石磬等遗存说明西南与中原皆存在礼仪石制乐器传统。",
+        "en": "Zhou aristocratic lineage order tied ancestral sacrifice, banquets, and archery rites to ranked musical ensembles—later systematized in received Confucian ritual texts such as Zhouli and Liji (Yueji). Archaeologically, Chengdu's Jinsha stone chimes demonstrate parallel ritual lithophone traditions beyond the Central Plains."
+      },
+      "historicalDrivers": {
+        "zh": "邦国宗庙礼制标准化、高水平失蜡法/分范青铜冶铸工艺，以及由乐官体系（如文献追记之‘大师’）承担的律管校准与乐工训练。",
+        "en": "Standardization of state and ancestral ritual protocols, advanced piece-mold and lost-wax bronze metallurgy, and hereditary court music offices entrusted with pitch calibration."
+      },
+      "musicalTransformations": {
+        "zh": "形成按共鸣材料划分的‘八音’乐器学体系；发展出扁圆形合瓦状青铜钟，敲击正鼓与侧鼓部位可发出相隔三度左右的两音（‘一钟双音’）；多层钟架支撑十二律与可旋宫转调的多声部合奏潜力。",
+        "en": "Codification of instruments by material into Eight Sounds; almond-section bronze bells designed with two distinct strike zones yielding two pitches (typically a third apart); multi-tiered racks supporting twelve-pitch lattices and transposition across pentatonic/heptatonic modes."
+      },
+      "interpretation": {
+        "zh": "青铜编钟与石磬的材质、悬架高度和音高序列本身即是社会秩序与宇宙和谐的物化，其音响与当代1978年仿制演奏《楚商》之间隔着逾两千年的断代与当代音乐会再创作。",
+        "en": "Bronze chimes and lithophones materialized cosmic and hierarchical order in audible form; any listening today—such as the 1978 modern staged composition Chu Shang on replicated chimes—distinguishes ancient hardware from contemporary musical imagination."
+      },
+      "reflectionQuestion": {
+        "zh": "如果仅依据出土青铜编钟的音高铭文与敲击位置，我们能准确复原前433年当时的节奏与乐师演奏习惯吗？哪些元素可被客观实测，哪些只能推测？",
+        "en": "Given surviving bronze bells and pitch inscriptions from c. 433 BCE, which musical parameters can scholars measure objectively, and which aspects of rhythm or performance practice remain unrecoverable?"
+      },
+      "musicalEvidence": [
+        {
+          "id": "zhou-pitch",
+          "kind": "historical",
+          "label": {
+            "zh": "周代青铜钟与礼乐",
+            "en": "Zhou bronze bells and ritual music"
+          },
+          "note": {
+            "zh": "中原礼仪青铜乐器物证（约前1000年）",
+            "en": "North China bronze ritual bell evidence (c. 1000 BCE)"
+          }
+        },
+        {
+          "id": "early-chengdu-jinsha-stone-chimes",
+          "kind": "historical",
+          "label": {
+            "zh": "金沙遗址石磬",
+            "en": "Jinsha site stone chimes"
+          },
+          "note": {
+            "zh": "蜀地早期礼仪石质乐器物证（约前1000年）",
+            "en": "Early Southwest lithophone evidence (c. 1000 BCE)"
+          }
+        },
+        {
+          "id": "zeng-bells",
+          "kind": "record",
+          "label": {
+            "zh": "曾侯乙编钟（前433年）",
+            "en": "Bells of Marquis Yi of Zeng (433 BCE)"
+          },
+          "note": {
+            "zh": "战国早期墓葬65件编钟与双音结构",
+            "en": "65-bell early Warring States tomb set"
+          }
+        },
+        {
+          "id": "suizhou-chu-shang",
+          "kind": "record",
+          "label": {
+            "zh": "试听对照：现代编钟《楚商》（1978）",
+            "en": "Listening comparison: modern Chu Shang (1978)"
+          },
+          "note": {
+            "zh": "现代复制编钟当代创作，非先秦原曲",
+            "en": "Modern composition for replicated chimes, not ancient score"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "course2",
+          "pages": "4–5"
+        },
+        {
+          "id": "course5",
+          "pages": "6–7"
+        },
+        {
+          "id": "primary-zhouli-bayin"
+        },
+        {
+          "id": "primary-liji-yueji"
+        },
+        {
+          "id": "zeng"
+        },
+        {
+          "id": "hist-zhou-pitch"
+        },
+        {
+          "id": "hist-jinsha-chimes"
+        },
+        {
+          "id": "b-suizhou-chu-shang-1"
+        }
+      ]
+    },
+    "zhanguo": {
+      "eraId": "zhanguo",
+      "phaseId": "pre-qin",
+      "spanLabel": {
+        "zh": "公元前403–前222年",
+        "en": "403–222 BCE"
+      },
+      "theme": {
+        "zh": "列国竞逐促使音律计算精细化、丝竹楚声兴起并呈现强烈地域化。",
+        "en": "Warring States competition sharpened pitch mathematics, elevated expressive southern string-and-wind idioms, and localized bronze acoustics."
+      },
+      "summary": {
+        "zh": "战国诸侯割据推动各地宫廷形成风格鲜明的区域音响：楚地漆木瑟、筑等弦乐与巫风歌咏蓬勃发展，巴蜀铸造王纹青铜钲与地方甬钟；与此同时，思想家开始把音律体系数学化与宇宙论化，在前239年《吕氏春秋》中记述三分损益相生法。",
+        "en": "As states vied for prestige, regional courts fostered distinct sonic worlds—from Chu lacquered se-zithers and winds to Bashu tiger/royal-motif bronze chimes and zheng percussion. Late Warring States thinkers formalized acoustic ratios politically and cosmologically, culminating in the 239 BCE Lüshi Chunqiu's triple-division pitch calculation."
+      },
+      "historicalContext": {
+        "zh": "分封礼乐权威松动（‘礼崩乐坏’）并未减少音乐投入，反而使楚、秦、巴蜀等诸侯及新兴士大夫阶层竞相赞助更具感官表现力的地方新声（‘郑卫之音’与楚声），至公元前239年秦相吕不韦编纂《吕氏春秋》更将音律与季候、治政体系合并。",
+        "en": "Weakening central Zhou hegemony sparked intensified court patronage of regional sounds—Chu styles and new secular tunes—among competing states, while Qin's Lüshi Chunqiu (239 BCE) integrated acoustic ratios into seasonal statecraft."
+      },
+      "historicalDrivers": {
+        "zh": "列国宫廷文化竞争、江南与巴蜀地方金属暨漆木工艺崛起、以及儒道法等诸子百家围绕音律本质与教化功能的理论辩难。",
+        "en": "Interstate patronage competition, sophisticated regional lacquer-woodworking and bronze casting in Chu and Bashu, and philosophical debates over music's ethical and mathematical foundations."
+      },
+      "musicalTransformations": {
+        "zh": "音乐重心逐渐从大型祭祀钟磬向多弦漆瑟、竽笙、鼓乐等富于抒情表现的合奏形式拓展；律学方面完成‘三分损益法’推算十二律相生序列之文字定型（另注：曾侯乙双音钟律实证早于传世文献数十年，已见前一时段）。",
+        "en": "Shift in expressive focus from monolithic ritual chimes toward versatile silk-stringed se-zithers, mouth organs, and regional percussion; textual codification of the cycle-of-fifths pitch generation system (complementing the slightly earlier c. 433 BCE Zeng chime evidence)."
+      },
+      "interpretation": {
+        "zh": "战国证明中国音律思想与区域风格的多源并起：同一时期的北方咸阳理性律数与南方楚巴神秘漆彩、虎纹钲器并行发展，为秦汉一统前的多元文化底色提供了声学注脚。",
+        "en": "Warring States evidence reveals polycentric musical foundations—northern mathematical statecraft coexisting with vibrant Chu and Bashu ritual-secular textures prior to Qin unification."
+      },
+      "reflectionQuestion": {
+        "zh": "比较咸阳《吕氏春秋》律学论述与湖北楚墓、四川涪陵铜钲：北方文本理论与南方出土器物各自揭示了音乐史的哪一面？",
+        "en": "Comparing Xianyang's Lüshi Chunqiu pitch treatises with Chu tomb instruments and Fuling bronze zheng, what distinct facets of musical life do texts versus regional artifacts capture?"
+      },
+      "musicalEvidence": [
+        {
+          "id": "chu-art",
+          "kind": "historical",
+          "label": {
+            "zh": "楚地出土文物中的礼乐",
+            "en": "Ritual music in Chu artifacts"
+          },
+          "note": {
+            "zh": "长江中游漆木与青铜礼乐器体系",
+            "en": "Middle Yangtze lacquer and bronze musical finds"
+          }
+        },
+        {
+          "id": "warring-states-maoxian-bell",
+          "kind": "historical",
+          "label": {
+            "zh": "茂县牟托墓蝉纹青铜甬钟",
+            "en": "Maoxian Mutuo cicada-pattern bell"
+          },
+          "note": {
+            "zh": "川西高原与中原钟制交汇证物",
+            "en": "Western Sichuan upland bronze bell convergence"
+          }
+        },
+        {
+          "id": "warring-states-fuling-bronze-zheng",
+          "kind": "historical",
+          "label": {
+            "zh": "重庆涪陵小田溪王纹钲",
+            "en": "Fuling Xiaotianxi bronze zheng"
+          },
+          "note": {
+            "zh": "巴蜀贵族军礼敲击乐器",
+            "en": "Bashu ritual-martial percussion artifact"
+          }
+        },
+        {
+          "id": "warring-xianyang-lushi-chunqiu",
+          "kind": "historical",
+          "label": {
+            "zh": "咸阳《吕氏春秋》音律文献（前239年）",
+            "en": "Lüshi Chunqiu music treatises (239 BCE)"
+          },
+          "note": {
+            "zh": "传世文本定型三分损益律制",
+            "en": "Received treatise codifying twelve-pitch generation"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "primary-liji-yueji"
+        },
+        {
+          "id": "hist-chu-art"
+        },
+        {
+          "id": "hist-bashu-exhibit"
+        },
+        {
+          "id": "hist-lushi-dating"
+        }
+      ]
+    },
+    "qin": {
+      "eraId": "qin",
+      "phaseId": "qin-tang",
+      "spanLabel": {
+        "zh": "公元前221–前203年",
+        "en": "221–203 BCE"
+      },
+      "theme": {
+        "zh": "秦朝政治一统在统一度量与承续乐官机构之余，亦留存宫廷百戏娱乐的考古实体。",
+        "en": "Qin imperial centralization standardized administrative institutions and maintained court Music Bureau structures alongside bodily acrobatic spectacle."
+      },
+      "summary": {
+        "zh": "秦灭六国建立中央集权帝国，在废除诸侯割据礼仪的同时并非音乐空白期：一方面据后来《汉书·礼乐志》追述，‘自秦已置乐府’并设标准音律度量；另一方面秦始皇陵陪葬坑出土的‘百戏俑’证明杂技、音乐与体态表演已在帝国宫廷娱乐中占据实质地位。",
+        "en": "Imperial Qin dismantled rival feudal courts while consolidating centralized administration. Contrary to simplistic narratives of pure cultural rupture, later Hanshu records note that Qin had already established a Music Bureau (Yuefu), while terracotta acrobat figures from Emperor Qinshihuang's Mausoleum confirm the concrete presence of court baixi physical and musical entertainment."
+      },
+      "historicalContext": {
+        "zh": "公元前221年大一统帝国建立后，秦朝迁徙六国富豪与乐工聚居关中，统一文字、车轨及包括律管在内的度量衡体系；由于秦祚短促（前221–前207年），传世乐谱几无存留，研究依赖考古发掘与汉代追记史书。",
+        "en": "Following unification in 221 BCE, Qin relocated regional elites and artisans to Guanzhong and standardized weights, script, and pitch pipes. Because the dynasty lasted barely fifteen years, historical interpretation relies on excavated tomb complexes and retrospective Han chronicles."
+      },
+      "historicalDrivers": {
+        "zh": "中央集权官僚体制整合、各国乐工匠役汇聚都城咸阳，以及帝国宫廷仪仗、禁苑表演所需的观赏性艺能资源。",
+        "en": "Imperial bureaucratic consolidation, concentration of artisans from formerly independent states in Xianyang, and court appetite for large-scale entertainment."
+      },
+      "musicalTransformations": {
+        "zh": "六国地方钟磬乐制向皇室独占集中；作为汉官制前身的‘乐府’官署设置；以身体技巧、声鼓引导与宫廷百戏为主的表演娱乐体裁与传统宗庙雅乐形成并立雏形。",
+        "en": "Centralization of ritual sound under the emperor alongside emerging institutional management (early Yuefu); bodily variety spectacles (baixi) taking recognizable sculptural form beside ancestral court music."
+      },
+      "interpretation": {
+        "zh": "十五年短祚中的‘秦陵百戏俑’揭示：音乐史的制度转折往往兼有断裂与延绵——朝廷虽重构官署与度量，但杂技乐舞百戏正从秦代悄悄渡向两汉之盛。",
+        "en": "Excavated Qin Mausoleum performers demonstrate institutional continuity beneath political upheaval: centralized governance coexisted with court variety traditions that directly fed Han baixi flourishing."
+      },
+      "reflectionQuestion": {
+        "zh": "当某朝存世仅有十五年且缺乏传世乐谱时，考古陶俑与晚出正史（如《汉书》）各自应当如何权衡其史料效力？",
+        "en": "When an empire lasts only fifteen years and leaves no notated scores, how should historians weigh contemporary tomb sculpture against retrospective dynastic histories like the Hanshu?"
+      },
+      "musicalEvidence": [
+        {
+          "id": "qin-performers",
+          "kind": "historical",
+          "label": {
+            "zh": "秦陵百戏俑",
+            "en": "Qin Mausoleum acrobat performers"
+          },
+          "note": {
+            "zh": "约前221年关中帝国宫廷百戏杂技群像物证",
+            "en": "Imperial Guanzhong tomb figures of variety entertainers"
+          }
+        },
+        {
+          "id": "warring-xianyang-lushi-chunqiu",
+          "kind": "historical",
+          "label": {
+            "zh": "对照参照：战国末秦都《吕氏春秋》音律文献",
+            "en": "Comparison: Late-Qin Lüshi Chunqiu treatise (239 BCE)"
+          },
+          "note": {
+            "zh": "展示秦一统前夕咸阳的律学总结基础",
+            "en": "Illuminates Guanzhong pitch scholarship just before unification"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "primary-hanshu-liyue"
+        },
+        {
+          "id": "hist-qin-performers"
+        },
+        {
+          "id": "hist-lushi-dating"
+        }
+      ]
+    },
+    "xihan": {
+      "eraId": "xihan",
+      "phaseId": "qin-tang",
+      "spanLabel": {
+        "zh": "公元前202–公元24年",
+        "en": "202 BCE–24 CE"
+      },
+      "theme": {
+        "zh": "西汉扩设‘乐府’广采四方歌辞并整编胡汉鼓吹，在南越与齐鲁大墓并呈南北器乐合流。",
+        "en": "Western Han expanded the Music Bureau (Yuefu) to collect regional ballads while southern and eastern royal tombs reveal Han–Yue bronze synthesis."
+      },
+      "summary": {
+        "zh": "汉武帝立‘乐府’并命李延年协律、司马相如等作辞，大规模采录赵、代、秦、楚民间歌谣配乐演唱，奠定汉魏六朝‘乐府诗/相和歌’双轨传统。与此同时，考古所见山东洛庄汉墓与广州南越王墓既保有编钟编磬礼器，南越更熔铸汉式编钟与越式铜句鑃，实证大一统下区域文化之并存与融合。",
+        "en": "Under Emperor Wu, the expanded Music Bureau collected vernacular songs from Zhao, Dai, Qin, and Chu and harmonized frontier wind-and-percussion winds with court poetry. Simultaneously, royal burials at Luozhuang (Shandong) and Nanyue (Guangzhou) document both enduring chime-bell prestige and regional fusion—where Nanyue combined northern Han bells with southern Yue bronze goujiao."
+      },
+      "historicalContext": {
+        "zh": "西汉经文景积蓄至武帝朝版图扩展至河西与岭南，朝廷既需重塑天子郊祀雅乐以立威仪，也通过张骞凿空与边疆驻防接触到西域、西南及百越乐舞与管弦品种。",
+        "en": "By Emperor Wu's reign, Han expansion across the Hexi Corridor and Lingnan brought imperial authorities into sustained contact with Inner Asian, southwestern, and coastal Yue musical cultures, demanding state rituals alongside frontier military and banquet music."
+      },
+      "historicalDrivers": {
+        "zh": "国家级音乐机构‘乐府’体制化运作（采风夜诵、制谱协律）、帝国疆域扩充带来的边疆军乐输入，以及诸侯王室厚葬风气对宫廷乐舞的微缩保存。",
+        "en": "Institutionalization of the state Music Bureau (collecting regional lyrics and standardizing arrangements), frontier expansion introducing military wind bands, and aristocratic tomb provisioning."
+      },
+      "musicalTransformations": {
+        "zh": "地方口传民间歌辞首次系统进入国家机构并与弦管合伴（孕育‘丝竹更相和，执节者歌’之相和歌）；‘横吹’、‘鼓吹’军乐器制进入朝野；岭南形成结合中原编钟与百越地方青铜打击乐器的双轨编制。",
+        "en": "Vernacular oral ballads formally archived and paired with strings, winds, and clapper-led accompaniment (embryonic Xianghe ge); adoption of frontier wind-and-percussion bands (guchui/hengchui); synthesis of Zhou-Han bell sets with regional bronze goujiao in Lingnan."
+      },
+      "interpretation": {
+        "zh": "西汉乐府的真正历史意义，在于架通‘民间地方口唱’与‘中央文人记辞整乐’的双向通道，使民歌成为推动中国古典诗歌与器乐形式更新的核心引擎。",
+        "en": "The lasting contribution of Western Han Yuefu lay in linking regional vernacular song with centralized musical arrangement—making folk song a primary engine for later Chinese poetic and ensemble forms."
+      },
+      "reflectionQuestion": {
+        "zh": "广州南越王墓同时随葬中原形制青铜编钟与越文化铜句鑃，这如何印证‘大一统朝代下的多元并存’而非简单文化替代？",
+        "en": "What does the pairing of Central Plains bronze bells with southern Yue bronze goujiao in the Nanyue royal tomb reveal about cultural synthesis versus replacement?"
+      },
+      "musicalEvidence": [
+        {
+          "id": "han-dancers",
+          "kind": "historical",
+          "label": {
+            "zh": "汉代乐舞明器",
+            "en": "Han musical and dance tomb figurines"
+          },
+          "note": {
+            "zh": "长袖舞容与伴奏群像体现世俗雅宴审美",
+            "en": "Sleeve-dance posture and court accompaniment sculpture"
+          }
+        },
+        {
+          "id": "han-luozhuang-music",
+          "kind": "historical",
+          "label": {
+            "zh": "洛庄汉墓编钟与编磬（约前190年）",
+            "en": "Luozhuang Han tomb bells and chimes (c. 190 BCE)"
+          },
+          "note": {
+            "zh": "齐鲁诸侯王国沿袭先秦礼乐重器实证",
+            "en": "Eastern royal survival of bronze and stone chime systems"
+          }
+        },
+        {
+          "id": "han-nanyue-bronze-instruments",
+          "kind": "historical",
+          "label": {
+            "zh": "南越王墓铜句鑃与编钟（约前125年）",
+            "en": "Nanyue tomb bronze goujiao and bells (c. 125 BCE)"
+          },
+          "note": {
+            "zh": "岭南汉越双系打击乐并用关键例证",
+            "en": "Key southern Han–Yue bronze percussion synthesis"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "course3",
+          "pages": "4"
+        },
+        {
+          "id": "primary-hanshu-liyue"
+        },
+        {
+          "id": "hist-han-dancers"
+        },
+        {
+          "id": "hist-nanyue-music"
+        },
+        {
+          "id": "hist-nanyue-comparison"
+        }
+      ]
+    },
+    "donghan": {
+      "eraId": "donghan",
+      "phaseId": "qin-tang",
+      "spanLabel": {
+        "zh": "公元25–219年",
+        "en": "25–219 CE"
+      },
+      "theme": {
+        "zh": "东汉豪强庄园与城市市集繁盛，推动乐舞百戏视觉化并定格早期击鼓说唱艺术形象。",
+        "en": "Eastern Han estates and vibrant towns fueled elaborate baixi spectacle and preserved China's iconic drum-accompanying storyteller figure."
+      },
+      "summary": {
+        "zh": "东汉时期虽于建武初裁减部分官乐仪制，但豪族大墓画像石与陪葬陶俑却展现出空前生动的世俗表演世界：山东沂南与陕北绥德画像石刻画了建鼓、盘鼓舞、杂技与乐队合奏同场献艺的‘乐舞百戏’，成都东汉击鼓说唱俑则以腋夹扁鼓、张口言笑之态保存了说唱艺术史上最负盛名的早期视觉实证。",
+        "en": "While court institutions shifted, Eastern Han stone tomb reliefs and terracotta figures reveal a vibrant world of estate and market entertainment. Stone carvings from Yinan (Shandong) and Suide (Shaanxi) depict musicians accompanying platter dances and acrobatics (baixi), while Chengdu's smiling drum-beating ceramic storyteller provides the iconic visual prototype of Chinese narrative singing."
+      },
+      "historicalContext": {
+        "zh": "东汉地方大姓庄园经济雄厚，厚葬画像石文化在山东、苏北、陕北、巴蜀蓬勃兴起，墓主生前宴饮迎宾场景被大量刻入石室与陶塑群像，记录下官方礼书往往忽略的民间与庄园演艺生态。",
+        "en": "Prosperous regional gentry estates and widespread carved-stone funerary art across Shandong, northern Shaanxi, and Sichuan visually documented banquets, marketplace acrobatics, and popular performers omitted from solemn court treatises."
+      },
+      "historicalDrivers": {
+        "zh": "地方庄园经济实力提升、都市瓦市原型里的百戏聚合，以及厚葬石刻画像与写实雕塑技艺的高度成熟。",
+        "en": "Regional gentry patronage, convergence of acrobatic and musical troupes in estates and towns, and mature narrative relief carving and ceramic modeling."
+      },
+      "musicalTransformations": {
+        "zh": "鼓乐（建鼓、盘鼓、扁鼓）成为驱动舞蹈节奏与戏曲性叙事的主导拍节核心；声乐、器乐伴奏与散文韵白、肢体滑稽在‘百戏’和早期说唱表演中高度融合；乐舞演出空间明显走向宴厅、庭院与公共广场。",
+        "en": "Drums (jiangu, pan-drums, hand drums) moved center stage to pace acrobatic dance and spoken-sung delivery; vocal storytelling, rhythmic punctuation, and comic mime merged within courtyard and estate venues."
+      },
+      "interpretation": {
+        "zh": "从东汉击鼓说唱俑到今日快板、大鼓等曲艺，其具体唱腔已无从听闻，但‘拍节器物配合说讲表态’的表演机制已在此刻留下跨越两千年的身体证据。",
+        "en": "Although Eastern Han vocal melodies themselves are unrecorded, Chengdu's ceramic drummer proves that the structural pairing of percussive rhythm with comic-narrative speech was already vividly established."
+      },
+      "reflectionQuestion": {
+        "zh": "对比东汉击鼓说唱俑的‘单人扁鼓说唱’与沂南画像石的多乐器百戏场景，东汉演出场域发生了怎样的分化？",
+        "en": "Comparing Chengdu's solo drum storyteller with Yinan's crowded baixi orchestra relief, how did Eastern Han entertainment differentiate intimate solo performance from ensemble spectacle?"
+      },
+      "musicalEvidence": [
+        {
+          "id": "han-story-drum",
+          "kind": "historical",
+          "label": {
+            "zh": "东汉击鼓说唱俑",
+            "en": "Eastern Han ceramic storyteller with drum"
+          },
+          "note": {
+            "zh": "成都出土说唱艺人与扁鼓拍节最著名视觉实证",
+            "en": "Iconic Sichuan visual evidence of drum-paced storytelling"
+          }
+        },
+        {
+          "id": "han-yinan-performance-relief",
+          "kind": "historical",
+          "label": {
+            "zh": "沂南汉画像石上的乐舞百戏",
+            "en": "Yinan Han relief of music, dance and baixi"
+          },
+          "note": {
+            "zh": "庄园宴乐中舞鼓杂技同场编制实录",
+            "en": "Estate banquet relief showing band and acrobatics"
+          }
+        },
+        {
+          "id": "donghan-suide-drum-dance",
+          "kind": "historical",
+          "label": {
+            "zh": "绥德东汉盘鼓舞画像石",
+            "en": "Suide Eastern Han pan-drum dance relief"
+          },
+          "note": {
+            "zh": "陕北汉画像中鼓舞与杂技节奏融合",
+            "en": "Northern Shaanxi relief of drum-driven dance"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "course7",
+          "pages": "6"
+        },
+        {
+          "id": "hist-han-story-drum"
+        },
+        {
+          "id": "hist-yinan-relief"
+        },
+        {
+          "id": "hist-suide-drum-dance"
+        }
+      ]
+    },
+    "sanguo": {
+      "eraId": "sanguo",
+      "phaseId": "qin-tang",
+      "spanLabel": {
+        "zh": "公元220–279年",
+        "en": "220–279 CE"
+      },
+      "theme": {
+        "zh": "乱世士人自觉激发文人‘用乐府旧题抒新志’的创作传统与独立琴学美学。",
+        "en": "Dynastic division spurred personalized Yuefu poetry-song composition alongside autonomous literati guqin aesthetics."
+      },
+      "summary": {
+        "zh": "汉末至三国征战频仍、名教崩解，知识阶层开始把音乐从纯粹的邦国教化中抽离出来表达个体生命感怀。一方面曹操父子等沿用汉乐府曲牌旧调填新辞以合丝竹咏叹（如《短歌行》系乐府平调曲）；另一方面以嵇康为代表的玄学名士著《琴赋》《声无哀乐论》，既把古琴奉为士人修身精神载体，又打破儒家‘声音必定绑定特定悲喜政治’的传统预设。",
+        "en": "In an era of fragmentation and crisis, elite writers transformed inherited forms into vehicles of personal reflection. The Cao court set new verse to established Han Xianghe/Yuefu tune titles such as Duan Ge Xing, while Wei scholar Ji Kang elevated the guqin in his Rhapsody on the Qin (Qin Fu) and argued in Sound Has Neither Sorrow nor Joy that music's beauty exists independently of moralized emotional prescriptions."
+      },
+      "historicalContext": {
+        "zh": "东汉倾覆与三国鼎立瓦解了统一的帝国礼乐场域，魏晋清谈与玄学兴盛促使士大夫在建功焦虑、避世全身与自然之道间寻求个人精神安顿。",
+        "en": "Imperial collapse and Three Kingdoms warfare eroded unified ritual prestige, nurturing Xuanxue philosophy and intense elite reflection on mortality, political withdrawal, and personal cultivation."
+      },
+      "historicalDrivers": {
+        "zh": "文人阶层自我意识觉醒、汉乐府歌辞文本脱离早期官署向诗坛转化，以及玄学名士围绕‘声—心—自然’关系的哲理思辨。",
+        "en": "Heightened literati self-expression, literary adaptation of Yuefu melodic frameworks by poets, and Xuanxue philosophical debate on sound and inward cultivation."
+      },
+      "musicalTransformations": {
+        "zh": "形成文人依汉代相和歌旧调另填新诗、可咏可弦歌的双栖体裁（汉魏乐府）；古琴音乐从礼乐合奏中进一步凸显为静室独奏、重在指法细腻变化（吟猱绰注之早期文人化萌发）与精神沉思的高雅独奏艺术。",
+        "en": "Maturation of literati Yuefu verse written to preexisting melody models; elevation of the solo guqin from ensemble instrument into an introspective art of nuanced timbre, personal cultivation, and literary rhapsody."
+      },
+      "interpretation": {
+        "zh": "三国是‘中国文人音乐观’彻底自觉的关键坐标：音乐此后长期保持礼乐国家仪典之外的私人诗性空间，古琴亦成为士人‘琴棋书画’首艺的理念先声。",
+        "en": "The Three Kingdoms crystallized the autonomous literati musical ideal—establishing a private poetic realm for song and solo qin contemplation distinct from state ceremonial utility."
+      },
+      "reflectionQuestion": {
+        "zh": "曹操《短歌行》借用乐府旧题入乐宴歌，嵇康则于《声无哀乐论》强调音乐本无固定悲喜，这两种看似相反的态度如何共同丰富了文人音乐观？",
+        "en": "How did Cao Cao's banquet use of Yuefu song models and Ji Kang's decoupling of musical acoustics from fixed emotions together expand Chinese musical aesthetics?"
+      },
+      "musicalEvidence": [
+        {
+          "id": "cao-short-song",
+          "kind": "historical",
+          "label": {
+            "zh": "汉魏之际的乐府 · 《短歌行》",
+            "en": "Cao Cao's Duan Ge Xing in the Yuefu tradition"
+          },
+          "note": {
+            "zh": "借乐府平调旧题咏叹时代与招贤胸臆",
+            "en": "Literati poem composed to an existing Yuefu tune frame"
+          }
+        },
+        {
+          "id": "sanguo-ji-kang-qin-fu",
+          "kind": "historical",
+          "label": {
+            "zh": "嵇康《琴赋》与曹魏琴学",
+            "en": "Ji Kang's Rhapsody on the Qin and Cao-Wei qin thought"
+          },
+          "note": {
+            "zh": "确立古琴高洁品格与文人审美话语",
+            "en": "Foundational treatise defining solo qin aesthetics"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "course2",
+          "pages": "5"
+        },
+        {
+          "id": "course5",
+          "pages": "7"
+        },
+        {
+          "id": "hist-cao-short-song"
+        },
+        {
+          "id": "hist-ji-kang"
+        },
+        {
+          "id": "hist-ji-kang-qin"
+        }
+      ]
+    },
+    "xijin": {
+      "eraId": "xijin",
+      "phaseId": "qin-tang",
+      "spanLabel": {
+        "zh": "公元280–316年",
+        "en": "280–316 CE"
+      },
+      "theme": {
+        "zh": "西晋统一重建国家笛律实验，而河西走廊墓葬壁画与巴蜀陶俑记录边地琴风与市井音响。",
+        "en": "Western Jin revived state pipe-tuning theory while Dunhuang tomb murals and Sichuan figurines show enduring frontier qin culture and local variety."
+      },
+      "summary": {
+        "zh": "西晋短暂重整帝国秩序，朝廷围绕汉魏旧律失准展开实证校订：荀勖（约274年泰始年间定律，载于后世《晋书·律历志》）结合晋初出土古尺与十二管笛实践，提出消除笛管端面修正误差的‘荀勖笛律’（泰始笛律）。同期的河西敦煌佛爷庙湾 M37 墓照墙留下罕见的‘伯牙弹琴—钟子期听琴’画像，印证古琴‘知音’雅意已随中原衣冠流布至西北边镇；成都成汉陶吹哨俑则提醒我们西南市井与地方风习另成一脉。",
+        "en": "Briefly reunifying the realm, Western Jin scholars tackled pitch drift in imperial ritual ensembles: Xun Xu's 274 CE bronze di-flute system (recorded in the later Jinshu) corrected empirical end-correction errors across twelve flutes. Along the northwestern frontier, a Dunhuang Foyemiaowan tomb brick mural of Boya playing the qin confirms that literati ideal of deep sympathetic listening ('knowing the tone') had reached the Hexi Corridor, while Chengdu whistling figures capture lively southwestern popular sound."
+      },
+      "historicalContext": {
+        "zh": "公元280年晋灭东吴短暂一统天下，王室迫切需要恢复可信的朝廷雅乐律准以示正统；然而仅仅三十余年后‘永嘉之乱’爆发，使河西敦煌等相对稳定的军镇反倒保存了晋初文化缩影。",
+        "en": "Following Jin's 280 CE reunification, restoring standard imperial tuning became urgent state symbolism; yet rapid internal strife meant distant frontier garrisons like Dunhuang and peripheral regimes preserved vital visual evidence."
+      },
+      "historicalDrivers": {
+        "zh": "帝国重建雅乐统一度量与律管校准的政治需要、考古古尺实物对律学的介入，以及士人迁任边郡携带汉魏琴学典故的地理扩散。",
+        "en": "State demand for uniform ritual pitch calibrated against newly unearthed Han measures, alongside bureaucratic posting of elites carrying qin lore along the northwestern corridor."
+      },
+      "musicalTransformations": {
+        "zh": "管乐器音律从纯依理想算式演进到考量实际管径管口修正的实验声学（荀勖笛律，对笛孔间距及‘角音’调性实践产生重要理论价值）；边地丧葬图像中，‘弹琴—听琴知音’替代单纯大宴乐舞，象征士人身份认同。",
+        "en": "Experimental acoustics moved beyond abstract ratios to account for flute bore-diameter and acoustic end-correction (Xun Xu's pipe laws); in frontier visual art, intimate 'playing and listening' pairings emblemized elite identity."
+      },
+      "interpretation": {
+        "zh": "荀勖定律、敦煌弹琴壁画与成都吹哨俑恰如三面透镜，说明即使王朝仅维系三十余载，中央经世律学、边镇知音意象与西南地方娱乐仍在同一时间切片中交错。",
+        "en": "State acoustics, Dunhuang's qin mural, and Sichuan whistling figures show how imperial pitch science, frontier literati memory, and vernacular sound overlapped across brief Western Jin unity."
+      },
+      "reflectionQuestion": {
+        "zh": "敦煌佛爷庙湾墓壁画远在甘肃边镇却描绘‘弹琴与听琴’雅典，它说明西晋时期的音乐文化传播主要靠什么载体实现？",
+        "en": "Why does a tomb mural in far-western Dunhuang depict the Central Plains legend of qin listening ('knowing the tone')—what social carriers transmitted this musical ideal?"
+      },
+      "musicalEvidence": [
+        {
+          "id": "jin-xunxu",
+          "kind": "historical",
+          "label": {
+            "zh": "荀勖定律与西晋宫廷",
+            "en": "Xun Xu's pitch-pipes and Western Jin court"
+          },
+          "note": {
+            "zh": "泰始十年（274年）笛律声学实践与《晋书》记载",
+            "en": "274 CE bronze flute tuning system documented in Jinshu"
+          }
+        },
+        {
+          "id": "dunhuang-foyemiaowan-qin",
+          "kind": "historical",
+          "label": {
+            "zh": "敦煌佛爷庙湾 M37 弹琴与听琴画像",
+            "en": "Dunhuang Foyemiaowan qin-playing mural"
+          },
+          "note": {
+            "zh": "西晋河西走廊墓葬保存的中原知音文化图景",
+            "en": "Hexi Corridor mural preserving literati qin lore"
+          }
+        },
+        {
+          "id": "xijin-chengdu-chenghan-whistle",
+          "kind": "historical",
+          "label": {
+            "zh": "成都成汉墓陶吹哨俑（约312年）",
+            "en": "Chenghan ceramic whistling figurine (c. 312 CE)"
+          },
+          "note": {
+            "zh": "展现巴蜀独立割据政权中的民间音响生活",
+            "en": "Southwest everyday vocal-whistling terracotta artifact"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "hist-jin-xunxu"
+        },
+        {
+          "id": "hist-foyemiaowan-qin-p94"
+        },
+        {
+          "id": "hist-foyemiaowan-qin-p95"
+        },
+        {
+          "id": "hist-chenghan-whistle"
+        }
+      ]
+    },
+    "dongjin": {
+      "eraId": "dongjin",
+      "phaseId": "qin-tang",
+      "spanLabel": {
+        "zh": "公元317–419年",
+        "en": "317–419 CE"
+      },
+      "theme": {
+        "zh": "永嘉南渡与北方十六国割据引发中国音乐地理版图的重大南北重构与族群互渗。",
+        "en": "Mass southern migration and Sixteen Kingdoms rule restructured China's musical map across northern and Yangtze zones."
+      },
+      "summary": {
+        "zh": "永嘉之乱后衣冠南渡建康，将北方汉魏相和歌与旧曲带入江南吴楚，与江南民歌‘吴声歌曲’相融孕育出清商乐传统；文献中东晋名将桓伊为王徽之奏笛‘三调’的佳话，正成为后世江南笛、琴记忆的重要母题。与此同时，关中十六国坐乐俑则呈现出北方多族群政权兼收胡汉坐奏乐制的实态，而常璩《华阳国志》也为西南巴地古歌留下了珍贵地方文字。",
+        "en": "Northern elites fleeing south after 317 CE transplanted Han-Wei Xianghe traditions to Nanjing, blending them with Jiangnan Wu songs to form the Qingshang style, remembered later in stories of Eastern Jin general Huan Yi playing three flute airs for Wang Huizhi. Meanwhile, Guanzhong Sixteen Kingdoms seated musicians and Chang Qu's Huayang Guo Zhi show parallel northern multi-ethnic ensembles and southwestern song documentation."
+      },
+      "historicalContext": {
+        "zh": "317年东晋偏安江左与北方‘十六国’并立打破了中原单一都城对音乐生态的主导，士人南迁建康形成新雅乐圈，而关中、凉州（河西）成为连接西域与中亚声乐器物的前沿枢纽。",
+        "en": "Partition between Eastern Jin south of the Yangtze and the Sixteen Kingdoms across the North decentralized music culture into multiple competing hubs—Jiankang in Jiangnan, Guanzhong, Liangzhou, and Sichuan."
+      },
+      "historicalDrivers": {
+        "zh": "大规模人口南迁与江南地方方言民歌接触、北方各少数民族政权对西域及凉州音乐资源的吸纳，以及方志学者对地方歌谣风习的自觉记录。",
+        "en": "Elite and popular southward migration contacting Wu-region vernacular song, northern frontier polities absorbing Western Regions ensembles, and regional gazetteer writing."
+      },
+      "musicalTransformations": {
+        "zh": "江南形成以清婉抒情、多用竹笛与弦乐见长的清商乐体系（并衍生后世托名桓伊之《梅花三弄》等曲调记忆）；北方坐部演奏组合开始吸收西域胡笛、琵琶与细腰鼓类元素；西南巴蜀地方歌谣传统获史志专门著录。",
+        "en": "Emergence of lyrical southern Qingshang music pairing northern Xianghe heritage with expressive Yangtze tunes and flute prestige; early assimilation of Central Asian winds, lutes, and waisted drums in Guanzhong ensembles; regional southwestern songs recorded in gazetteer prose."
+      },
+      "interpretation": {
+        "zh": "东晋十六国的战乱分裂反而造就了汉以后最具创造力的一次音乐‘大迁徙’——南迁促成江南文雅词乐基调，北境十六国则为凉州西凉乐暨隋唐胡乐融合埋下伏笔。",
+        "en": "Rather than mere decline, fourth-century upheaval sparked China's great musical migration: seeding both refined Yangtze lyricism and the northern Central Asian fusions that transformed Sui–Tang music."
+      },
+      "reflectionQuestion": {
+        "zh": "桓伊奏笛见于后人编纂的《晋书》与《太平御览》，而关中坐乐俑来自当代考古发掘——两类不同时代成型的证据如何互补还原4世纪南北音乐图景？",
+        "en": "Huan Yi's flute story survives in later Tang/Song compilations, whereas Guanzhong seated musicians come straight from fourth-century tombs. How do these contrasting sources complement each other?"
+      },
+      "musicalEvidence": [
+        {
+          "id": "huan-yi-flute",
+          "kind": "historical",
+          "label": {
+            "zh": "东晋桓伊与笛乐记忆",
+            "en": "Eastern Jin Huan Yi and flute memory"
+          },
+          "note": {
+            "zh": "江东名士独奏笛曲典故与清商江南风雅记忆",
+            "en": "Jiangnan literary flute anecdote preserved in later histories"
+          }
+        },
+        {
+          "id": "dongjin-guanzhong-seated-musicians",
+          "kind": "historical",
+          "label": {
+            "zh": "关中十六国坐乐俑",
+            "en": "Guanzhong Sixteen Kingdoms seated musicians"
+          },
+          "note": {
+            "zh": "北方多族群混居政权之室内坐奏乐队物证",
+            "en": "Northern multi-ethnic seated chamber ensemble sculpture"
+          }
+        },
+        {
+          "id": "dongjin-huayang-records-music",
+          "kind": "historical",
+          "label": {
+            "zh": "常璩《华阳国志》记巴地歌舞",
+            "en": "Huayang Guo Zhi records of Bashu singing"
+          },
+          "note": {
+            "zh": "东晋西南地方志保存巴人歌谣与迎神乐舞记述",
+            "en": "Fourth-century gazetteer preserving southwest regional song"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "hist-huan-yi-flute"
+        },
+        {
+          "id": "hist-guanzhong-musicians"
+        },
+        {
+          "id": "hist-huayang-text"
+        },
+        {
+          "id": "hist-huayang-study"
+        }
+      ]
+    },
+    "nanbei": {
+      "eraId": "nanbei",
+      "phaseId": "qin-tang",
+      "spanLabel": {
+        "zh": "公元420–580年",
+        "en": "420–580 CE"
+      },
+      "theme": {
+        "zh": "南北朝佛教石窟寺庙文化与草原丝路网络，把西域曲项琵琶、箜篌与骑马鼓吹全面织入中国音乐系统。",
+        "en": "Buddhist temple patronage, caravan networks, and steppe rule wove curved-neck pipas, harps, and mounted wind-percussion deeply into Chinese musical life."
+      },
+      "summary": {
+        "zh": "南北朝是外来乐器、佛寺梵呗与本土士族清商琴乐深层杂交的黄金期。北方鲜卑王朝既保留‘骑马鼓吹’（北魏骑马乐俑）仪仗威仪，又经丝绸之路吸纳龟兹与西凉乐舞；南方南京《竹林七贤与荣启期》砖画重申名士琴、阮传统，而成都万佛寺南朝石刻伎乐雕像则鲜活保留了佛寺庄严乐队中箜篌、细腰鼓与管弦共鸣的视觉瞬间。",
+        "en": "Across northern steppe courts and southern river valleys, Buddhism and Silk Road commerce drove unprecedented instrumental synthesis. Northern Wei riders carried mounted wind-and-percussion banners while assimilating Kucha and Liangzhou styles; in the South, Nanjing's Seven Sages tomb bricks celebrated literati qin and ruan mastery, while Chengdu's Wanfosi Buddhist stone carvings preserved vivid ensembles combining harps, pipes, and waisted drums."
+      },
+      "historicalContext": {
+        "zh": "北朝拓跋鲜卑建国定都平城、洛阳并推行汉化与佛教供养，南朝宋齐梁陈则承续江东士族文艺传统并与海陆佛法僧侣往来频繁，佛教造像碑、石窟伎乐飞天遍及大江南北。",
+        "en": "Northern Wei consolidated North China while championing Buddhist art and caravan trade, as Southern Dynasties in Jiankang and Chengdu sustained aristocratic poetry alongside flourishing Buddhist monastic sculpture."
+      },
+      "historicalDrivers": {
+        "zh": "佛教造像供养与梵呗声腔本土化普及、丝绸之路东端龟兹与西凉乐人持续输入，以及南北王朝重整仪仗军乐与礼乐正统的竞逐。",
+        "en": "Monastic Buddhist liturgy and sculptural patronage, continuous eastward travel of Kuchan and Liangzhou musicians, and Northern–Southern court competition for musical prestige."
+      },
+      "musicalTransformations": {
+        "zh": "曲项琵琶、竖箜篌、筚篥、羯鼓等西域管弦打击乐器普遍进入中原与巴蜀乐队编制；佛教‘转读’‘梵呗’促成汉字声调与长腔旋律规律的深化探索；传统阮咸与古琴形制趋于规范定型。",
+        "en": "Widespread adoption of bent-neck four-stringed pipa, vertical harp (konghou), bili double-reed, and hourglass drums; Buddhist chanting stimulated tonal reflection on Chinese syllable pitch; qin and ruan profiles solidified in literati hands."
+      },
+      "interpretation": {
+        "zh": "南北朝‘杂交’并非文化迷失：北方的马上军乐与西域乐调、南方的万佛寺佛教伎乐与七贤琴韵，共同预备了隋唐能够包举九部、十部伎的制度与音响库。",
+        "en": "Fifth- and sixth-century hybridity assembled the exact toolkit—mounted wind-drums, Central Asian lutes/harps, and tonal-prosodic sensitivity—later codified in Sui and Tang courts."
+      },
+      "reflectionQuestion": {
+        "zh": "观察成都万佛寺南朝石刻伎乐与南京西善桥竹林七贤砖画：佛寺庄严乐队与名士林间独奏分别体现了哪些乐器选择与美学取向？",
+        "en": "Comparing Chengdu's Wanfosi Buddhist carvings with Nanjing's Seven Sages brick reliefs, how do instrument choices signal sacred-cosmopolitan versus private-literati values?"
+      },
+      "musicalEvidence": [
+        {
+          "id": "wei-mounted",
+          "kind": "historical",
+          "label": {
+            "zh": "北魏骑马乐俑",
+            "en": "Northern Wei mounted musicians"
+          },
+          "note": {
+            "zh": "草原仪仗传统与鼓吹军乐视觉结合",
+            "en": "Steppe-Han mounted wind and drum band sculpture"
+          }
+        },
+        {
+          "id": "seven-sages",
+          "kind": "historical",
+          "label": {
+            "zh": "竹林七贤与荣启期砖画",
+            "en": "Seven Sages and Rong Qiqi tomb bricks"
+          },
+          "note": {
+            "zh": "南朝南京士人弹琴鼓阮的经典造型",
+            "en": "Southern Dynasties Nanjing idealization of qin and ruan"
+          }
+        },
+        {
+          "id": "nanbei-chengdu-wanfosi-musicians",
+          "kind": "historical",
+          "label": {
+            "zh": "成都万佛寺南朝伎乐石刻（约502年）",
+            "en": "Chengdu Wanfosi Buddhist musician carvings (c. 502 CE)"
+          },
+          "note": {
+            "zh": "呈现江南及巴蜀佛教石雕中多元管弦",
+            "en": "Buddhist sculptural ensemble uniting indigenous and imported instruments"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "course1",
+          "pages": "15"
+        },
+        {
+          "id": "course2",
+          "pages": "5"
+        },
+        {
+          "id": "hist-wei-mounted"
+        },
+        {
+          "id": "hist-seven-sages"
+        },
+        {
+          "id": "hist-wanfosi-study"
+        }
+      ]
+    },
+    "sui": {
+      "eraId": "sui",
+      "phaseId": "qin-tang",
+      "spanLabel": {
+        "zh": "公元581–617年",
+        "en": "581–617 CE"
+      },
+      "theme": {
+        "zh": "隋朝结束百年分裂并首次以国家法典将清商、西凉、龟兹等整编为七部、九部宫廷乐制。",
+        "en": "Sui reunification codified centuries of Han–Central Asian convergence into official Seven- and Nine-Division court music."
+      },
+      "summary": {
+        "zh": "隋朝再建大一统帝国，承接北齐、北周及南朝陈留下的庞大音乐遗产，由开皇‘七部乐’到大业年间扩定为‘九部乐’（据唐初编纂之《隋书·音乐志》所载，含清乐、西凉、龟兹、天竺、康国、疏勒、安国、高丽与礼毕伎）。安阳张盛墓等出土青釉伎乐俑及传世持鼓、弹筝女乐俑群，正直观映照胡汉管弦并列坐奏的隋代风貌。",
+        "en": "Reuniting North and South, the Sui court inherited Northern Zhou, Qi, and Southern Chen orchestras and organized them by imperial decree first into Seven Divisions and under Emperor Yang into Nine Musical Divisions (recorded in the early-Tang Book of Sui: Qingle, Xiliang, Kucha, India, Sogdian states, Kashgar, Koguryo, and Libi). Anyang celadon tomb ensembles alongside drum and zither figurines corroborate this blended orchestral layout."
+      },
+      "historicalContext": {
+        "zh": "589年隋灭陈结束东晋以来近三百年的政治分治，万国来朝与长安大兴城营建急需兼顾华夏清乐传统与西域及东亚诸国色彩的国家宴乐典章。",
+        "en": "Sui's conquest of Southern Chen in 589 ended nearly three centuries of division; imperial diplomatic banquets at Chang'an called for an encyclopedic court repertory encompassing both Chinese Qingle and Eurasian music."
+      },
+      "historicalDrivers": {
+        "zh": "跨区域政权重新归并汇流、长安与洛阳对外使节燕飨需要，以及宫廷专职乐署（太常寺清商署与外蕃乐舞）的统筹分类。",
+        "en": "Merging of previously separate northern and southern court troupes, imperial banquet diplomacy in Chang'an and Luoyang, and administrative categorization under the Court of Imperial Sacrifices."
+      },
+      "musicalTransformations": {
+        "zh": "建立多源分部并举的宮廷‘多部伎’大纲（清乐列首体现文化主体，西凉与龟兹伎实据审美主导）；各乐部在舞姿、服饰、领奏主器（如曲项琵琶配筚篥、横笛配筑筝）上形成清晰标准配置。",
+        "en": "Creation of categorized multi-national court divisions (placing Chinese Qingle first while Xiliang and Kuchan styles wielded huge melodic sway); standardization of distinct regional instrumentations combining bent-neck pipa, bili, zheng, and percussion."
+      },
+      "interpretation": {
+        "zh": "隋代虽仅三十七载，却是中国音乐史关键的‘系统汇编站’：若无开皇大业定下九部蓝图，便无盛唐十部伎与梨园百花齐放的直接制度台阶。",
+        "en": "Brief though Sui rule was, its Nine Divisions built the essential institutional bridge transforming fractured Six Dynasties fusion into Tang imperial Banquet Music."
+      },
+      "reflectionQuestion": {
+        "zh": "安阳隋墓青釉伎乐俑把中原排箫、竖鼓与西域曲项琵琶放在同一组坐奏序列中，这能怎样辅助印证《隋书》所记的多部乐结构？",
+        "en": "How do Anyang's celadon tomb figurines—placing Chinese panpipes alongside Central Asian bent-neck pipas—physically illuminate the court divisions described in the Book of Sui?"
+      },
+      "musicalEvidence": [
+        {
+          "id": "sui-anyang-celadon-musicians",
+          "kind": "historical",
+          "label": {
+            "zh": "安阳隋墓青釉伎乐俑",
+            "en": "Anyang Sui celadon ensemble figurines"
+          },
+          "note": {
+            "zh": "张盛墓（595年）成组乐舞佣呈现胡汉兼备乐队",
+            "en": "595 CE Zhang Sheng tomb group displaying mixed instrumentation"
+          }
+        },
+        {
+          "id": "sui-drum",
+          "kind": "historical",
+          "label": {
+            "zh": "隋代持鼓女乐俑",
+            "en": "Sui female drum musician figurine"
+          },
+          "note": {
+            "zh": "直观保留宫廷或高门女乐节拍执器形态",
+            "en": "Court female percussionist figure from Sui material culture"
+          }
+        },
+        {
+          "id": "sui-zither",
+          "kind": "historical",
+          "label": {
+            "zh": "隋代弹筝女乐俑",
+            "en": "Sui female stringed-zither figurine"
+          },
+          "note": {
+            "zh": "证明弹弦丝竹依然居隋代女乐核心席位",
+            "en": "Demonstrates ongoing prominence of plucked zither within ensembles"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "course6",
+          "pages": "7"
+        },
+        {
+          "id": "primary-suishu-yinyue"
+        },
+        {
+          "id": "hist-anyang-sui-celadon"
+        },
+        {
+          "id": "hist-sui-drum"
+        },
+        {
+          "id": "hist-sui-zither"
+        }
+      ]
+    },
+    "tang": {
+      "eraId": "tang",
+      "phaseId": "qin-tang",
+      "spanLabel": {
+        "zh": "公元618–906年",
+        "en": "618–906 CE"
+      },
+      "theme": {
+        "zh": "丝绸之路与盛唐宫廷把燕乐、多部乐舞、梨园法曲与琵琶技艺推向古典高峰。",
+        "en": "Silk Road openness and imperial patronage carried Tang Banquet Music (Yanyue), multi-part suites (daqu), the Pear Garden, and the pipa to unprecedented splendour."
+      },
+      "summary": {
+        "zh": "盛唐长安成为欧亚声响交会中心：太常增设‘十部伎’继而分化堂上精致‘坐部伎’与堂下宏大‘立部伎’，唐玄宗更于禁苑置‘梨园’亲授法曲（见载《新唐书·礼乐志》）；南诏进献乐舞（公元800年）与唐三彩骆驼载乐俑生动写照跨亚贸易网络中的跨文化狂欢。在此背景下，横抱拨弹之琵琶成为燕乐主将，大型综合‘大曲’结构亦趋完备——不过现代音乐会上竖抱演奏之《十面埋伏》则属于晚出清近代文武大曲谱本流传，不可与唐时琵琶音响混同。",
+        "en": "Cosmopolitan Chang'an fused Central, South, and East Asian repertoires: early Ten Divisions gave way to Standing and Seated court ensembles, while Emperor Xuanzong coached elite Pear Garden musicians in refined faqu. Artifacts like Tang sancai camel-borne ensembles and records of the 800 CE Nanzhao embassy exemplify Silk Road vibrancy, while horizontal plectrum-plucked pipa stood central to Yanyue suites (distinct from the modern vertical concert pipa audible today in recordings such as Ambush from Ten Sides)."
+      },
+      "historicalContext": {
+        "zh": "盛唐国力兴盛、教坊与太常机构林立，使诗、歌、舞与西域二十八调理论系统深度接合；蜀地雷氏斫琴（如传世唐琴‘九霄环佩’）亦证明雅琴名器在盛世交响外并行臻妙。",
+        "en": "Peace, imperial academies (Jiaofang, Pear Garden), and flourishing urban markets nurtured the 28-mode Yanyue theory and vast daqu dance-song suites, while master Sichuan luthiers crafted revered guqin such as Jiuxiao Huanpei."
+      },
+      "historicalDrivers": {
+        "zh": "陆海丝绸之路使团乐人流动（含南诏与中亚高昌、康国等地）、唐玄宗等宫廷赞助制度创新（梨园与教坊脱离宗庙礼乐限制），以及大都市长安坊市商业文化催生世俗乐伎阶层。",
+        "en": "Continental and southwest tribute embassies (Central Asia, Nanzhao), specialized court academies freed from solemn ancestral strictures, and booming metropolitan entertainment culture."
+      },
+      "musicalTransformations": {
+        "zh": "‘燕乐二十八调’七声音阶理论定型；大型歌舞器乐合奏‘大曲’发展出散序（散板）—中序（拍节慢歌）—破（急速舞段）之严谨三段曲式结构；琵琶从边疆外器转为中华核心领奏器，唐人诗咏已见轮指、扫弦等技法先声。",
+        "en": "Systematization of 28 Banquet Music modes; maturation of multi-movement daqu suites (free-meter opening, metered middle song, accelerating dance finale); naturalization of the pear-shaped pipa as a premier ensemble and solo voice."
+      },
+      "interpretation": {
+        "zh": "唐代树立了传统中国音乐‘化外为内、多源并容’的典范模板：胡乐并非简单保留原貌，而是经中土宫廷与坊间再造，重塑了宋元戏曲曲牌、甚至闽南南音（含后世所传古风因素）的结构语汇。",
+        "en": "Tang Yanyue exemplifies absorption through transformation: Silk Road instruments and modes were structurally reimagined within Chinese courts, later feeding Song ci-metrics, regional suites, and historic southern chambers."
+      },
+      "reflectionQuestion": {
+        "zh": "地图上西安‘琵琶’条目播放的是现代演奏家所弹竖抱轮指版《十面埋伏》（近代清以来谱传）——试对比它与唐三彩骆驼载乐俑里的横抱拨弹琵琶有何构造与演出情境差异？",
+        "en": "Our playable Xi'an pipa track features the upright modern technique in Ambush from Ten Sides (notated in later centuries)—how does its posture, plectrum vs. fingernail articulation, and concert stage contrast with Tang camel-ensemble iconography?"
+      },
+      "musicalEvidence": [
+        {
+          "id": "pipa",
+          "kind": "record",
+          "label": {
+            "zh": "琵琶 · 可试听对照（注：近代竖抱演录）",
+            "en": "Pipa · playable contrast (modern vertical performance)"
+          },
+          "note": {
+            "zh": "陕西西安定位，展示唐代丝路琵琶流传至现代音乐会之演变",
+            "en": "Anchored in Xi'an to contrast ancient Silk Road lute with modern concert art"
+          }
+        },
+        {
+          "id": "tang-camel-ensemble",
+          "kind": "historical",
+          "label": {
+            "zh": "唐三彩骆驼载乐俑",
+            "en": "Tang sancai camel ensemble"
+          },
+          "note": {
+            "zh": "胡乐器与中原箫笛同乘骆驼的丝路视觉地标",
+            "en": "Iconic sancai model uniting Central Asian and Chinese instruments"
+          }
+        },
+        {
+          "id": "tang-nanzhao-court-music",
+          "kind": "historical",
+          "label": {
+            "zh": "南诏乐舞入唐（公元800年）",
+            "en": "Nanzhao court music in Chang'an (800 CE)"
+          },
+          "note": {
+            "zh": "西南边疆南诏献舞入唐宫实录，凸显多民族贡献",
+            "en": "Southwestern embassy demonstrating multi-ethnic court exchange"
+          }
+        },
+        {
+          "id": "tang-sichuan-jiuxiao-qin",
+          "kind": "historical",
+          "label": {
+            "zh": "唐琴九霄环佩与蜀地斫琴",
+            "en": "Tang guqin Jiuxiao Huanpei"
+          },
+          "note": {
+            "zh": "盛唐四川雷氏斫琴实物留存至今最高峰",
+            "en": "Masterwork of Tang-era Sichuan qin lutherie"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "course2",
+          "pages": "10"
+        },
+        {
+          "id": "course5",
+          "pages": "15–16"
+        },
+        {
+          "id": "course6",
+          "pages": "7"
+        },
+        {
+          "id": "primary-xintangshu-liyue"
+        },
+        {
+          "id": "pipa"
+        },
+        {
+          "id": "tangPipa"
+        },
+        {
+          "id": "hist-tang-camel-ensemble"
+        },
+        {
+          "id": "hist-nanzhao-music"
+        },
+        {
+          "id": "hist-jiuxiao-qin"
+        }
+      ]
+    },
+    "wudai": {
+      "eraId": "wudai",
+      "phaseId": "wudai-song-yuan",
+      "spanLabel": {
+        "zh": "公元907–959年",
+        "en": "907–959 CE"
+      },
+      "theme": {
+        "zh": "王朝分立使唐廷音乐精英散入江南蜀地私第与地区王国，并借敦煌写卷留存珍贵早期曲谱。",
+        "en": "Imperial fragmentation dispersed Tang court musicians into wealthy regional courts and private mansions while preserving early Dunhuang notation."
+      },
+      "summary": {
+        "zh": "五代十国虽逢中原战乱，江南与川蜀等相对繁庶的割据政权却接盘了大量流散唐宫乐人：南唐画家顾闳中名迹《韩熙载夜宴图》精准记录高官私宅中琵琶独奏与腰鼓伴奏诸女伎齐集；成都前蜀王建墓‘永陵二十四伎乐’石刻更以20件精雕乐器保存唐宋过渡期完备大乐编制；西北敦煌莫高窟17窟藏经洞抄本则幸存十世纪手抄琵琶字谱。",
+        "en": "Despite turmoil in the North, affluent southern and southwestern kingdoms absorbed displaced Tang court musicians. Gu Hongzhong's Night Revels of Han Xizai depicts pipa and ensemble nightlife inside a Southern Tang minister's mansion; Former Shu ruler Wang Jian's Yongling tomb (918 CE) preserves twenty carved musical instruments; and Dunhuang Cave 17 yielded rare tenth-century pipa tablature manuscripts."
+      },
+      "historicalContext": {
+        "zh": "安史之乱余波与黄巢之乱彻底摧毁长安教坊独占，五代北朝频繁更迭之际，西蜀与南唐等富足区域政权以宫廷仪仗与世家享乐接续晚唐大曲遗产；敦煌僻处丝路东喉则使写经暨世俗手谱得以封存千载。",
+        "en": "Tang metropolitan collapse scattered royal troupes to stable southern and western regimes—Notably Former Shu in Chengdu and Southern Tang in Nanjing—while arid Dunhuang sealed tenth-century manuscripts away from warfare."
+      },
+      "historicalDrivers": {
+        "zh": "中央乐府溃散迫使乐师向江南、巴蜀地方政权及私宅流动（‘乐从私家传’），以及西北写卷文化对燕乐记谱（字谱）之抢救性书面保存。",
+        "en": "Dispersal of Chang'an musicians into regional kingdoms and elite households, coupled with frontier manuscript preservation of practical tablature."
+      },
+      "musicalTransformations": {
+        "zh": "宫廷大曲渐趋小型化与居家宴饮化，促成长短句词依曲填写之成熟转型；‘敦煌琵琶谱’使用二十个汉字与符号标定弦品节奏（但具体拍节与音高系统需待现代学者‘打谱’破译，不宜直接等同为五代原声）；前蜀石刻表明弹拨、拉弦雏形暨吹打已成体系交接。",
+        "en": "Shift from gigantic court parades to intimate chamber banquets priming the growth of lyric song (ci); survival of Chinese-character pipa tablature in Dunhuang manuscripts (noting modern dapu reconstructions reflect scholarly interpretation rather than direct sound capture)."
+      },
+      "interpretation": {
+        "zh": "五代十国是唐代燕乐向下传往宋代城市市井与词乐的关键‘中继阀门’——没有这一时期的下沉分散，长安高阁的曲谱与器制便难以化作宋代万千瓦肆新声。",
+        "en": "Far from an empty interlude, the Five Dynasties served as the crucial transmission relay turning Tang imperial banquet arts into regional and urban Song repertories."
+      },
+      "reflectionQuestion": {
+        "zh": "面对敦煌莫高窟出土的十世纪‘敦煌琵琶谱’，为什么学者会严格区分‘古谱抄本年代’与当代学者据此研奏的‘打谱版本’？",
+        "en": "When scholars examine the tenth-century Dunhuang pipa manuscript, why must they distinguish the historical date of the paper notation from modern dapu reconstructions?"
+      },
+      "musicalEvidence": [
+        {
+          "id": "han-xizai",
+          "kind": "historical",
+          "label": {
+            "zh": "《韩熙载夜宴图》所见乐宴",
+            "en": "Night Revels of Han Xizai banquet scene"
+          },
+          "note": {
+            "zh": "南唐官邸私家听乐、清吹与大舞生动图卷（现存多依宋摹本传世）",
+            "en": "Southern Tang elite domestic ensemble depicted in famous scroll"
+          }
+        },
+        {
+          "id": "wudai-chengdu-yongling-musicians",
+          "kind": "historical",
+          "label": {
+            "zh": "前蜀永陵二十四伎乐（918年）",
+            "en": "Yongling Tomb 24 Stone Musicians (918 CE)"
+          },
+          "note": {
+            "zh": "成都王建陵寝精雕二十件唐末五代合奏乐器石刻",
+            "en": "Chengdu royal tomb reliefs recording 20 court instruments"
+          }
+        },
+        {
+          "id": "dunhuang-scores",
+          "kind": "historical",
+          "label": {
+            "zh": "敦煌古谱与打谱（十世纪抄本）",
+            "en": "Dunhuang pipa scores and modern dapu"
+          },
+          "note": {
+            "zh": "公元933年前后抄写之中国现存最早燕乐曲谱写卷之一",
+            "en": "Tenth-century manuscript preserving early lute tablature"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "hist-han-xizai"
+        },
+        {
+          "id": "hist-yongling-musicians"
+        },
+        {
+          "id": "hist-dunhuang-scores"
+        }
+      ]
+    },
+    "beisong": {
+      "eraId": "beisong",
+      "phaseId": "wudai-song-yuan",
+      "spanLabel": {
+        "zh": "公元960–1126年",
+        "en": "960–1126 CE"
+      },
+      "theme": {
+        "zh": "市民瓦舍勾栏开启商业演艺纪元，同时文人古琴与北方散乐各自蓬勃生姿。",
+        "en": "Commercial city precincts (washe goulan) birthed ticketed public arts while literati qin contemplation and northern Liao ensembles flourished side by side."
+      },
+      "summary": {
+        "zh": "北宋取消严格坊市分隔与宵禁后，汴京、成都等都会涌现日夜营业、内含数十座商业演出棚舍的‘瓦子勾栏’（孟元老《东京梦华录》详细罗列李师师等小唱、杂剧、说书与傀儡诸技）。在城市世俗演艺蓬勃之际，河北宣化辽墓《散乐图》证明北方多族群社会同样保有吹打杂乐传统，宋代士人暨徽宗一朝则进一步将古琴抬升为超迈尘嚣的士大夫清修典范（传本《听琴图》与宋琴形制演进）。",
+        "en": "Urban growth and the lifting of street curfews turned Northern Song Bianjing and Chengdu into bustling centers of commercial entertainment. As detailed in Meng Yuanlao's Dongjing Menghua Lu, vast washe goulan enclosures housed dozens of stages featuring ballad singers, variety plays, and storytellers. Meanwhile, Liao tomb murals at Xuanhua depict multi-ethnic northern sanyue wind-string bands, and the court-literati elite canonized quiet guqin appreciation."
+      },
+      "historicalContext": {
+        "zh": "北宋工商业、手工业市镇人口激增，坊墙坍塌使商业区与居住区合流，形成以付费大众为核心观众的常规职业艺人市集；辽宋对峙和平期又使多族群乐舞沿长城内外相融。",
+        "en": "Booming Song urban populations and dissolved curfew wards created sustained ticket-buying audiences for full-time professionals, while Liao–Song coexistence supported vibrant northern court and funerary ensembles."
+      },
+      "historicalDrivers": {
+        "zh": "都市坊市制度瓦解与商业夜市繁荣、雕版印刷与词牌文化普及、职业说唱与杂剧行当分化，以及文人士大夫阶层对书斋美学与断代雅琴的刻意区隔。",
+        "en": "Abolition of walled city curfews, booming night markets, commercial woodblock print, guild specialization of entertainers, and Song literati aesthetic self-fashioning."
+      },
+      "musicalTransformations": {
+        "zh": "形成依托‘瓦舍勾栏’售票营生之职业演唱（小唱、嘌唱、讲史、说话、宋杂剧）；说唱讲史中韵散相间、鼓板定韵结构趋熟；古琴面板琴式及音色工艺（如仲尼式流行）经宋代名手臻于典雅简朴，突出清微意境。",
+        "en": "Commercialization of vocal genres (xiaochang, piaochang), prose-verse storytelling, and Song zaju comedy inside enclosed urban theaters; refinement of sleek Song guqin construction favoring pure, understated acoustic balance."
+      },
+      "interpretation": {
+        "zh": "北宋深刻划分出两大并行社会场域：瓦肆勾栏面向市民大众提供高密度多元娱悦，书斋琴案面向士人提供内心清境，两者在后世数百年的戏曲唱段与琴曲谱本中持续交叉回响。",
+        "en": "Northern Song polarized yet enriched Chinese musical sociology—building both rowdy ticketed marketplace theaters and quiet scholar studios whose melodies would later cross-pollinate."
+      },
+      "reflectionQuestion": {
+        "zh": "对照《东京梦华录》里容纳数千观众的汴京‘莲花棚、牡丹棚’和《听琴图》里静谧松石间的三人听琴：同一时期的观众结构怎样重塑音乐的音色与编制？",
+        "en": "Contrast the thousands-strong audiences inside Bianjing's commercial enclosures with the three-person garden gathering in Listening to the Qin: how did venue size reshape timbre and instrumentation?"
+      },
+      "musicalEvidence": [
+        {
+          "id": "beisong-chengdu-city-music",
+          "kind": "historical",
+          "label": {
+            "zh": "北宋成都的市井乐舞",
+            "en": "Northern Song Chengdu urban entertainment"
+          },
+          "note": {
+            "zh": "反映西南都会与汴京呼应之商业伎艺活力",
+            "en": "Southwest urban parallel to Kaifeng's marketplace stage"
+          }
+        },
+        {
+          "id": "xuanhua-mural",
+          "kind": "historical",
+          "label": {
+            "zh": "宣化辽墓散乐图",
+            "en": "Xuanhua Liao tomb sanyue mural"
+          },
+          "note": {
+            "zh": "十至十二世纪契丹治下汉族世家墓室保存的北方吹打弦乐群像",
+            "en": "Northern ensemble mural integrating winds, strings, and drums under Liao rule"
+          }
+        },
+        {
+          "id": "qin-painting",
+          "kind": "historical",
+          "label": {
+            "zh": "《听琴图》里的宋代听琴",
+            "en": "Song listening aesthetics in Tingqin Tu"
+          },
+          "note": {
+            "zh": "宫廷与士人精神空间‘听琴’礼仪象征（传徽宗绘）",
+            "en": "Canonical Northern Song painting of quiet scholar qin listening"
+          }
+        },
+        {
+          "id": "song-qin",
+          "kind": "historical",
+          "label": {
+            "zh": "宋代琴的形制与断代",
+            "en": "Song dynasty guqin construction and dating"
+          },
+          "note": {
+            "zh": "故宫博物院宋代古琴实物形制考证",
+            "en": "Palace Museum material evidence of Song lutherie"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "course6",
+          "pages": "7"
+        },
+        {
+          "id": "course7",
+          "pages": "6"
+        },
+        {
+          "id": "primary-dongjing-menghualu"
+        },
+        {
+          "id": "hist-chengdu-city-music"
+        },
+        {
+          "id": "hist-xuanhua-mural"
+        },
+        {
+          "id": "hist-qin-painting"
+        },
+        {
+          "id": "hist-song-qin"
+        }
+      ]
+    },
+    "nansong": {
+      "eraId": "nansong",
+      "phaseId": "wudai-song-yuan",
+      "spanLabel": {
+        "zh": "公元1127–1278年",
+        "en": "1127–1278 CE"
+      },
+      "theme": {
+        "zh": "南宋留存最早成卷宋代词乐俗字谱《白石道人歌曲》，且南北勾栏戏曲、温州南戏与泉州南音根脉同步壮大。",
+        "en": "Southern Song yielded Jiang Kui's unique surviving notated ci songs alongside stone-carved southern Nanxi and northern Jin theatrical stages."
+      },
+      "summary": {
+        "zh": "靖康南渡使江南与福建商品都会更趋繁荣，温州永嘉生出‘南戏’雏形（四川泸县南宋石刻与山西侯马金代董明墓砖雕共同见证南北剧场演艺之成熟），福建泉州南音则在后世仍保留不少与唐宋法曲及古记谱呼应的结构成分。在词乐领域，姜夔于1176年作《扬州慢》等词并自度新曲，收录于约1202年刊印的《白石道人歌曲》并以‘旁谱’记下唯一传世有谱可按的宋代文人词乐。",
+        "en": "Southern Song commercial cities nurtured full narrative drama: Luxian stone theatre reliefs in Sichuan and Jin dynasty stage bricks in Shanxi reveal flourishing theatre in both North and South, while Quanzhou Nanyin retains archaic chamber features linked by scholars to Song-Yuan repertories. Most remarkably, poet-composer Jiang Kui wrote Yangzhou Man in 1176 and preserved seventeen songs with suzi notation in Baishi Daoren Gequ (printed c. 1202)—our clearest window into Song vocal melody."
+      },
+      "historicalContext": {
+        "zh": "宋金南北对峙并未阻隔市民戏曲交流：南宋临安、温州、泉州暨川蜀城市经济高度活跃，泉州更居海上丝路大港；北方金代平阳地区则流行‘院本’戏剧演出并频繁见于墓室砖雕戏台。",
+        "en": "Division between Southern Song and northern Jin fostered parallel theatre traditions—maritime trade ports like Quanzhou and Wenzhou booming alongside Jin dramatic brick stages across Shanxi."
+      },
+      "historicalDrivers": {
+        "zh": "江南都会市民剧场扩大与雕版曲谱刊印普及，促使如姜夔一类的江湖词人重视自注音谱防止失传；闽南移民与海上港口商贸环境孕育弦管清雅社团（南音古韵渊源）。",
+        "en": "Woodblock songbook publishing enabling Jiang Kui to preserve self-composed tunes, urban theatre commercialization across North and South, and mercantile civic clubs in coastal Fujian."
+      },
+      "musicalTransformations": {
+        "zh": "宋词音乐（词乐）借助姜夔《白石道人歌曲》之‘俗字谱’留下珍贵实谱；南方演剧脱离纯滑稽杂剧步入较长剧情结构（南戏‘永嘉杂剧’形成）；北方金院本在脚色行当与砖雕舞台形制上为元杂剧奠定直接基础。须严格区分：本图谱所听《扬州慢》属1176年作词记谱与当代学者依古谱复原吟唱之对比，而泉州南音则属宋元渊源结合明清至今实传曲目的活态乐种。",
+        "en": "Preservation of Song ci melody in Jiang Kui's abbreviated suzi notation; transition from brief skits to full-plot Southern Drama (nanxi) and Jin yuanben character types. Historically, listeners distinguish Jiang Kui's 1176–1202 score from modern scholarly recitations (as by He Shuhui), and distinguish Nanyin's Song-Yuan historical strata from today's living Minnan repertory."
+      },
+      "interpretation": {
+        "zh": "南宋是我们能首次将‘词牌文学文本’与‘可辨音高记谱’、‘戏剧舞台石刻实物’同框对照的朝代——它使古典声乐与戏曲彻底走出纯粹文字想象的迷雾。",
+        "en": "Southern Song provides our first cross-referenced triangulation of lyric poetry, surviving pitch notation (Jiang Kui), and physical theatre architecture."
+      },
+      "reflectionQuestion": {
+        "zh": "聆听何叔惠先生依宋代《白石道人歌曲》古谱转译吟诵的《扬州慢》，思考：古人留下的‘俗字谱’主要记录了哪些音位信息，而现代吟唱人又不得不补足哪些节奏与吐字细节？",
+        "en": "Listening to He Shuhui's modern realization of Jiang Kui's 1176 Yangzhou Man, which melodic features came from the Song suzi notation and what rhythmic or vocal nuances must a modern interpreter supply?"
+      },
+      "musicalEvidence": [
+        {
+          "id": "yangzhou-jiang-kui-yangzhou-man",
+          "kind": "record",
+          "label": {
+            "zh": "姜夔《扬州慢》（1176年作·可试听）",
+            "en": "Jiang Kui's Yangzhou Man (1176 · playable)"
+          },
+          "note": {
+            "zh": "1176年作词谱与当代学者依宋谱复原吟诵演示",
+            "en": "1176 composition/notation heard via modern scholarly realization"
+          }
+        },
+        {
+          "id": "jiang-kui-songs",
+          "kind": "historical",
+          "label": {
+            "zh": "姜夔《白石道人歌曲》（约1202年刊）",
+            "en": "Jiang Kui's Baishi Daoren Gequ (c. 1202 print)"
+          },
+          "note": {
+            "zh": "唯一附存成卷宋代自度曲俗字旁谱的珍罕词集",
+            "en": "Sole surviving Song songbook with original suzi pitch notation"
+          }
+        },
+        {
+          "id": "song-luxian-theatre-relief",
+          "kind": "historical",
+          "label": {
+            "zh": "泸县南宋勾栏戏剧石刻",
+            "en": "Luxian Southern Song goulan stage carvings"
+          },
+          "note": {
+            "zh": "川南石室雕出的民间舞台乐工与戏曲脚色现场感",
+            "en": "Sichuan tomb reliefs recording Southern Song theatrical stages"
+          }
+        },
+        {
+          "id": "nanyin",
+          "kind": "record",
+          "label": {
+            "zh": "泉州南音（宋元线索）· 关联当代录音",
+            "en": "Quanzhou Nanyin (Song–Yuan links)"
+          },
+          "note": {
+            "zh": "卡内已关联《百鸟归巢》《梅花操》可进入实听对比",
+            "en": "Links directly to playable Bai Niao Gui Chao & Meihua Cao cards"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "course7",
+          "pages": "6, 13"
+        },
+        {
+          "id": "hist-jiang-kui-songs"
+        },
+        {
+          "id": "b-yangzhou-jiang-kui-yangzhou-man-1"
+        },
+        {
+          "id": "hist-bashu-exhibit"
+        },
+        {
+          "id": "hist-houma-dongming"
+        },
+        {
+          "id": "timeline-nanyin"
+        }
+      ]
+    },
+    "yuan": {
+      "eraId": "yuan",
+      "phaseId": "wudai-song-yuan",
+      "spanLabel": {
+        "zh": "公元1279–1367年",
+        "en": "1279–1367 CE"
+      },
+      "theme": {
+        "zh": "元代科举中断促使读书人下沉戏坛，成就‘四折一楔子’北曲杂剧与散曲高峰。",
+        "en": "Suspended civil examinations redirected Yuan literati into theatre, forging Northern Zaju drama suites and refined Sanqu lyric verse."
+      },
+      "summary": {
+        "zh": "蒙元统一全国后长期停办科举，大批儒生投身书会写剧作曲，借城市商业舞台推升‘元杂剧’与脱离剧情清唱之‘散曲’臻至顶峰。现存最早刊本《元刊杂剧三十种》见证大都、平阳等地成熟曲牌套曲（一折一宫调、主唱贯串），江南昆山一带民间腔调则在元末逐渐蓄势（‘昆曲’条目标于元末明初草创线索）；同时官窑铭文元琴延续士人器乐暗脉。",
+        "en": "With traditional official examinations halted for decades under Mongol rule, educated writers poured into urban script guilds (shuhui), elevating Northern Zaju plays and un-staged Sanqu lyric songs into high literary-musical art. Preserved in the Thirty Yuan-Printed Zaju Plays, full four-act modal suites paired spoken dialogue with virtuoso singing, while in the lower Yangtze the local Kunshan singing style began germinating in late Yuan."
+      },
+      "historicalContext": {
+        "zh": "1279年统一后南北戏剧交会于大都与杭州，汉族读书人晋升通道受阻而进入城市勾栏行会生态，北方‘北曲’刚劲爽朗、七声音阶偏重，而南方江南水乡则保有柔曼‘南曲’与昆山土腔源流。",
+        "en": "Following 1279 unification, northern and southern entertainers converged in Dadu (Beijing) and Hangzhou; blocked official careers brought literary craft into commercial playhouses, contrasting brisk northern tunes with incipient southern Kunshan lyricism."
+      },
+      "historicalDrivers": {
+        "zh": "科举制度中断带来的知识分子社会分流、大都与杭州通衢商业剧场高需求，以及早期戏曲剧本雕版印刷流通。",
+        "en": "Disrupted civil examinations channeling literati into playwriting guilds, thriving commercial playhouses in Dadu and Hangzhou, and cheap woodblock printing of playbooks."
+      },
+      "musicalTransformations": {
+        "zh": "建立中国戏曲史上最严密的北曲套数戏剧架构（常规‘四折一楔子’，每折专守单一宫调联缀多支‘曲牌’，由正旦或正末主唱到底）；非戏剧独立咏唱之小令、套数‘散曲’流行南北；伴奏由笛、板、三弦及打击等渐具规范，但元剧原有纯歌谱多已散佚（现代所传多靠明代宫廷曲谱追录转换）。",
+        "en": "Strict Northern Zaju dramatic architecture (typically four acts plus wedge, one single modal suite per act sung by one lead role through linked qupai); independent Sanqu lyric song forms; note that actual Yuan notation rarely survived unrevised, mostly transmitted through Ming compilations."
+      },
+      "interpretation": {
+        "zh": "元杂剧标志着‘代言体大型叙事音乐戏剧’在中国文化的最终成熟：文字、曲牌旋律、行当扮相与商业剧院自此结成密不可分的共同体。",
+        "en": "Yuan Zaju sealed the permanent marriage of literary drama, qupai suite structure, role specialization, and public commercial stages across Chinese culture."
+      },
+      "reflectionQuestion": {
+        "zh": "对比元杂剧（北方‘一角主唱到底’、曲辞峻拔）与元末酝酿中的南方昆山腔，戏剧结构与地理方言如何塑造声乐表达形态？",
+        "en": "Comparing northern Zaju's single-singer modal acts with early southern Kunshan vocal practice, how did regional speech and stage structure reshape song?"
+      },
+      "musicalEvidence": [
+        {
+          "id": "yuan-zaju",
+          "kind": "historical",
+          "label": {
+            "zh": "《元刊杂剧三十种》",
+            "en": "Thirty Yuan-Printed Zaju Plays"
+          },
+          "note": {
+            "zh": "仅存之元代原生刊刻剧本珍本（多注曲牌而不存工尺音高）",
+            "en": "Earliest printed Zaju scripts (listing tune titles without melodic scores)"
+          }
+        },
+        {
+          "id": "kunqu",
+          "kind": "record",
+          "label": {
+            "zh": "昆曲（元末明初昆山腔线索）",
+            "en": "Kunqu (late-Yuan Kunshan vocal origins)"
+          },
+          "note": {
+            "zh": "标记江南水乡早期唱腔发源地并关联《牡丹亭》试听",
+            "en": "Marks early Kunshan origin point, linking to Peony Pavilion playback"
+          }
+        },
+        {
+          "id": "yuan-qin",
+          "kind": "historical",
+          "label": {
+            "zh": "元琴的铭文与鉴定",
+            "en": "Yuan dynasty guqin inscriptions"
+          },
+          "note": {
+            "zh": "元代朱致远等制琴铭款记录乱世中隐逸士人之琴脉坚守",
+            "en": "Material lutherie inscriptions attesting persistent scholar-qin craft"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "course1",
+          "pages": "17"
+        },
+        {
+          "id": "hist-yuan-zaju"
+        },
+        {
+          "id": "hist-yuan-qin"
+        },
+        {
+          "id": "origin-kunqu"
+        },
+        {
+          "id": "kunqu"
+        }
+      ]
+    },
+    "ming": {
+      "eraId": "ming",
+      "phaseId": "ming-qing",
+      "spanLabel": {
+        "zh": "公元1368–1643年",
+        "en": "1368–1643 CE"
+      },
+      "theme": {
+        "zh": "明代雕版琴谱与水磨昆曲树立文人雅部典范，同时朱载堉平均律与地方丝竹民乐齐头并进。",
+        "en": "Ming print culture canonized guqin tablature and delicate Kunqu theatre alongside Zhu Zaiyu's equal temperament and nascent regional instrumental traditions."
+      },
+      "summary": {
+        "zh": "明代印书业极盛促使传统乐学第一次得以大量定稿刊行：1425年朱权编纂《神奇秘谱》开启琴谱刊刻风潮（《流水》即存早本，而图谱所载音轨乃2006年清末《天闻阁琴谱》路子之当代实录）；1559年徐渭《南词叙录》勾勒昆山、弋阳诸声腔格局，经魏良辅改制‘水磨腔’暨1598年汤显祖《牡丹亭》，把昆曲推上‘百戏之祖’地位；朱载堉更于1584年创立新法密率（十二平均律）。同期苏南‘江南丝竹’、岭南‘广东音乐’早期根苗、藏戏暨《凤阳花鼓》等民间形式亦开始在各地生根。",
+        "en": "Ming printing transformed musical transmission: Prince Zhu Quan's Shenqi Mipu (1425) launched printed guqin scorebooks (the atlas's playable Flowing Water traces its lineage from this milestone to an 1876 score recorded in 2006), while Zhu Zaiyu published the world's first rigorous twelve-tone equal temperament calculation in 1584. On stage, Xu Wei's 1559 Nanci Xulu mapped southern regional styles before Kunshan 'water-mill' refinement and Tang Xianzu's 1598 Peony Pavilion crowned Kunqu; meanwhile Jiangnan sizhu, Guangdong early strata, Tibetan opera, and folk drumming took shape across provinces."
+      },
+      "historicalContext": {
+        "zh": "明中后期江南市镇工商网络繁荣（‘商路即戏路’）、市民阅读识字率上升暨藩王士绅好古成风，不仅赞助私家家班与文人传奇创作，亦支撑地方丝竹乐社与庙会民间歌舞在城乡之间长期共存。",
+        "en": "Commercial urbanization in the lower Yangtze ('trade routes became theatre routes'), expanded literacy, and elite private troupe patronage fueled lavish drama printing alongside vibrant urban clubs and village temple traditions."
+      },
+      "historicalDrivers": {
+        "zh": "木刻印刷术普及促成系统化减字琴谱及传奇剧本大规模印行、文人与乐工精细化合作革新腔调（‘水磨腔’之折磨字韵），以及东西部商贸迁徙带出区域性合奏需求。",
+        "en": "Commercial woodblock printing of tablatures and drama scripts, close poet–musician collaboration refining vocal delicacy, and flourishing inter-regional trade networks."
+      },
+      "musicalTransformations": {
+        "zh": "昆曲融合南北伴奏管弦（曲笛为主、笙箫琵琶辅佐），将南曲曲牌唱腔打磨得清丽婉转、讲究四声咬字与行腔顿挫（但现代舞台《牡丹亭·游园》演出属近代传承展现）；《神奇秘谱》等确立系统古琴‘减字谱’传谱传统；朱载堉采用等比数列确立精确‘新法密率’；江南丝竹早期管弦合奏展现‘支声复调’（多件丝竹在同一骨干音上各自即时加花）萌芽。",
+        "en": "Kunqu refined southern qupai with bamboo dizi lead and delicate syllable shading (water-mill aria craft); printed qinpu standardized jianzipu tablature; Zhu Zaiyu solved equal-step twelve-tone temperament mathematically; early Jiangnan silk-and-bamboo networks fostered spontaneous heterophonic variation around shared skeletal melodies."
+      },
+      "interpretation": {
+        "zh": "明代不仅完成了士大夫雅乐文化的最高印刷典藏（《神奇秘谱》《牡丹亭》），而且在‘雅’的光环之下，早已孕育出日后将在清代喷薄而出的多方言地方戏曲与市民丝竹。",
+        "en": "While Ming elites immortalized courtly and literati ideals in landmark books and Kunqu masterpieces, regional folk and merchant networks quietly matured the seeds of Qing local diversity."
+      },
+      "reflectionQuestion": {
+        "zh": "《神奇秘谱》（1425年）与《牡丹亭》（1598年）都在时间轴上标为明代事件，为何点击试听却分别是2006年英伦录制和当代央视舞台版本？如何借助卡片区分‘历史文本年代’与‘当代声音实现’？",
+        "en": "Both Shenqi Mipu (1425) and The Peony Pavilion (1598) anchor Ming milestones, yet their playable audio comes from 2006 and recent CCTV stages. How do the atlas cards separate historical creation from living interpretation?"
+      },
+      "musicalEvidence": [
+        {
+          "id": "shenqi-mipu",
+          "kind": "event",
+          "label": {
+            "zh": "1425年《神奇秘谱》刊行 -> 《流水》试听",
+            "en": "1425 Shenqi Mipu print -> Flowing Water audio"
+          },
+          "note": {
+            "zh": "定位北京并链接站内2006年1876谱系《流水》真实试听",
+            "en": "Timeline milestone opening the playable Flowing Water guqin track"
+          }
+        },
+        {
+          "id": "peony-pavilion",
+          "kind": "event",
+          "label": {
+            "zh": "1598年《牡丹亭》问世 -> 昆曲《游园》试听",
+            "en": "1598 Peony Pavilion -> Kunqu video"
+          },
+          "note": {
+            "zh": "定位昆山并打开《牡丹亭·游园》当代舞台唱段",
+            "en": "Connects 1598 literary benchmark with live Kunqu stage playback"
+          }
+        },
+        {
+          "id": "ming-henan-zhu-zaiyu-pitch",
+          "kind": "historical",
+          "label": {
+            "zh": "朱载堉记述新法密率（1584年）",
+            "en": "Zhu Zaiyu's Equal Temperament (1584)"
+          },
+          "note": {
+            "zh": "河南怀庆《律学新说》突破性数学律制里程碑",
+            "en": "Landmark 1584 mathematical solution for twelve-tone equal temperament"
+          }
+        },
+        {
+          "id": "fengyang-huagu",
+          "kind": "record",
+          "label": {
+            "zh": "《凤阳花鼓》· 明初文献线索与现代演唱",
+            "en": "Fengyang Flower Drum · Ming origins & modern song"
+          },
+          "note": {
+            "zh": "折射明代基层地方歌鼓传统经口传延续至今",
+            "en": "Shows enduring vernacular song-drum life alongside elite culture"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "course1",
+          "pages": "8, 17"
+        },
+        {
+          "id": "course5",
+          "pages": "7"
+        },
+        {
+          "id": "course6",
+          "pages": "7, 11"
+        },
+        {
+          "id": "primary-nanci-xulu"
+        },
+        {
+          "id": "shenqi"
+        },
+        {
+          "id": "peony"
+        },
+        {
+          "id": "hist-ming-zhu-pitch"
+        },
+        {
+          "id": "origin-jiangnan-sizhu"
+        }
+      ]
+    },
+    "qing": {
+      "eraId": "qing",
+      "phaseId": "ming-qing",
+      "spanLabel": {
+        "zh": "公元1644–1911年",
+        "en": "1644–1911 CE"
+      },
+      "theme": {
+        "zh": "‘花雅之争’推动京剧等地方戏曲大兴，茶楼书场、行会会馆并兴出曲艺、丝竹与《琵琶谱》刊本。",
+        "en": "Regional 'Flower' operas rose past elite Kunqu to forge Peking opera, while teahouses, merchant guilds, and print fueled quyi, silk-and-bamboo bands, and Hua Qiuping's Pipa Score."
+      },
+      "summary": {
+        "zh": "清代戏剧暨民间音乐出现影响最深远的结构重排：尽管康熙年间曾敕修《律吕正义》（1713年）与维持皇室剧务，文化中心却在‘花雅之争’中彻底向民众喜闻乐见的各地声腔倾倒——魏长生携秦腔入京掀起热潮、1790年‘三庆徽班入京’与汉调合流逐步孕育京剧（《空城计》选段可直观体验板腔变化）；同期四川川剧多声腔合流、云南滇剧、海南琼剧、桂北彩调、广州‘外江/八和会馆’（1759/1889）乃至1906年浙江嵊县越剧初萌，见证全境方言大戏格局。在器乐说唱界，华秋苹《琵琶谱》（1818）首开琵琶刊本之先，京韵大鼓、苏州评弹、楚州十番锣鼓与乐亭大鼓铁板改造，使都市茶肆与乡村广场皆成演艺主场。",
+        "en": "Qing musical life witnessed a seismic shift toward popular regional theatre and urban leisure genres. Alongside Kangxi-era court acoustics (Lülü Zhengyi, 1713), commercial tastes swung from refined Kunqu toward vibrant regional vocal schools (huabu): Qinqiang sensation Wei Changsheng and the 1790 capital arrival of Anhui's Sanqing troupe initiated the pihuang synthesis that became Peking opera. Across provinces, Sichuan opera, Dianju, Qiongju, Caidiao, Guangzhou's Bawo Guild (1889), and early 1906 Yueju crystallized regional stages, while Hua Qiuping printed the first Pipa Score (1818) and teahouses nurtured Jingyun Dagu, Suzhou Pingtan, and local percussion."
+      },
+      "historicalContext": {
+        "zh": "清代人口数倍增长与长途客商、移民网络扩大，使外江戏班、行会会馆（如广州外江梨园会馆与八和会馆）、茶馆书场（京津、苏沪）普遍成为大众可负担的日常社交文化基础设施。",
+        "en": "Rapid demographic growth, long-distance merchant diaspora, regional theatre guilds (such as Guangzhou's Waijiang and Bawo halls), and thriving urban teahouses democratized stage consumption across China."
+      },
+      "historicalDrivers": {
+        "zh": "‘花雅之争’市民审美趣味转向方言通俗与情节激烈、商业剧场暨会馆组织成型、茶馆说唱市场化竞争（如乐亭大鼓改竹板为铁板、京韵大鼓吸纳京剧行腔以强穿透力），以及器乐民间谱本刊印化（如1818年华秋苹谱）。",
+        "en": "Market shift toward accessible vernacular drama over literary Kunqu; guild halls financing regional troupes; competitive urban teahouses driving acoustic projection (e.g., iron clappers in Laoting Dagu); and printed folk-literati instrumental compendia."
+      },
+      "musicalTransformations": {
+        "zh": "戏曲结构从南曲、北曲之‘曲牌联套体’广泛让位与转化为‘板腔体’（二黄、西皮、梆子等以同一核心曲调衍生导板、慢板、原板、快板等速度节拍变奏，极大强化戏剧冲突）；行当唱腔随京胡、板胡等弓弦伴奏普及而显著提高高亢声线与戏曲化韵白；琵琶首次获大规模系统印刷文人兼民间集成总谱；‘丝竹’、‘十番锣鼓’及评弹（说噱弹唱）建立起迄今沿用的基本范式。",
+        "en": "Widespread shift from fixed-melody qupai suites to flexible banshi beat-variation systems (enabling Peking opera's xipi and erhuang to shift smoothly from slow narrative meters to rapid climaxes); rise of bright bowed-fiddle accompaniment (jinghu, banhu); first printed multi-tradition pipa anthology (1818); consolidation of pingtan and ten-part percussion forms."
+      },
+      "interpretation": {
+        "zh": "今天绝大多数仍活跃在中国各地剧院与非遗名录中的‘传统戏曲、曲艺与器乐主流格局’，正是在清代经过跨省迁徙、会馆协作与茶楼市场竞合才定型为可辨的地方体系。",
+        "en": "Much of the regional map of Chinese opera, storytelling, and ensemble traditions alive today took recognizable shape through Qing migration networks, merchant guilds, and competitive city teahouses."
+      },
+      "reflectionQuestion": {
+        "zh": "为什么曲牌体昆曲（明清雅部）在清中后期剧场竞争中逐渐让位于‘板腔体’京剧、秦腔和地方梆子？尝试通过试听《空城计》中慢板到摇板/原板的速度转折感受其中差异。",
+        "en": "Why did beat-variation (banshi) operas like Peking opera and Qinqiang outcompete literary qupai Kunqu in Qing city markets? Listen to the meter shifts in our Peking opera excerpt to hear how dramatic pacing works."
+      },
+      "musicalEvidence": [
+        {
+          "id": "anhui-troupe",
+          "kind": "event",
+          "label": {
+            "zh": "1790年三庆徽班入京 -> 京剧《空城计》试听",
+            "en": "1790 Anhui Troupe -> Peking Opera playable excerpt"
+          },
+          "note": {
+            "zh": "追溯徽班合汉调孕育京剧之里程碑并直接试听央视京剧舞台",
+            "en": "Landmark 1790 trigger opening our playable Peking opera clip"
+          }
+        },
+        {
+          "id": "qing-huashi-pipa-score",
+          "kind": "historical",
+          "label": {
+            "zh": "华秋苹刊刻《琵琶谱》（1818年）",
+            "en": "Hua Qiuping's Pipa Score (1818)"
+          },
+          "note": {
+            "zh": "无锡学者汇集南北派别首部公开刊行现代前琵琶谱本",
+            "en": "First published compendium integrating northern and southern pipa traditions"
+          }
+        },
+        {
+          "id": "jingyun-dagu",
+          "kind": "record",
+          "label": {
+            "zh": "京韵大鼓 · 津京都市曲艺试听",
+            "en": "Jingyun Dagu · playable northern urban narrative"
+          },
+          "note": {
+            "zh": "展现清末津京书场方言润腔、三弦与鼓板相和",
+            "en": "Late-Qing Tianjin–Beijing storytelling with drum, clappers, and sanxian"
+          }
+        },
+        {
+          "id": "yueju-shiba-xiangsong",
+          "kind": "record",
+          "label": {
+            "zh": "越剧雏形与《十八相送》· 可试听",
+            "en": "1906 Yueju origin -> Eighteen Li Farewell audio"
+          },
+          "note": {
+            "zh": "标示1906年嵊州东王村草台登台线索，对比当代越剧抒情舞台",
+            "en": "Anchors 1906 rural origin alongside modern romantic Yueju staging"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "course1",
+          "pages": "17"
+        },
+        {
+          "id": "course6",
+          "pages": "7, 10, 14"
+        },
+        {
+          "id": "course7",
+          "pages": "6, 14"
+        },
+        {
+          "id": "jingju"
+        },
+        {
+          "id": "hui"
+        },
+        {
+          "id": "hist-qing-huashi"
+        },
+        {
+          "id": "hist-qing-huiban"
+        },
+        {
+          "id": "hist-qing-lvlu"
+        },
+        {
+          "id": "hist-qing-bawo"
+        },
+        {
+          "id": "hist-yueju-dongwang"
+        }
+      ]
+    },
+    "roc": {
+      "eraId": "roc",
+      "phaseId": "modern-contemporary",
+      "spanLabel": {
+        "zh": "1912–1948年",
+        "en": "1912–1948 CE"
+      },
+      "theme": {
+        "zh": "近现代音乐学院建制、工尺及简线记谱、广播唱片与‘现代民族管弦乐’探索重塑中国音乐传播与编制。",
+        "en": "Conservatories, printed notation, records, radio, and early modern Chinese orchestras reshaped instrumentation, education, and cross-cultural reach."
+      },
+      "summary": {
+        "zh": "民国时代开启中国传统音乐向‘现代公共音乐体系’的关键转型。随着1927年国立音乐院（今上海音乐学院前身，蔡元培与萧友梅创立）成立、中西乐理兼修与五线谱/简谱推广，地方合奏首次走向印刷谱本定型（如丘鹤俦《弦歌必读》收录广东音乐《雨打芭蕉》，吕文成、何柳堂先后以创作及高胡改革推动粤乐繁盛，大同乐会等上海社团推进分声部大型民乐团实验）。同期，唱片无线电催生全国流播，1930年梅兰芳赴美演出建立跨文化戏曲交流范例，陕甘宁等地的采风与1945年延安新歌剧《白毛女》则把民间民歌、戏曲改造为新民族舞台作品。",
+        "en": "The Republican period catalyzed China's transition into modern musical institutions. Following the 1927 founding of the National Conservatory in Shanghai by Cai Yuanpei and Xiao Youmei, staff and cipher notation proliferated alongside printed regional compendia—such as Qiu Hechou's Xiange Bidu (c. 1917–1921) publishing Guangdong Rain on the Plantain Leaves, paired with Cantonese high-pitched erhu (gaohu) innovation and Shanghai's Datong Music Society pioneering modern orchestral ensembles. Simultaneously, shellac discs, radio, Mei Lanfang's 1930 US tour, and folk-based modern operas like 1945 The White-Haired Girl reshaped national and international listening."
+      },
+      "historicalContext": {
+        "zh": "都市租界唱片工业、无线广播兴起、现代学堂歌曲运动、抗战救亡民歌号召与中外剧场交流共存，令音乐迅速摆脱单纯乡邦宗族或传统行会界限，进入学校课堂、公开音乐会与国族文化建构视野。",
+        "en": "Commercial recording studios and radio in Shanghai and Guangzhou, modern school education, wartime mobilization, and international theatre touring transformed local traditions into national and global public culture."
+      },
+      "historicalDrivers": {
+        "zh": "高等专业音乐教育建制化（1927国立音乐院等）、印刷谱本与留声机唱片/无线电广播带来的跨省传播、乐器材质改良（高胡钢丝弦、扩大共鸣及十二平均律化定音），以及面向现代剧场或群众救亡的艺术实验。",
+        "en": "Establishment of professional conservatories (1927), commercial recording/radio and mass-printed scores, instrument acoustics upgrades (steel-string gaohu, tempered frets), and wartime/modern theatre synthesis."
+      },
+      "musicalTransformations": {
+        "zh": "从口传加花为主转向单曲作曲家署名与定谱演绎（如《赛龙夺锦》《平湖秋月》粤乐名作频出，地方民歌《茉莉花》《小河淌水》《康定情歌》获记录改配）；分吹、拉、弹、打四声部的‘现代民族管弦乐’原型确立；新歌剧（《白毛女》）吸收秦腔、秧歌调并与西洋交响乐队观念混成。",
+        "en": "Emergence of signed modern composers and fixed scores within regional ensembles (Guangdong masterpieces like Dragon Boat Race and Autumn Moon on Calm Lake); field collection and concert harmonization of folk songs; four-section modern Chinese orchestra architecture; new folk-opera synthesis blending regional singing with symphonic accompaniment."
+      },
+      "interpretation": {
+        "zh": "民国时代奠定了我们今日熟悉的一切现当代音乐基础语汇——无论民族管弦乐队编配、独立‘音乐会听觉习惯’，还是‘采集、记谱、整理民歌’的话语方法皆溯源于此。",
+        "en": "Republican musicians forged the foundational vocabulary of modern Chinese musical life—orchestral sectionality, signed concert repertory, and organized folksong collection."
+      },
+      "reflectionQuestion": {
+        "zh": "比较明清民间茶馆偶兴丝竹‘各行其是、随机加花’与民国出版《弦歌必读》印谱、乃至现代民族管弦乐定谱合奏：记谱和指挥怎样改变演奏者即兴空间？",
+        "en": "How did printed Republican scores (like Qiu Hechou's Xiange Bidu) and the four-section modern Chinese orchestra alter the improvisation freedom characteristic of older silk-and-bamboo clubs?"
+      },
+      "musicalEvidence": [
+        {
+          "id": "orchestra",
+          "kind": "record",
+          "label": {
+            "zh": "现代民族管弦乐（1920s–30s上海先声）",
+            "en": "Modern Chinese Orchestra (1920s–30s Shanghai)"
+          },
+          "note": {
+            "zh": "阐述大同乐会等早期建制并关联多支现存民族乐团试听",
+            "en": "Traces Datong experiments and links directly to playable orchestral tracks"
+          }
+        },
+        {
+          "id": "panyu-yu-da-bajiao",
+          "kind": "record",
+          "label": {
+            "zh": "《雨打芭蕉》· 约1917–1921刊谱与试听",
+            "en": "Rain on the Plantain Leaves (c. 1917–21 score · playable)"
+          },
+          "note": {
+            "zh": "丘鹤俦《弦歌必读》早期广东音乐印谱实据（附76–325秒自动截停实听）",
+            "en": "Early printed Guangdong score paired with 76–325s verified CCTV excerpt"
+          }
+        },
+        {
+          "id": "mei-tour",
+          "kind": "historical",
+          "label": {
+            "zh": "梅兰芳访美演出（1930年）",
+            "en": "Mei Lanfang's 1930 US Tour"
+          },
+          "note": {
+            "zh": "把中国传统戏曲体系推介至西方现代剧场与批评视野里程碑",
+            "en": "Landmark cross-cultural staging of Peking opera in American theatres"
+          }
+        },
+        {
+          "id": "roc-yanan-white-haired-girl",
+          "kind": "historical",
+          "label": {
+            "zh": "歌剧《白毛女》延安首演（1945年）",
+            "en": "The White-Haired Girl premiere (1945)"
+          },
+          "note": {
+            "zh": "融合华北民歌戏曲音调与西方歌剧剧式的近现代体制实验",
+            "en": "Wartime synthesis merging northern folk-opera idioms with modern opera form"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "course1",
+          "pages": "19"
+        },
+        {
+          "id": "course3",
+          "pages": "4"
+        },
+        {
+          "id": "course6",
+          "pages": "9, 12, 17"
+        },
+        {
+          "id": "hist-shcm-founding"
+        },
+        {
+          "id": "hkco"
+        },
+        {
+          "id": "timeline-orchestra"
+        },
+        {
+          "id": "south-rain-score"
+        },
+        {
+          "id": "hist-mei-tour"
+        },
+        {
+          "id": "hist-yanan-white-haired"
+        }
+      ]
+    },
+    "prc": {
+      "eraId": "prc",
+      "phaseId": "modern-contemporary",
+      "spanLabel": {
+        "zh": "1949年至今",
+        "en": "1949–Present"
+      },
+      "theme": {
+        "zh": "田野录音抢救、现代民族乐团协奏化发展、航天与国际舞台传播以及非遗名录保护共同塑造当代中国声景。",
+        "en": "Field recording rescue, professionalized Chinese orchestral scoring, space-age global reach, and ICH protection shape China's living soundscape today."
+      },
+      "summary": {
+        "zh": "1949年以后国家音乐机构与录音工程使大批即将散佚的民间巨作获得史上首次精确声学定格：1950年秋杨荫浏用钢丝录音机抢救阿炳《二泉映月》等六曲，1951年启动新疆《十二木卡姆》全面采录。在创作演绎端，专业民族乐团暨音院名家推出大批兼具地方风骨与现代交响张力的器乐经典（如1953《百鸟朝凤》、1980《龙腾虎跃》、1978出土后仿制演奏的编钟《楚商》）；1977年管平湖演奏《流水》随旅行者号深空发射象征中华音乐直抵全球乃至宇宙视野，而2000年代以降国家级与联合国教科文组织非遗保护体系（古琴2003/2008、昆曲2001/2008、南音2009、京剧2010等）则与当代多元跨界舞台并肩塑造今日中国音乐图景。",
+        "en": "From 1949 onward, state fieldwork and modern recording rescued endangered vernacular masterpieces: Yang Yinliu's 1950 wire recording captured Abing's Moon Reflected on Second Spring, and 1951 projects documented the Twelve Muqams in Xinjiang. Professional orchestras and conservatory virtuosos elevated regional forms onto concert stages (Calling of the Phoenixes 1953, Dragon Soaring Tiger Leaping 1980, replicated chime composition Chu Shang 1978). In 1977, Guan Pinghu's Flowing Water sailed into interstellar space on Voyager; since the 2000s, UNESCO and national ICH safeguards preserve regional and minority arts alongside digital and global fusion."
+      },
+      "historicalContext": {
+        "zh": "新中国建立大型国家歌舞团及音院研究网，经历1950–60年代民族音乐大规模普查与舞台化整编（《东方红》等史诗制作）、改革开放后海外巡演及新民乐跨界潮（吴蛮、谭盾等），以及21世纪国家级四批非遗与数字媒体保存体系。",
+        "en": "State arts institutes drove nationwide fieldwork and concert professionalization from the 1950s through post-1978 global exchange, culminating in twenty-first-century UNESCO/national ICH archiving and multimedia circulation."
+      },
+      "historicalDrivers": {
+        "zh": "钢丝/磁带至数字录音技术对即兴口传变体之精微捕捉、民族管弦乐标准化调音（十二平均律改良民族乐器）、多民族采风政策对少数民族歌舞暨长诗乐系梳理，以及非遗申报体系下‘原生态保护’与‘现代舞台化’的持续对话。",
+        "en": "Magnetic-to-digital recording capturing nuances of oral phrasing; standardized orchestral tuning of reformed instruments; state documentation of ethnic minority music (Muqam, long-song, Dong/Miao/Yi ensembles); and ongoing dialogue between heritage preservation and modern concertization."
+      },
+      "musicalTransformations": {
+        "zh": "独奏暨民间小调大规模升级为附带交响/民族乐团协奏的高技术音乐会作品；音色上普遍采用钢丝尼龙弦、扩大音域与半音键孔改良以适应大型音乐厅；在传播场域方面，传统民间艺人绝唱通过档案唱片、影视广播、乃至流媒体成为跨越代际与国界共享的文化标识。",
+        "en": "Expansion of folk songs and solo improvisations into high-virtuosity concertos backed by full orchestras; instrument acoustic modernization (steel-nylon strings, keyed winds, chromatic bells); transformation of personal or village performances into globally accessible archival and streaming icons."
+      },
+      "interpretation": {
+        "zh": "近当代并不只是传统音乐的‘末端’，相反正是录音工程、舞台重编、学术打谱、少数民族声景整理与非遗机制，让先秦迄明清三千年的音乐记忆得以被今天地图前的每一次点击真正‘听见’。",
+        "en": "Rather than merely closing history, modern recording technology, archival fieldwork, orchestral reimagining, and ICH protections are precisely what let every earlier layer in this atlas be genuinely heard today."
+      },
+      "reflectionQuestion": {
+        "zh": "点击地图上同时涵盖‘1950年阿炳历史采录事件’、‘2023音乐厅交响打击乐《龙腾虎跃》’与‘非遗名录剧种’的现代曲卡：录音保存、舞台交响化改编和非遗保护之间怎样平衡‘活态变迁’与‘本真记忆’？",
+        "en": "Exploring modern tracks from Abing's 1950 archival recording to orchestral concert spectacles and UNESCO-inscribed theatres, how do preservation, concert adaptation, and heritage listing balance living change against historical memory?"
+      },
+      "musicalEvidence": [
+        {
+          "id": "abing-recording",
+          "kind": "event",
+          "label": {
+            "zh": "1950年阿炳录制《二泉映月》-> 站内直听",
+            "en": "1950 Abing recording -> Moon Reflected audio"
+          },
+          "note": {
+            "zh": "定位无锡并开启站内直接播放的MP3二胡音频与馆藏链接",
+            "en": "Opens Wuxi card linking 1950 archival rescue with bundled erhu MP3"
+          }
+        },
+        {
+          "id": "prc-xinjiang-muqam-project",
+          "kind": "historical",
+          "label": {
+            "zh": "1951年新疆《十二木卡姆》采录整理启动",
+            "en": "1951 Twelve Muqams documentation project"
+          },
+          "note": {
+            "zh": "代表多民族长篇古典套曲首次系统钢丝录音抢救里程碑",
+            "en": "Landmark field rescue of Uyghur classical Muqam suites"
+          }
+        },
+        {
+          "id": "voyager",
+          "kind": "event",
+          "label": {
+            "zh": "1977年旅行者号发射《流水》-> 站内直听",
+            "en": "1977 Voyager launch -> Flowing Water audio"
+          },
+          "note": {
+            "zh": "管平湖1950s演奏随金唱片远航与站内古琴直接试听对照",
+            "en": "Links 1977 interstellar broadcast milestone to playable guqin track"
+          }
+        },
+        {
+          "id": "dragon-drum",
+          "kind": "record",
+          "label": {
+            "zh": "《龙腾虎跃》· 现代打击乐协奏（可试听）",
+            "en": "Dragon Soaring, Tiger Leaping · modern concert audio"
+          },
+          "note": {
+            "zh": "浙东锣鼓素材融合交响乐团协奏展现近现代大型舞台改制",
+            "en": "Demonstrates regional percussion transformed into symphonic concert spectacle"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "id": "course1",
+          "pages": "18–19"
+        },
+        {
+          "id": "course2",
+          "pages": "6, 12–13"
+        },
+        {
+          "id": "course3",
+          "pages": "4"
+        },
+        {
+          "id": "course5",
+          "pages": "26–28"
+        },
+        {
+          "id": "course6",
+          "pages": "7, 17"
+        },
+        {
+          "id": "course7",
+          "pages": "6"
+        },
+        {
+          "id": "abing"
+        },
+        {
+          "id": "hist-muqam-project"
+        },
+        {
+          "id": "nasa"
+        },
+        {
+          "id": "ich-guqin"
+        },
+        {
+          "id": "kunqu"
+        },
+        {
+          "id": "nanyin"
+        },
+        {
+          "id": "jingju"
+        },
+        {
+          "id": "gso-dragon"
+        }
+      ]
+    }
+  }
+}

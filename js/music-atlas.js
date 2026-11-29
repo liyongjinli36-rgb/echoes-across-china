@@ -40,13 +40,16 @@ function normalized(value) {
 }
 
 class MusicAtlas extends window.HistoricalAtlasController {
-  constructor(eras, records, events, sources, registry, comparisons, historical, origins) {
+  constructor(eras, records, events, sources, registry, comparisons, historical, origins, narrative) {
     super({ mapOnly: true });
     this.eras = eras;
     this.eraById = new Map(eras.map(era => [era.id, era]));
     this.records = [...records,...historical];
     this.events = events.filter(event => event.type !== 'heritage');
     this.sources = sources;
+    this.narrative = narrative;
+    this.phaseById = new Map(narrative.phases.map(phase => [phase.id, phase]));
+    this.phaseByEra = new Map(narrative.phases.flatMap(phase => phase.eraIds.map(id => [id, phase])));
     this.registry = buildRegistry(registry,origins);
     this.comparisons = comparisons;
     this.registryPage = 0;
@@ -331,6 +334,7 @@ class MusicAtlas extends window.HistoricalAtlasController {
     document.documentElement.style.setProperty('--dynasty-accent',dynasty.tint);
     this._revealScrubberYear();
     this._syncScrubberUi();
+    this.renderHistoryNarrative(era);
     this.renderLists();
     this.renderRegistry();
     this.renderMarkers();
@@ -338,6 +342,141 @@ class MusicAtlas extends window.HistoricalAtlasController {
     this.renderSearch();
     this.renderGuide();
     this.syncUrl();
+  }
+
+  openCatalogItem(target) {
+    if (!target) return;
+    const filterKey = target.work ? 'events' : target.category;
+    if (filterKey && !this.filters.has(filterKey)) {
+      this.filters.add(filterKey);
+      this.renderFilters();
+    }
+    this.stopAutoplay();
+    this.selectGuide(-1);
+    this.selectItem(target, { focus: true });
+  }
+
+  buildSourceList(entries) {
+    const list = node('ul');
+    const seen = new Set();
+    for (const { id, pages } of entries || []) {
+      const display = this.sources[id];
+      if (!display || seen.has(id)) continue;
+      seen.add(id);
+      const label = this.l(display.title) + (pages ? ' · ' + this.t('page').replace('{pages}', pages) : '');
+      const li = node('li');
+      li.append(display.url ? external(label, display.url) : document.createTextNode(label));
+      list.append(li);
+    }
+    return list;
+  }
+
+  renderHistoryNarrative(era) {
+    const nav = el('history-phase-nav');
+    const module = el('music-history-module');
+    if (!nav || !module || !this.narrative) return;
+    const allPeriods = this.state.mode === 'all';
+    const activePhase = this.phaseByEra.get(era.id);
+    const renderKey = allPeriods ? 'all' : era.id;
+    const wasOpen = module.dataset.renderedEra === renderKey && (module.querySelector('.history-narrative-details')?.open ?? false);
+    module.dataset.renderedEra = renderKey;
+    nav.replaceChildren(...this.narrative.phases.map(phase => {
+      const btn = button(this.t(`phase-${phase.id}`), () => {
+        const targetEra = !allPeriods && phase.eraIds.includes(this.state.eraId) ? this.state.eraId : phase.eraIds[0];
+        this.selectEra(targetEra);
+      }, 'history-phase-pill');
+      btn.dataset.phase = phase.id;
+      btn.title = `${this.l(phase.title)} (${this.l(phase.periodLabel)})`;
+      btn.setAttribute('aria-pressed', String(!allPeriods && activePhase?.id === phase.id));
+      return btn;
+    }));
+    module.replaceChildren();
+    if (allPeriods) {
+      const heading = node('h3', this.t('historyAllPhasesTitle'));
+      heading.id = 'history-module-heading';
+      const note = node('p', this.l(this.narrative.pedagogicalNote), 'history-pedagogy-note');
+      const list = node('ul', '', 'history-phase-list');
+      for (const phase of this.narrative.phases) {
+        const li = node('li');
+        const row = button(this.l(phase.title), () => this.selectEra(phase.eraIds[0]), 'music-row');
+        row.dataset.phase = phase.id;
+        row.append(node('small', `${this.l(phase.periodLabel)} · ${this.l(phase.coreTheme)}`));
+        li.append(row);
+        list.append(li);
+      }
+      module.append(heading, note, list);
+      return;
+    }
+    const period = this.narrative.periods[era.id];
+    if (!period || !activePhase) return;
+    const header = node('div', '', 'history-module-header');
+    const heading = node('h3', `${this.t('historyModuleTitle')} · ${this.l(era.title)}`);
+    heading.id = 'history-module-heading';
+    header.append(heading, node('span', this.l(activePhase.title), 'history-phase-tag'));
+    const subnav = node('div', '', 'history-era-subnav');
+    subnav.setAttribute('aria-label', this.t('historyPhaseEraNav'));
+    for (const eraId of activePhase.eraIds) {
+      const targetEra = this.eraById.get(eraId);
+      if (!targetEra) continue;
+      const chip = button(this.l(targetEra.title), () => this.selectEra(eraId), 'history-era-chip');
+      chip.dataset.era = eraId;
+      if (eraId === era.id) chip.setAttribute('aria-current', 'true');
+      subnav.append(chip);
+    }
+    const themeLine = node('p', '', 'history-theme-line');
+    const themeLabel = node('strong', `${this.t('historyPeriodTheme')}${this.locale === 'en' ? ': ' : '：'}`);
+    themeLine.append(themeLabel, document.createTextNode(this.l(period.theme)));
+    const summaryCopy = node('p', this.l(period.summary), 'history-summary-copy');
+    const evidenceBlock = node('div', '', 'history-evidence-block');
+    evidenceBlock.append(node('h4', this.t('historyEvidence')));
+    const evidenceList = node('div', '', 'history-evidence-list');
+    let hasPlayable = false;
+    for (const item of period.musicalEvidence) {
+      const target = item.kind === 'event' ? this.eventsById.get(item.id) : this.recordsById.get(item.id);
+      const targetRec = target?.work ? this.recordsById.get(target.work) : target;
+      const playable = Boolean(targetRec?.media || targetRec?.relatedWorks?.length || targetRec?.watch || targetRec?.listen);
+      if (playable) hasPlayable = true;
+      const btn = button('', () => this.openCatalogItem(target), 'history-evidence-btn');
+      btn.dataset.evidence = item.id;
+      const top = node('div', '', 'history-evidence-top');
+      top.append(
+        node('span', this.t(playable ? 'historyPlayableBadge' : 'historyEvidenceBadge'), `history-evidence-badge${playable ? ' is-playable' : ''}`),
+        node('span', this.l(item.label))
+      );
+      btn.append(top, node('small', this.l(item.note)));
+      evidenceList.append(btn);
+    }
+    evidenceBlock.append(evidenceList);
+    if (hasPlayable) evidenceBlock.append(node('p', this.t('historyPlayGuide'), 'catalog-note history-play-guide'));
+
+    const details = node('details', '', 'history-narrative-details');
+    details.open = wasOpen;
+    details.append(node('summary', this.t('historyCausalDetails')));
+    for (const [labelKey, copy] of [
+      ['historyContext', period.historicalContext],
+      ['historyDrivers', period.historicalDrivers],
+      ['historyTransformations', period.musicalTransformations],
+      ['historyInterpretation', period.interpretation],
+    ]) {
+      const sec = node('div', '', 'history-causal-section');
+      sec.append(node('h4', this.t(labelKey)), node('p', this.l(copy)));
+      details.append(sec);
+    }
+    const refl = node('div', '', 'history-reflection-box');
+    refl.append(node('strong', this.t('historyReflection')), node('p', this.l(period.reflectionQuestion)));
+    details.append(refl);
+    const continuity = node('div', '', 'history-causal-section');
+    continuity.append(
+      node('h4', this.t('historyContinuity')),
+      node('p', this.l(activePhase.continuityNote)),
+      node('p', this.l(this.narrative.pedagogicalNote), 'catalog-note')
+    );
+    details.append(continuity);
+    const refsSec = node('div', '', 'history-causal-section');
+    refsSec.append(node('h4', this.t('historySources')), this.buildSourceList(period.sources));
+    details.append(refsSec);
+
+    module.append(header, subnav, themeLine, summaryCopy, evidenceBlock, details);
   }
 
   snapshotPeriod(era, dynasty, key) {
@@ -567,6 +706,8 @@ class MusicAtlas extends window.HistoricalAtlasController {
     if (this.selection && all.includes(this.selection)) {
       all.splice(all.indexOf(this.selection),1);
       all.push(this.selection);
+    } else if (this.selection && !this.selection.registered) {
+      all.push(this.selection);
     }
     for (const item of all) {
       const record = item.work ? this.recordsById.get(item.work) : item;
@@ -703,8 +844,19 @@ class MusicAtlas extends window.HistoricalAtlasController {
     const place = node('p', `${this.l(location.name)} · ${this.l(location.role)}`, 'music-card-place');
     place.append(button(this.t('focus'), () => this._panToward(...location.coordinates), 'music-inline'));
     body.append(place);
-    const siblings = this.visibleRecords().filter(r => r !== record && r.media && r.location.coordinates.join() === location.coordinates.join());
-    if (record.media && siblings.length) {
+    const relatedIds = new Set(record.relatedWorks || []);
+    if (relatedIds.size) {
+      const linked = node('div','','same-place-works');
+      linked.append(node('strong',this.t('relatedWorks')));
+      for (const id of relatedIds) {
+        const target = this.recordsById.get(id);
+        if (!target) continue;
+        linked.append(button(`${this.l(target.title)} · ${this.l(target.location.name)}`, () => this.openCatalogItem(target), 'music-inline'));
+      }
+      body.append(linked);
+    }
+    const siblings = this.visibleRecords().filter(r => r !== record && r.media && !relatedIds.has(r.id) && r.location.coordinates.join() === location.coordinates.join());
+    if ((record.media || !relatedIds.size) && siblings.length) {
       const related = node('div','','same-place-works');
       related.append(node('strong',this.t('samePlace')));
       for (const r of siblings) related.append(button(this.l(r.title),() => this.selectItem(r),'music-inline'));
@@ -726,19 +878,8 @@ class MusicAtlas extends window.HistoricalAtlasController {
     refs.dataset.section = 'references';
     refs.open = existing.get('references') ?? Boolean(record.isEvidence);
     refs.append(node('summary',this.t('references')));
-    const list = node('ul');
     const allSources = [...item.sources, ...(item === record ? [] : record.sources)];
-    const seen = new Set();
-    for (const { id, pages } of allSources) {
-      const display = this.sources[id];
-      if (seen.has(id)) continue;
-      seen.add(id);
-      const label = this.l(display.title) + (pages ? ' · ' + this.t('page').replace('{pages}',pages) : '');
-      const li = node('li');
-      li.append(display.url ? external(label,display.url) : document.createTextNode(label));
-      list.append(li);
-    }
-    refs.append(list);
+    refs.append(this.buildSourceList(allSources));
     body.append(refs);
   }
 
@@ -1378,7 +1519,7 @@ document.documentElement.lang = locale === 'en' ? 'en' : 'zh-CN';
 document.title = text('title',locale);
 loading.textContent = text('loading',locale);
 
-Promise.all(['data/era-map-config.json','data/music/records.json','data/music/events.json','data/music/sources.json','data/music/registry.json','data/music/regional-comparisons.json','data/music/historical-records.json','data/music/origins.json'].map(async url => {
+Promise.all(['data/era-map-config.json','data/music/records.json','data/music/events.json','data/music/sources.json','data/music/registry.json','data/music/regional-comparisons.json','data/music/historical-records.json','data/music/origins.json','data/music/history-narrative.json'].map(async url => {
   const response = await fetch(url);
   if (!response.ok) throw new Error(`Failed to load ${url}`);
   return response.json();

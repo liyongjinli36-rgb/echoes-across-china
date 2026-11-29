@@ -1528,17 +1528,17 @@
   },
   "recording-jiangnan-zhonghua-liuban": {
     "title": {
-      "zh": "丝竹合奏团 · 中花六板演出原页",
-      "en": "Silk and Bamboo Ensemble · Zhonghua Liuban performance"
+      "zh": "日内瓦高等音乐学院丝竹乐团 · 2025年10月20日丝路青年音韵会录影（06:05起《中花六板》等江南丝竹合奏）",
+      "en": "HEM Geneva Silk and Bamboo Ensemble · Concert recording, 20 Oct 2025 (ensemble entry at 06:05)"
     },
-    "url": "https://www.youtube.com/watch?v=J2WkQyzwSv4"
+    "url": "https://www.youtube.com/watch?v=J2WkQyzwSv4&t=365s"
   },
   "recording-nanyin-meihuacao": {
     "title": {
-      "zh": "台大演讲网 · 音乐学研究所二十周年音乐会",
-      "en": "NTU Speech · Graduate Institute of Musicology anniversary concert"
+      "zh": "台大演讲网 · 音乐学研究所二十周年音乐会（34:00起《梅花操》）",
+      "en": "NTU Speech · Graduate Institute of Musicology anniversary concert (Meihua Cao from 34:00)"
     },
-    "url": "https://www.youtube.com/watch?v=B7rDQZMqOoM&t=1291s"
+    "url": "https://www.youtube.com/watch?v=B7rDQZMqOoM&t=2040s"
   },
   "hist-qing-peach-fan": {
     "title": {
@@ -2498,5 +2498,68 @@
       "en": "CCTV Splendour of Chinese Music · Kara Jorga, item 6 in the Xinjiang programme"
     },
     "url": "https://tv.cctv.com/2011/03/29/VIDEJoOuBP6eUbaSUtXvnxkF110329.shtml"
+  },
+  "primary-zhouli-bayin": {
+    "title": {
+      "zh": "《周礼·春官宗伯·大师》（六律、五声与八音分类）",
+      "en": "Rites of Zhou (Zhouli, Chunguan Zongbo: Grand Music Master · Six Pitch-pipes, Five Tones, and Eight Sounds)"
+    },
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E7%A6%AE/%E6%98%A5%E5%AE%98%E5%AE%97%E4%BC%AF"
+  },
+  "primary-liji-yueji": {
+    "title": {
+      "zh": "《礼记·乐记》（礼乐制度与声音政教论）",
+      "en": "Book of Rites (Liji, Record of Music · Ritual-musical order and ethics)"
+    },
+    "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E6%A8%82%E8%A8%98"
+  },
+  "primary-hanshu-liyue": {
+    "title": {
+      "zh": "《汉书·卷二十二·礼乐志》（秦官延续与西汉立乐府、采诗夜诵）",
+      "en": "Book of Han (Hanshu, juan 22 · Treatise on Rites and Music: Qin antecedents and Emperor Wu’s Music Bureau)"
+    },
+    "url": "https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8/%E5%8D%B7022"
+  },
+  "primary-suishu-yinyue": {
+    "title": {
+      "zh": "《隋书·卷十五·音乐志下》（七部乐与九部乐编制）",
+      "en": "Book of Sui (Suishu, juan 15 · Treatise on Music: Seven and Nine Musical Divisions)"
+    },
+    "url": "https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B715"
+  },
+  "primary-xintangshu-liyue": {
+    "title": {
+      "zh": "《新唐书·卷二十二·礼乐志》（十部伎、坐立部伎与梨园）",
+      "en": "New Book of Tang (Xin Tangshu, juan 22 · Treatise on Rites and Music: Ten Divisions, Seated/Standing Ensembles, and the Pear Garden)"
+    },
+    "url": "https://zh.wikisource.org/wiki/%E6%96%B0%E5%94%90%E6%9B%B8/%E5%8D%B7022"
+  },
+  "primary-dongjing-menghualu": {
+    "title": {
+      "zh": "孟元老《东京梦华录》（北宋汴京瓦子勾栏与市井伎艺）",
+      "en": "Meng Yuanlao, Dreams of Splendour of the Eastern Capital (Northern Song Bianjing entertainment precincts and enclosures)"
+    },
+    "url": "https://zh.wikisource.org/wiki/%E6%9D%B1%E4%BA%AC%E5%A4%A2%E8%8F%AF%E9%8C%84"
+  },
+  "primary-nanci-xulu": {
+    "title": {
+      "zh": "徐渭《南词叙录》（1559年成书，记昆山、弋阳诸声腔流变）",
+      "en": "Xu Wei, Account of Southern Drama (Nanci Xulu, 1559 · Kunshan and Yiyang regional vocal systems)"
+    },
+    "url": "https://zh.wikisource.org/wiki/%E5%8D%97%E8%A9%9E%E6%95%98%E9%8C%84"
+  },
+  "hist-shcm-founding": {
+    "title": {
+      "zh": "上海音乐学院官方历史沿革（1927年蔡元培、萧友梅创办国立音乐院）",
+      "en": "Shanghai Conservatory of Music · Institutional history (1927 founding of National Conservatory by Cai Yuanpei and Xiao Youmei)"
+    },
+    "url": "https://xxgk.shcmusic.edu.cn/1w1w6lsyg/list.htm"
+  },
+  "ich-guqin": {
+    "title": {
+      "zh": "中国非物质文化遗产网 · 古琴艺术（2006年第一批国家级名录）",
+      "en": "China Intangible Cultural Heritage · Art of Guqin (First National List, 2006; UNESCO Proclamation 2003 / Representative List 2008)"
+    },
+    "url": "https://www.ihchina.cn/project_details/12484/"
   }
 }

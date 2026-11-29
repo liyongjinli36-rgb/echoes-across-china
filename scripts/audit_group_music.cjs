@@ -12,6 +12,7 @@ const events = load('events');
 const origins = load('origins');
 const registry = load('registry');
 const comparisons = load('regional-comparisons');
+const narrative = load('history-narrative');
 const references = new Map(Object.keys(sources).map(id => [id, []]));
 const issues = [];
 const rows = [];
@@ -138,6 +139,11 @@ for (const [code, o] of Object.entries(origins)) {
   if (urlOf(o.url)?.protocol !== 'https:') issue(code, '历史起源网址无效');
 }
 for (const c of comparisons) for (const id of c.records) if (!ids.has(id)) issue(id, '对听对象不存在');
+for (const p of narrative.phases) citations('phase:' + p.id, p.sources);
+for (const per of Object.values(narrative.periods)) {
+  citations('period:' + per.eraId, per.sources);
+  for (const ev of per.musicalEvidence) if (!ids.has(ev.id) && !events.some(e => e.id === ev.id)) issue(ev.id, '叙事证据不存在');
+}
 
 async function readWeb(url, asJSON = false) {
   const response = await fetch(url, {signal: AbortSignal.timeout(14000), headers: {'User-Agent': 'Mozilla/5.0'}});
