@@ -81,6 +81,7 @@
 .music-zoom { display: flex; gap: .3rem; }
 .music-zoom button { min-height: 32px; min-width: 32px; font-size: .85rem; }
 
+.music-atlas #viewport-frame, .music-atlas #atlas-svg { overscroll-behavior: none; }
 .music-atlas #atlas-svg { touch-action: none; }
 .music-city { scale: var(--music-unit, 1); pointer-events: none; }
 .music-city circle { fill: #493b32; }

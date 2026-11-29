@@ -580,7 +580,6 @@ class MusicAtlas extends window.HistoricalAtlasController {
         'aria-pressed':String(this.selection === item),
       },group);
       const activate = () => this.selectItem(item);
-      pin.addEventListener('pointerdown', event => event.stopPropagation());
       pin.addEventListener('click', activate);
       pin.addEventListener('keydown', event => {
         if (event.key === 'Enter' || event.key === ' ') {
@@ -608,7 +607,48 @@ class MusicAtlas extends window.HistoricalAtlasController {
     }
   }
 
+  /** Keep the viewport center within the SVG map bounds so borders stay reachable without losing the map. */
+  _clampCamera(cam) {
+    if (!cam) return cam;
+    const cx = Math.max(0, Math.min(1000, cam.x + cam.w * 0.5));
+    const cy = Math.max(0, Math.min(700, cam.y + cam.h * 0.5));
+    return { ...cam, x: cx - cam.w * 0.5, y: cy - cam.h * 0.5 };
+  }
+
+  _svgScale(cam = this.camera) {
+    const rect = this._cameraViewportRect || this._getUnscaledSvgRect();
+    if (!rect || !rect.width || !rect.height) return 1;
+    this._cameraViewportRect = rect;
+    return Math.min(rect.width / cam.w, rect.height / cam.h);
+  }
+
+  /** Shift camera by CSS pixel deltas (positive dx/dy moves the viewport east/south). */
+  _panByCssDelta(dx, dy) {
+    const scale = this._svgScale();
+    this.camera = this._clampCamera({
+      ...this.camera,
+      x: this.camera.x + dx / scale,
+      y: this.camera.y + dy / scale,
+    });
+    this._scheduleCameraUpdate();
+  }
+
+  _zoomedCamera(factor, clientX, clientY, cam = this.camera) {
+    if (!Number.isFinite(factor) || factor <= 0) return cam;
+    const [mx, my] = this._clientToSvgPoint(clientX, clientY, cam);
+    const nextW = Math.max(50, Math.min(1300, cam.w / factor));
+    const k = nextW / cam.w;
+    return this._clampCamera({
+      x: mx - (mx - cam.x) * k,
+      y: my - (my - cam.y) * k,
+      w: nextW,
+      h: cam.h * k,
+      zoom: 1000 / nextW,
+    });
+  }
+
   _applyCamera(force) {
+    this.camera = this._clampCamera(this.camera);
     super._applyCamera(force);
     this.resizeMapSymbols();
   }
@@ -1176,42 +1216,158 @@ class MusicAtlas extends window.HistoricalAtlasController {
   }
 
   bindMapControls() {
+    const frame = el('viewport-frame') || this.svg;
     el('zoom-in').onclick = () => this.zoomBy(1.28);
     el('zoom-out').onclick = () => this.zoomBy(1 / 1.28);
     el('act-reset-camera').onclick = () => this._animateCameraTo(this.regionCamera());
-    this.svg.addEventListener('wheel',event => {
+
+    let gestureScale = 1;
+    let isGesturing = false;
+    frame.addEventListener('gesturestart', event => {
       event.preventDefault();
-      const delta = event.deltaY * (event.deltaMode === 1 ? 18 : event.deltaMode === 2 ? 240 : 1);
-      const amount = event.ctrlKey ? delta : Math.max(-220,Math.min(220,delta));
-      this.zoomBy(Math.exp(-amount * (event.ctrlKey ? 0.01 : 0.002)),event.clientX,event.clientY,false);
-    },{passive:false});
-    const pointers = new Map();
-    const point = event => [event.clientX,event.clientY];
-    const metrics = () => {
-      const [a,b] = pointers.values();
-      if (!b) return {centre:a,distance:0};
-      return {centre:[(a[0]+b[0])/2,(a[1]+b[1])/2],distance:Math.max(10,Math.hypot(a[0]-b[0],a[1]-b[1]))};
-    };
-    this.svg.addEventListener('pointerdown',event => {
-      if (event.button !== 0 || pointers.size >= 2) return;
+      isGesturing = true;
+      gestureScale = event.scale || 1;
       this._cancelCameraAnimation();
-      pointers.set(event.pointerId,point(event));
-      this.svg.setPointerCapture(event.pointerId);
     });
-    this.svg.addEventListener('pointermove',event => {
+    frame.addEventListener('gesturechange', event => {
+      event.preventDefault();
+      const nextScale = event.scale || 1;
+      if (gestureScale > 0 && nextScale > 0) {
+        this.zoomBy(nextScale / gestureScale, event.clientX, event.clientY, false);
+      }
+      gestureScale = nextScale;
+    });
+    const endGesture = event => {
+      if (!isGesturing) return;
+      event.preventDefault();
+      isGesturing = false;
+      gestureScale = 1;
+    };
+    frame.addEventListener('gestureend', endGesture);
+    frame.addEventListener('gesturecancel', endGesture);
+
+    frame.addEventListener('wheel', event => {
+      const scrollable = event.target.closest?.('#music-results, .music-legend ul');
+      if (scrollable && scrollable.scrollHeight > scrollable.clientHeight + 1) return;
+      event.preventDefault();
+      const unit = event.deltaMode === 1 ? 30 : event.deltaMode === 2 ? 240 : 1;
+      let dx = event.deltaX * unit;
+      let dy = event.deltaY * unit;
+      if (event.ctrlKey || event.metaKey) {
+        if (!Number.isFinite(dy) || dy === 0) return;
+        this._cancelCameraAnimation();
+        // Trackpad pinch emits ctrl+wheel with small pixel deltas; Ctrl/Cmd + mouse wheel emits larger steps.
+        const isPinch = event.ctrlKey && event.deltaMode === 0 && Math.abs(dy) < 40;
+        const amount = Math.max(-220, Math.min(220, dy));
+        this.zoomBy(Math.exp(-amount * (isPinch ? 0.01 : 0.0025)), event.clientX, event.clientY, false);
+        return;
+      }
+      if (isGesturing) return;
+      if (event.shiftKey && dx === 0) {
+        dx = dy;
+        dy = 0;
+      }
+      if ((!Number.isFinite(dx) || dx === 0) && (!Number.isFinite(dy) || dy === 0)) return;
+      this._cancelCameraAnimation();
+      this._panByCssDelta(dx, dy);
+    }, { passive: false });
+
+    const pointers = new Map();
+    const point = event => [event.clientX, event.clientY];
+    const metrics = () => {
+      const [a, b] = pointers.values();
+      if (!b) return { centre: a, distance: 0 };
+      return { centre: [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], distance: Math.max(10, Math.hypot(a[0] - b[0], a[1] - b[1])) };
+    };
+    let dragOrigin = null;
+    let didPan = false;
+    let suppressClick = false;
+    const capturePointer = pointerId => {
+      try {
+        if (!this.svg.hasPointerCapture?.(pointerId)) this.svg.setPointerCapture(pointerId);
+      } catch (_) {}
+    };
+
+    this.svg.addEventListener('click', event => {
+      if (!suppressClick) return;
+      suppressClick = false;
+      event.stopPropagation();
+      event.preventDefault();
+    }, true);
+
+    this.svg.addEventListener('pointerdown', event => {
+      if ((event.pointerType === 'mouse' && event.button !== 0) || pointers.size >= 2) return;
+      pointers.set(event.pointerId, point(event));
+      if (pointers.size === 1) {
+        dragOrigin = point(event);
+        didPan = false;
+      } else if (pointers.size === 2) {
+        didPan = true;
+        this._cancelCameraAnimation();
+        this.svg.classList.add('is-panning');
+        for (const id of pointers.keys()) capturePointer(id);
+      }
+    });
+
+    window.addEventListener('pointermove', event => {
       if (!pointers.has(event.pointerId)) return;
+      if (pointers.size === 1) {
+        const current = point(event);
+        const previous = pointers.get(event.pointerId);
+        if (!didPan) {
+          if (Math.hypot(current[0] - dragOrigin[0], current[1] - dragOrigin[1]) <= 4) return;
+          didPan = true;
+          this._cancelCameraAnimation();
+          this.svg.classList.add('is-panning');
+          capturePointer(event.pointerId);
+          pointers.set(event.pointerId, current);
+          this._panByCssDelta(dragOrigin[0] - current[0], dragOrigin[1] - current[1]);
+          return;
+        }
+        pointers.set(event.pointerId, current);
+        this._panByCssDelta(previous[0] - current[0], previous[1] - current[1]);
+        return;
+      }
       const before = metrics();
       const anchor = this._clientToSvgPoint(...before.centre);
-      pointers.set(event.pointerId,point(event));
+      pointers.set(event.pointerId, point(event));
       const after = metrics();
-      if (after.distance) this.zoomBy(after.distance / before.distance,...before.centre,false);
-      const target = this._clientToSvgPoint(...after.centre);
-      this.camera = {...this.camera,x:this.camera.x+anchor[0]-target[0],y:this.camera.y+anchor[1]-target[1]};
+      let nextCam = after.distance
+        ? this._zoomedCamera(after.distance / before.distance, ...before.centre, this.camera)
+        : this.camera;
+      const target = this._clientToSvgPoint(...after.centre, nextCam);
+      nextCam = this._clampCamera({
+        ...nextCam,
+        x: nextCam.x + anchor[0] - target[0],
+        y: nextCam.y + anchor[1] - target[1],
+      });
+      this.camera = nextCam;
       this._scheduleCameraUpdate();
     });
-    for (const type of ['pointerup','pointercancel','lostpointercapture']) {
-      this.svg.addEventListener(type,event => {pointers.delete(event.pointerId);});
-    }
+
+    const endPointer = event => {
+      if (!pointers.has(event.pointerId)) return;
+      if (this._camRaf !== null) this._applyCamera();
+      pointers.delete(event.pointerId);
+      try {
+        if (this.svg.hasPointerCapture?.(event.pointerId)) this.svg.releasePointerCapture(event.pointerId);
+      } catch (_) {}
+      if (pointers.size === 1) {
+        dragOrigin = [...pointers.values()][0];
+        didPan = true;
+        return;
+      }
+      if (didPan) {
+        suppressClick = true;
+        setTimeout(() => { suppressClick = false; }, 0);
+      }
+      dragOrigin = null;
+      didPan = false;
+      this.svg.classList.remove('is-panning');
+    };
+    window.addEventListener('pointerup', endPointer);
+    window.addEventListener('pointercancel', endPointer);
+    this.svg.addEventListener('lostpointercapture', endPointer);
     new ResizeObserver(() => this._applyCamera(true)).observe(this.svg);
   }
 }

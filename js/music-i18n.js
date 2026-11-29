@@ -73,7 +73,7 @@ export const strings = {
   milestones: ['音乐史节点', 'Musical milestones'],
   traditions: ['本期发源、发展与记载', 'Origins, developments and evidence in this period'],
   about: ['地图与课程说明', 'About the map and course'],
-  help: ['拖动地图平移，滚轮或双指缩放。点击时期选择概览，拖动时间轴选择年份。左右方向键切换节点，空格播放或暂停。', 'Drag to pan and scroll or pinch to zoom. Choose a period for an overview or drag the timeline for a year. The arrow keys change milestones and Space toggles playback.'],
+  help: ['拖动或双指/滚轮滑动平移地图，双指捏合、按住 Ctrl/Cmd 滚动或使用右下角按钮缩放。点击时期选择概览，拖动时间轴选择年份。左右方向键切换节点，空格播放或暂停。', 'Drag or scroll to pan the map, and pinch, hold Ctrl/Cmd while scrolling, or use the zoom buttons to zoom. Choose a period for an overview or drag the timeline for a year. The arrow keys change milestones and Space toggles playback.'],
   course: ['根据 UCUG 2500 的六套讲义组织。昆曲与京剧以课程导论为入口，由公开戏曲资料补充。', 'Structured around six UCUG 2500 lecture decks. The introduction frames Kunqu and Peking opera, with public heritage and archival sources providing further detail.'],
   upstream: ['地图改编自江山时序', 'Map adapted from Jiangshan Atlas'],
   credits: ['来源与许可', 'Sources and licences'],
