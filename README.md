@@ -18,6 +18,8 @@ Requires Node.js 22 or later and Python 3. The static site has no third-party in
 node scripts/build_atlas.js --check
 node scripts/check_music_atlas.cjs
 node scripts/audit_group_music.cjs
+node scripts/check_music_connections.cjs
+node scripts/check_teaching_cases.cjs
 node scripts/stage_music_atlas.cjs
 python3 -m http.server 8765 --bind 127.0.0.1 --directory dist
 ```
@@ -34,6 +36,22 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory dist
 点击侧栏顶部的“音乐史五大发展阶段”胶囊按钮、时间轴时期色带或在侧栏下拉框选择 19 个历史时期，即可在**音乐发展 / Musical Development** 模块浏览渐进展开的中英文因果史论、点击跳转关联曲目与馆藏文物并直接试听。拖动时间轴下沿或滑块可切换具体年份，也可以直接输入年份（负数表示公元前）。左右按钮逐个跳转音乐史节点，播放按钮按年份依次播放节点。地图上可用鼠标或触屏拖动，也可用滚轮、双指或缩放按钮改变视野。
 
 Use the five developmental-phase pills in the sidebar, click timeline era bands, or select any of the 19 historical periods to view progressive bilingual **Musical Development** analysis with clickable evidence cards and audio links. Drag the lower timeline track or playhead (or type negative numbers for BCE) to inspect specific years, step through historical milestones, pan/zoom the map, and toggle Chinese or English while preserving view state.
+
+## 音乐关联与教学案例 · Connections and teaching cases
+
+打开全国地图时可自由浏览。选中曲目后，**音乐关联**显示当前条目的直接邻居。点节点会更换中心，点线会展开历史与音乐解释、出处及跳转按钮。“定位关联地点”可让当前的地理关系同时进入视野。比较、谱本关系与录音不会自动变成地图路线。图中每次显示五条直接关系，可翻页、按类型筛选或主动展开二阶。虚线框节点及年代标签提示后世音乐。十一条乐种时间线可直接切换到相关年份或时期。
+
+**Musical Connections** opens from any linked entry. Select an edge for its sources or a node to follow the music across periods. Use **Fit linked places** in the map key to see the two ends of each geographic connection. The graph starts with direct neighbours and offers type filters, paging and a second degree. Eleven tradition timelines link evidence, performances and dates to the historical map.
+
+| Teaching case | 简体中文 | English |
+|---|---|---|
+| 京剧的形成与戏曲音乐交流 · The Formation of Peking Opera | [进入](http://127.0.0.1:8765/?lang=zh&study=opera) | [Open study](http://127.0.0.1:8765/?lang=en&study=opera) |
+| 地域音乐、旋律变奏与支声织体 · Regional Music and Melodic Variation | [进入](http://127.0.0.1:8765/?lang=zh&study=regional-music) | [Open study](http://127.0.0.1:8765/?lang=en&study=regional-music) |
+| 古琴《流水》的历史传承与音乐审美 · Flowing Water Across Centuries | [进入](http://127.0.0.1:8765/?lang=zh&study=flowing-water) | [Open study](http://127.0.0.1:8765/?lang=en&study=flowing-water) |
+
+三案分别提供节目时间标记、两组可交互简谱和真实录音波形。播放片段、读图、查出处或继续自由探索均可在原站完成。教学入口在顶部工具栏，课堂导览仍为原有的五站路线。The studies contain timestamped opera excerpts, two score readings and a measured audio waveform. Use **Exit study** to return to the previous exploration. The five-stop classroom guide remains available in the toolbar.
+
+139 条研究关系与 71 条非遗列录关联分别计数。已有 90/96 条核心音乐、62/66 条历史证据、8/8 个年份事件可通过关系图继续探索。Within the core catalogue, 71 works and traditions have a research relationship and another 19 have a documented register link. The connections audit lists every original entry and identifies the remaining evidence gaps. [全库覆盖审计 / Coverage](handoff/music-connections-audit.md) · [谱例、音源与方法 / Research notes](handoff/teaching-cases-research.md) · [验收与截图 / Verification](handoff/final-enhancement-report.md)
 
 ## 音乐史叙事系统 · Musical History Narrative System
 
@@ -89,6 +107,15 @@ node scripts/stage_music_atlas.cjs
 第一项检查 GeoJSON 与编码包是否同步。第二项检查双语字段、引用、时间精度、政权名称译文、快照与受限图层。第三项生成独立的 `dist/` 目录。分发网站时使用 `dist/`，避免将上游 Git 历史或它曾经包含的数据打包到站点。见 [来源与许可](CREDITS.md)。
 
 The first check validates the GeoJSON and encoded bundles. The second checks bilingual fields, citations, time precision, polity translations, snapshot keys and excluded layers. The last command stages a standalone `dist/` directory. Distribute the site from `dist/` to keep upstream Git history and earlier data out of the website. See [sources and licences](CREDITS.md).
+
+发布目录中的研究代码、数据和本地音轨可逐字节校验。Chrome 验收脚本使用 Python Playwright，波形再生成使用 FFmpeg。这两个开发工具不随网页加载。 The two staged checks compare the research files byte for byte. The optional browser test uses Python Playwright and Chrome. Rebuilding the waveform requires FFmpeg.
+
+```sh
+node scripts/check_music_connections.cjs --staged
+node scripts/check_teaching_cases.cjs --staged
+python3 scripts/test_music_research.py
+python3 scripts/analyze_music/flowing_water.py
+```
 
 ### 浏览器验收 · Browser checks
 

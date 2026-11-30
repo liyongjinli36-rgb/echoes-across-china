@@ -19,6 +19,7 @@ const runtime = [
 
 const source = [
   ...runtime, 'README.md', '.gitignore', '.github/workflows/ci.yml',
+  'handoff/music-connections-audit.md','handoff/teaching-cases-research.md','handoff/final-enhancement-report.md','handoff/browser-acceptance.txt','handoff/screenshots',
   '.github/workflows/deploy-pages.yml', 'data/atlas', 'js/atlas_boot.js', 'js/snapshots',
   'scripts/test_music_research.py','scripts/check_music_connections.cjs','scripts/check_teaching_cases.cjs','scripts/analyze_music','scripts/audit_group_music.cjs',
   'scripts/build_atlas.js', 'scripts/import_music_register.py', 'scripts/check_music_atlas.cjs', 'scripts/stage_music_atlas.cjs',

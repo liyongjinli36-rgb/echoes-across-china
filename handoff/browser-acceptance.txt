@@ -1,0 +1,17 @@
+Browser: 158.0.8127.88
+01 PASS  Default map, original pins and 19 eras. No research overlay.
+02 PASS  Peking Opera, three geographic links, evidence, filters, directional graph and optional second degree.
+03 PASS  Peking Opera → Kunqu replaces the center, overlay and historical context.
+04 PASS  Later nodes carry distinct date labels. Period and exactly dated steps update the basemap.
+05 PASS  Closing the card removes all temporary lines, pins and marker styling.
+06 PASS  Three choices, previous/next, study geography and restoration of free exploration.
+07 PASS  All direct links, eight checked cues, both labeled score readings and the measured waveform.
+08 PASS  Language changes preserve camera, year, selection, case, active step, graph filter and timeline.
+   Guangdong publisher player: {'status': 'playing', 'seconds': 76.020505}
+09 PASS  Local playback starts at 4/24 s, stops at its bound, survives translation, and tears down on navigation. Publisher failure retains the original link.
+10 PASS  Original timeline, phases, layers, zoom/pan, search, register, comparisons, tour, player, 390 and 320 px.
+Connection integrity passed. {"core":90,"historical":62,"events":8,"nodes":26,"edges":139,"registryRows":68,"registerLinks":71,"timelines":11}
+Teaching cases passed: 3 bilingual studies, 6 bounded excerpts, 8 opera cues, 2 source-based score readings, 320 verified audio bins.
+11 PASS  Cross-file IDs, references, chronology, figures, audio hash and staged copies passed.
+   Runtime coverage: {"music": 90, "historical": 62, "register": 68, "timelines": 11}
+12 PASS  Coverage extends across the atlas. Laoting drum song has a clickable independent timeline.
