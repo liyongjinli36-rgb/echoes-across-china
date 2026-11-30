@@ -2,6 +2,25 @@ import { byId, tr, element, action, svg, activateSvg, reveal, kindLabel } from '
 import { registerSources } from './music-registry.js';
 
 const pageSize = 5;
+const developmentalTypes = new Set(['transmission', 'development', 'fusion', 'influence', 'adaptation', 'variation', 'circulation']);
+const relationPriority = (edge) => edge.directed ? (developmentalTypes.has(edge.type) ? 0 : 1) : 2;
+
+function curvePose(controlPoints, fraction) {
+  let points = controlPoints;
+  while (points.length > 2) {
+    points = points.slice(0, -1).map((point, index) => [
+      point[0] * (1 - fraction) + points[index + 1][0] * fraction,
+      point[1] * (1 - fraction) + points[index + 1][1] * fraction
+    ]);
+  }
+  const [start, end] = points;
+  return {
+    x: start[0] * (1 - fraction) + end[0] * fraction,
+    y: start[1] * (1 - fraction) + end[1] * fraction,
+    angle: Math.atan2(end[1] - start[1], end[0] - start[0]) * 180 / Math.PI
+  };
+}
+
 const statusNames = {
   current: ['当前时期', 'In this period'],
   past: ['较早', 'Earlier'],
@@ -78,7 +97,19 @@ export class ConnectionExplorer {
     return this.atlas.recordsById.get(id) || this.atlas.eventsById.get(id);
   }
   neighbours(id) {
-    return this.byNode.get(id) || [];
+    const family = this.atlas.catalogFamily(id);
+    const root = family?.main.id || id;
+    const members = family?.members.map(item => item.id) || [id];
+    const edges = new Map();
+    for (const member of members) {
+      for (const edge of this.byNode.get(member) || []) {
+        const sourceId = this.atlas.catalogItem(this.lookup(edge.sourceId))?.id || edge.sourceId;
+        const targetId = this.atlas.catalogItem(this.lookup(edge.targetId))?.id || edge.targetId;
+        if (sourceId === targetId || (sourceId !== root && targetId !== root)) continue;
+        edges.set(edge.id, {...edge, sourceId, targetId});
+      }
+    }
+    return [...edges.values()];
   }
   other(edge, id) {
     return edge.sourceId === id ? edge.targetId : edge.sourceId;
@@ -113,6 +144,7 @@ export class ConnectionExplorer {
     return this.eraLabel(item) + ' · ' + this.atlas.spanLabel(t.start, t.end);
   }
   place(item) {
+    item = this.atlas.catalogItem(item);
     // Heritage coordinates describe historical origins, not an applicant or a listing venue.
     if (!item || item.registered || item.id === 'voyager' || item.type === 'heritage') return null;
     return item.location || (item.work ? this.lookup(item.work)?.location : null);
@@ -120,6 +152,10 @@ export class ConnectionExplorer {
   go(id, { year, era, scroll = true, focus = true } = {}) {
     const item = this.lookup(id);
     if (!item) return;
+    if (year == null && era == null && this.atlas.catalogFamily(item)?.members.length > 1) {
+      this.atlas.selectItem(item, {keepTime:true, reveal:scroll, focus});
+      return;
+    }
     const a = this.atlas,
       t = this.time(item);
     a.stopAutoplay();
@@ -151,7 +187,8 @@ export class ConnectionExplorer {
     body.append(element('p', a.l(item.uncertainty), 'catalog-note'), a.buildSourceList(item.sources));
   }
   filtered(id) {
-    return this.neighbours(id).filter((edge) => !this.filter || edge.type === this.filter);
+    return this.neighbours(id).filter((edge) => !this.filter || edge.type === this.filter)
+      .sort((left, right) => relationPriority(left) - relationPriority(right));
   }
   graphPage() {
     const list = this.filtered(this.center);
@@ -175,7 +212,7 @@ export class ConnectionExplorer {
   }
   render() {
     const a = this.atlas,
-      id = a.selection?.id;
+      id = a.catalogItem(a.selection)?.id;
     if (id !== this.center) this.reset(id);
     const panel = byId('musical-connections'),
       edges = this.neighbours(id);
@@ -209,6 +246,53 @@ export class ConnectionExplorer {
         Object.values(this.timelines).find((steps) => steps.some((s) => s.nodeId === id)))
     );
   }
+  activeRelation(edges) {
+    return edges.find((edge) => edge.id === this.selectedEdge) ||
+      edges.find((edge) => relationPriority(edge) === 0) || edges.find((edge) => edge.directed) || edges[0];
+  }
+  endpointPlace(item) {
+    const location = this.place(item);
+    return location ? this.atlas.l(location.name) : this.t('地点未标定', 'Location unspecified');
+  }
+  chronology(edge) {
+    const left = this.lookup(edge.sourceId), right = this.lookup(edge.targetId);
+    const first = this.time(left), second = this.time(right), a = this.atlas;
+    if (first.start == null || second.start == null)
+      return this.t('时间先后待考，已有年代见两端标注。', 'Chronology uncertain. Available dates appear at each endpoint.');
+    if ((first.end ?? first.start) < second.start)
+      return this.t('时间先后', 'Chronology') + ' · ' + a.l(left.title) + ' → ' + a.l(right.title);
+    if ((second.end ?? second.start) < first.start)
+      return this.t('时间先后', 'Chronology') + ' · ' + a.l(right.title) + ' → ' + a.l(left.title);
+    return this.t('两端年代范围重叠，具体先后依所列证据判断。', 'The date ranges overlap. Ordering depends on the cited evidence.');
+  }
+  relationSummary(edge) {
+    const a = this.atlas, section = element('section', '', 'relation-summary');
+    section.setAttribute('aria-label', this.t('当前所选关系', 'Selected relationship'));
+    section.append(element('strong', kindLabel(a, edge.type), 'relation-summary-kind'));
+    const endpoints = element('div', '', 'relation-endpoints');
+    for (const [index, id] of [edge.sourceId, edge.targetId].entries()) {
+      if (index) endpoints.append(element('span', edge.directed ? '→' : '↔', 'relation-direction-arrow'));
+      const item = this.lookup(id);
+      const label = edge.directed
+        ? (index ? this.t('关系终点', 'Relation target') : this.t('关系起点', 'Relation source'))
+        : (index ? this.t('对照 B', 'Comparison B') : this.t('对照 A', 'Comparison A'));
+      const endpoint = action('', () => this.go(id), 'relation-endpoint ' + (index ? 'is-target' : 'is-source'));
+      endpoint.append(element('small', label), element('strong', a.l(item.title)),
+        element('span', this.endpointPlace(item)), element('time', this.date(item)));
+      endpoints.append(endpoint);
+    }
+    section.append(endpoints);
+    if (edge.directed && !edge.registration) {
+      section.append(element('p', a.l(this.lookup(edge.sourceId).title) + ' → ' +
+        a.l(this.lookup(edge.targetId).title) + ' · ' + kindLabel(a, edge.type), 'relation-direction-statement'));
+      section.append(element('p', a.l(edge.description), 'relation-causal-description'));
+    }
+    section.append(element('p', this.chronology(edge), 'relation-chronology'));
+    if (!edge.directed)
+      section.append(element('p', this.t('此处比较音乐特征，时间排序与传承方向分别判断。',
+        'This link compares musical features. Chronology and transmission are assessed separately.'), 'relation-semantics'));
+    return section;
+  }
   renderNetwork(details, edges, { list, direct, extras }) {
     const a = this.atlas,
       controls = element('div', '', 'network-controls');
@@ -233,6 +317,8 @@ export class ConnectionExplorer {
     hide.setAttribute('aria-pressed', String(this.showMap));
     controls.append(select, hide);
     details.append(controls);
+    const selected = this.activeRelation([...list, ...extras.map((item) => item.edge)]);
+    if (selected) details.append(this.relationSummary(selected));
     this.graph(details, direct, extras);
     const pager = element('div', '', 'graph-pager');
     if (list.length > pageSize) {
@@ -310,8 +396,8 @@ export class ConnectionExplorer {
         viewBox: '0 0 8 8',
         refX: 7,
         refY: 4,
-        markerWidth: 6,
-        markerHeight: 6,
+        markerWidth: 11,
+        markerHeight: 11,
         orient: 'auto-start-reverse'
       },
       defs
@@ -332,7 +418,7 @@ export class ConnectionExplorer {
       const d = `M ${x} ${y} C ${mid} ${y} ${mid} ${end} ${q.x} ${end}`;
       const group = svg(
         'g',
-        { class: 'graph-edge ' + edgeGroup(edge.type), 'data-edge': edge.id, 'data-type': edge.type },
+        { class: 'graph-edge ' + edgeGroup(edge.type) + (edge.id === this.activeRelation(direct)?.id ? ' is-active' : ''), 'data-edge': edge.id, 'data-type': edge.type },
         drawing
       );
       const path = svg('path', { d, class: 'edge-stroke' }, group);
@@ -366,7 +452,7 @@ export class ConnectionExplorer {
         element('strong', a.l(item.title)),
         element(
           'small',
-          center ? this.t('当前条目', 'Selected') : this.t(...statusNames[st]) + ' · ' + this.eraLabel(item)
+          this.endpointPlace(item) + ' · ' + this.date(item)
         )
       );
       obj.append(label);
@@ -391,6 +477,7 @@ export class ConnectionExplorer {
     if (idx >= 0) this.page = Math.floor(idx / pageSize);
     this.atlas.setPanel(true);
     this.render();
+    this.atlas.fitMusicPlaces([edge.sourceId, edge.targetId]);
     const detail = byId('relationship-evidence');
     if (detail) {
       if (fromMap) reveal(detail);
@@ -406,7 +493,7 @@ export class ConnectionExplorer {
       right = this.lookup(edge.targetId);
     section.append(
       element('span', kindLabel(a, edge.type), 'evidence-type ' + edgeGroup(edge.type)),
-      element('h4', a.l(left.title) + (edge.directed ? ' → ' : ' ↔ ') + a.l(right.title))
+      element('h4', this.t('关系证据', 'Relationship evidence'))
     );
     if (edge.registration) {
       section.append(
@@ -496,6 +583,43 @@ export class ConnectionExplorer {
     section.append(list);
     host.append(section);
   }
+  resizeMapRoutes(unit) {
+    for (const route of byId('connection-lines').querySelectorAll('.map-relation')) {
+      for (const marker of route.querySelectorAll('marker')) {
+        marker.setAttribute('markerWidth', 15 * unit);
+        marker.setAttribute('markerHeight', 15 * unit);
+      }
+      for (const symbol of route.querySelectorAll('.map-arrow-symbol'))
+        symbol.setAttribute('transform', `scale(${unit})`);
+      const x = Number(route.dataset.sourceX), y = Number(route.dataset.sourceY);
+      let d, controlPoints;
+      if (route.dataset.samePlace === 'true') {
+        controlPoints = [[x + 9 * unit, y - 3 * unit], [x + 85 * unit, y - 85 * unit], [x - 65 * unit, y - 85 * unit], [x - 9 * unit, y - 4 * unit]];
+        d = `M ${x + 9 * unit} ${y - 3 * unit} C ${x + 85 * unit} ${y - 85 * unit} ${x - 65 * unit} ${y - 85 * unit} ${x - 9 * unit} ${y - 4 * unit}`;
+        const label = route.querySelector('.map-loop-label');
+        label.setAttribute('x', x);
+        label.setAttribute('y', y - 74 * unit);
+        label.setAttribute('font-size', 12 * unit);
+      } else {
+        const tx = Number(route.dataset.targetX), ty = Number(route.dataset.targetY);
+        const dx = tx - x, dy = ty - y, length = Math.hypot(dx, dy);
+        const inset = Math.min(20 * unit, length / 4);
+        const startX = x + dx / length * inset, startY = y + dy / length * inset;
+        const endX = tx - dx / length * inset, endY = ty - dy / length * inset;
+        controlPoints = [[startX, startY], [(x + tx) / 2 - dy * .16, (y + ty) / 2 + dx * .16], [endX, endY]];
+        d = `M ${startX} ${startY} Q ${(x + tx) / 2 - dy * .16} ${(y + ty) / 2 + dx * .16} ${endX} ${endY}`;
+      }
+      for (const path of route.querySelectorAll(':scope > path')) path.setAttribute('d', d);
+      for (const arrow of route.querySelectorAll('.map-fixed-arrow')) {
+        const pose = curvePose(controlPoints, Number(arrow.dataset.fraction));
+        arrow.setAttribute('transform', `translate(${pose.x},${pose.y}) rotate(${pose.angle})`);
+      }
+      for (const motion of route.querySelectorAll('animateMotion')) {
+        if (motion.getAttribute('path') !== d) motion.setAttribute('path', d);
+      }
+    }
+  }
+
   drawMap(edges, extras) {
     const a = this.atlas,
       lines = byId('connection-lines'),
@@ -509,12 +633,17 @@ export class ConnectionExplorer {
     const id = this.center;
     const visible = Boolean(id && this.showMap);
     byId('music-markers').classList.toggle('with-connections', visible && edges.length > 0);
+    for (const pin of byId('music-markers').querySelectorAll('.music-pin')) pin.removeAttribute('data-connection-node');
     if (!visible) return;
     const points = new Map(),
       coords = new Map();
     const secondRoutes = extras.map((item) => item.edge).filter((edge) => edge.map);
     const secondIds = new Set(secondRoutes.map((edge) => edge.id));
-    const routes = [...edges.filter((edge) => edge.map), ...secondRoutes];
+    const activeEdge = this.activeRelation([...edges, ...extras.map((item) => item.edge)]);
+    const routes = [...new Map(
+      [...edges.filter((edge) => edge.map || relationPriority(edge) === 0), ...secondRoutes, ...(activeEdge ? [activeEdge] : [])]
+        .map((edge) => [edge.id, edge])
+    ).values()];
     const routePlaces = new Set(routes.flatMap((edge) => [edge.sourceId, edge.targetId]));
     const studyPlaces = id === a.studies.active?.root && !this.filter ? a.studies.active.places : [];
     const add = (itemId) => {
@@ -537,11 +666,17 @@ export class ConnectionExplorer {
       if (!p || !q) continue;
       const dx = q[0] - p[0],
         dy = q[1] - p[1];
-      if (Math.hypot(dx, dy) < 2) continue;
+      const samePlace = Math.hypot(dx, dy) < 0.000001;
       const g = svg(
         'g',
         {
-          class: 'map-relation ' + edgeGroup(e.type),
+          class: 'map-relation ' + edgeGroup(e.type) + (e.id === activeEdge?.id ? ' is-active' : ''),
+          'data-same-place': String(samePlace),
+          'data-directed': String(Boolean(e.directed)),
+          'data-source-x': p[0],
+          'data-source-y': p[1],
+          'data-target-x': q[0],
+          'data-target-y': q[1],
           'data-edge': e.id,
           'data-type': e.type,
           'data-degree': secondIds.has(e.id) ? 2 : 1
@@ -549,13 +684,41 @@ export class ConnectionExplorer {
         lines
       );
       const d = `M ${p[0]} ${p[1]} Q ${(p[0] + q[0]) / 2 - dy * 0.16} ${(p[1] + q[1]) / 2 + dx * 0.16} ${q[0]} ${q[1]}`;
-      svg('path', { d, class: 'edge-stroke' }, g);
+      const routeId = `map-route-${routes.indexOf(e)}`;
+      svg('path', { d, class: 'map-route-halo' }, g);
+      const stroke = svg('path', { d, class: 'edge-stroke', id: routeId }, g);
+      svg('path', { d, class: 'map-route-flow' }, g);
+      if (e.directed) {
+        for (const fraction of [.4, .72]) {
+          const arrow = svg('g', { class: 'map-fixed-arrow', 'data-fraction': fraction, 'aria-hidden': 'true' }, g);
+          const symbol = svg('g', { class: 'map-arrow-symbol' }, arrow);
+          svg('path', { d: 'M -11 -8 L 6 0 L -11 8 L -6 0 Z' }, symbol);
+        }
+        const marker = svg('marker', {
+          id: `${routeId}-arrow`, viewBox: '0 0 12 12', refX: 10, refY: 6,
+          markerWidth: 14, markerHeight: 14, markerUnits: 'userSpaceOnUse', orient: 'auto'
+        }, g);
+        svg('path', { d: 'M 1 1 L 11 6 L 1 11 L 4 6 Z', class: 'map-arrow-head' }, marker);
+        stroke.setAttribute('marker-end', `url(#${routeId}-arrow)`);
+        for (let i = 0; i < 3; i++) {
+          const moving = svg('g', { class: 'map-moving-arrow', 'aria-hidden': 'true' }, g);
+          const symbol = svg('g', { class: 'map-arrow-symbol' }, moving);
+          svg('path', { d: 'M -7 -5 L 3 0 L -7 5 L -4 0 Z' }, symbol);
+          svg('animateMotion', {
+            path: d, dur: '3s', begin: `${-i}s`, repeatCount: 'indefinite', rotate: 'auto'
+          }, moving);
+        }
+      }
+      if (samePlace) {
+        const label = svg('text', { class: 'map-loop-label' }, g);
+        label.textContent = this.t('同地关联', 'Same-place link');
+      }
       svg('path', { d, class: 'edge-hit' }, g);
       activateSvg(g, kindLabel(a, e.type) + ' · ' + a.l(e.description), () => this.showEdge(e, true));
       types.add(e.type);
     }
     // At city-scale resolution co-located witnesses share a pin. Every ID stays in the graph.
-    const used = new Set();
+    const used = new Set(), represented = new Set();
     for (const itemId of [id, ...routePlaces, ...points.keys()]) {
       if (!points.has(itemId)) continue;
       const [x, y] = coords.get(itemId),
@@ -564,16 +727,52 @@ export class ConnectionExplorer {
       const signature = point.coordinates.map((v) => v.toFixed(1)).join(',');
       if (used.has(signature)) continue;
       used.add(signature);
+      represented.add(itemId);
       const root = itemId === id,
         st = this.timeStatus(item);
       const g = svg('g', { transform: `translate(${x},${y})`, 'data-map-node': itemId }, places);
       const icon = svg('g', { class: `connection-symbol ${st}${root ? ' is-center' : ''}` }, g);
-      svg('circle', { r: root ? 9 : 6 }, icon);
+      if (root || routePlaces.has(itemId)) {
+        svg('circle', { r: root ? 20 : 15, class: 'connection-focus-halo' }, icon);
+        svg('circle', { r: root ? 15 : 11, class: 'connection-focus-ring' }, icon);
+      }
+      svg('circle', { r: root ? 10 : 7, class: 'connection-dot' }, icon);
       const label = a.l(point.name) + ' · ' + a.l(item.title) + ' · ' + this.t(...statusNames[st]);
       if (root || routePlaces.has(itemId) || studyPlaces.includes(itemId)) {
         svg('text', { x: root ? 13 : 9, y: root ? -9 : 15 }, icon).textContent = a.l(point.name);
       }
       activateSvg(icon, label, () => this.go(itemId));
+    }
+    if (activeEdge) {
+      const colocated = coords.has(activeEdge.sourceId) && coords.has(activeEdge.targetId) &&
+        Math.hypot(coords.get(activeEdge.sourceId)[0] - coords.get(activeEdge.targetId)[0],
+          coords.get(activeEdge.sourceId)[1] - coords.get(activeEdge.targetId)[1]) < 0.000001;
+      for (const [index, itemId] of [activeEdge.sourceId, activeEdge.targetId].entries()) {
+        if (!coords.has(itemId)) continue;
+        const item = this.lookup(itemId), [x, y] = coords.get(itemId);
+        const other = coords.get(index ? activeEdge.sourceId : activeEdge.targetId);
+        const side = colocated ? (index ? 1 : -1) : (other && x < other[0] ? -1 : 1);
+        const anchor = svg('g', { transform: `translate(${x},${y})`, class: 'map-endpoint-anchor' }, places);
+        const badge = svg('g', { class: 'map-endpoint-badge ' + (index ? 'is-target' : 'is-source'),
+          'data-side': side, 'data-anchor-x': x, 'data-anchor-y': y }, anchor);
+        const role = activeEdge.directed
+          ? (index ? this.t('终点', 'Target') : this.t('起点', 'Source'))
+          : (index ? this.t('对照 B', 'Comparison B') : this.t('对照 A', 'Comparison A'));
+        const title = role + ' · ' + this.endpointPlace(item);
+        const name = a.l(item.title), date = this.date(item);
+        const width = Math.max(148, Math.min(310, Math.max(title.length, name.length, date.length) * 12 + 24));
+        const offset = side < 0 ? -width - 22 : 22;
+        badge.dataset.width = width;
+        badge.dataset.offset = offset;
+        svg('rect', { x: offset, y: 23, width, height: 70, rx: 6 }, badge);
+        svg('text', { x: offset + 11, y: 42, class: 'map-endpoint-role' }, badge).textContent = title;
+        svg('text', { x: offset + 11, y: 62, class: 'map-endpoint-title' }, badge).textContent = name;
+        svg('text', { x: offset + 11, y: 81, class: 'map-endpoint-date' }, badge).textContent = date;
+      }
+    }
+    for (const pin of byId('music-markers').querySelectorAll('.music-pin')) {
+      if (represented.has(pin.dataset.music))
+        pin.setAttribute('data-connection-node', 'true');
     }
     a.resizeMapSymbols();
     key.hidden = false;

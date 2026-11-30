@@ -15,6 +15,61 @@ const initialParams = new URLSearchParams(location.search);
 const localePreference = params => params.get('lang') === 'en' ? 'en' : 'zh';
 const text = (key, locale) => strings[key][locale === 'en' ? 1 : 0];
 
+function separateMarkerCenters(markers, minimumDistance) {
+  const placed = [];
+  return markers.map(marker => {
+    let position;
+    for (let radius = 0; !position; radius += 2) {
+      const count = radius ? Math.max(8, Math.ceil(2 * Math.PI * radius / 5)) : 1;
+      for (let index = 0; index < count; index++) {
+        const angle = index * 2 * Math.PI / count;
+        const x = marker.x + radius * Math.cos(angle);
+        const y = marker.y + radius * Math.sin(angle);
+        if (placed.some(other => Math.hypot(x - other.x, y - other.y) < minimumDistance)) continue;
+        position = { ...marker, x, y, dx: x - marker.x, dy: y - marker.y };
+        break;
+      }
+    }
+    placed.push(position);
+    return position;
+  });
+}
+
+function buildCatalogGroups(items, preferredIds, edges) {
+  const unique = new Map(items.map(item => [item.id, item]));
+  const parents = new Map([...unique.keys()].map(id => [id, id]));
+  const root = id => {
+    let current = id;
+    while (parents.get(current) !== current) current = parents.get(current);
+    return current;
+  };
+  const join = (left, right) => {
+    if (parents.has(left) && parents.has(right)) parents.set(root(right), root(left));
+  };
+  const titles = new Map();
+  for (const item of unique.values()) {
+    const key = normalized(item.title.zh);
+    if (titles.has(key)) join(titles.get(key), item.id);
+    else titles.set(key, item.id);
+    if (item.work) join(item.work, item.id);
+  }
+  for (const edge of edges) if (edge.type === 'safeguarding') join(edge.sourceId, edge.targetId);
+  const grouped = new Map();
+  for (const item of unique.values()) {
+    const key = root(item.id);
+    if (!grouped.has(key)) grouped.set(key, []);
+    grouped.get(key).push(item);
+  }
+  const byId = new Map();
+  const rank = item => preferredIds.has(item.id) ? (item.media ? 0 : 1) : item.location && !item.registered ? 2 : 3;
+  for (const members of grouped.values()) {
+    members.sort((a, b) => rank(a) - rank(b));
+    const group = { main: members[0], members };
+    for (const item of members) byId.set(item.id, group);
+  }
+  return byId;
+}
+
 function node(tag, value, className) {
   const element = document.createElement(tag);
   if (value) element.textContent = value;
@@ -61,6 +116,9 @@ class MusicAtlas extends window.HistoricalAtlasController {
     this.recordsById = new Map([...this.records,...this.registry.entries].map(record => [record.id, record]));
     this.eventsById = new Map(events.map(event => [event.id, event]));
     this.connections = new ConnectionExplorer(this, nodes, edges, timelines, bindings);
+    this.catalogGroups = buildCatalogGroups(
+      [...this.recordsById.values(), ...events], new Set(this.records.map(item => item.id)), edges);
+    this.catalogView = null;
     this.studies = new TeachingCases(this, cases, waveform, figures);
     this.filters = new Set(categories);
     this.guideIndex = -1;
@@ -207,14 +265,72 @@ class MusicAtlas extends window.HistoricalAtlasController {
   }
 
   inRegion(item) {
-    const record = item.work ? this.recordsById.get(item.work) : item;
+    const record = this.catalogItem(item.work ? this.recordsById.get(item.work) : item);
     return this.region === 'all' || (record?.region || legacyListeningRegions.get(record?.id)) === this.region;
+  }
+
+  catalogFamily(item) {
+    return item ? this.catalogGroups?.get(typeof item === 'string' ? item : item.id) : null;
+  }
+  catalogItem(item) {
+    return this.catalogFamily(item)?.main || item;
+  }
+  memberInPeriod(item, eraId = this.state.eraId) {
+    const time = this.connections.time(item), era = this.eraById.get(eraId);
+    if (time.start == null) return false;
+    const end = time.end ?? time.start;
+    const until = eraId === this.state.eraId && this.state.mode === 'year' ? this.state.year : era.end;
+    return time.start <= until && end >= era.start;
+  }
+  catalogChildLabel(item, main) {
+    if (item.registered) return `${this.locale === 'zh' ? '非遗列录' : 'Heritage listing'} · ${item.year} · ${item.code}`;
+    if (item.id === main.id) return this.locale === 'zh' ? '乐种与作品概览' : 'Tradition and work overview';
+    const title = this.l(item.title);
+    return normalized(item.title.zh) === normalized(main.title.zh)
+      ? `${title} · ${this.connections.date(item)}` : title;
+  }
+  renderCatalogPeriods() {
+    const family = this.catalogFamily(this.selection);
+    if (!family || family.members.length < 2) return;
+    const body = el('music-card-text');
+    const section = node('section', '', 'catalog-periods');
+    section.append(node('h4', this.locale === 'zh' ? '各时期与子项目' : 'Periods and subentries'));
+    if (this.catalogView?.id !== family.main.id)
+      this.catalogView = {id:family.main.id, era:this.state.mode === 'all' ? 'all' : this.state.eraId};
+    const available = this.eras.filter(era => family.members.some(item => this.memberInPeriod(item, era.id)));
+    const tabs = node('div', '', 'catalog-period-tabs');
+    const options = [{id:'all', title:{zh:'全部时期',en:'All periods'}}, ...available];
+    for (const era of options) {
+      const tab = button(this.l(era.title), () => {
+        this.catalogView = {id:family.main.id,era:era.id};
+        this.render();
+      }, 'research-button');
+      tab.setAttribute('aria-pressed', String(this.catalogView.era === era.id));
+      tabs.append(tab);
+    }
+    section.append(tabs);
+    const members = family.members.filter(item => this.catalogView.era === 'all' || this.memberInPeriod(item, this.catalogView.era))
+      .sort((left,right) => (this.connections.time(left).start ?? Infinity) - (this.connections.time(right).start ?? Infinity));
+    const list = node('div', '', 'catalog-subentries');
+    for (const item of members) {
+      const entry = button(this.catalogChildLabel(item, family.main), () => {
+        this.selectItem(item, {keepTime:true, reveal:false});
+      }, 'music-row');
+      entry.dataset.subitem = item.id;
+      entry.setAttribute('aria-pressed', String(item.id === this.selection.id));
+      entry.append(node('small', this.connections.date(item)));
+      list.append(entry);
+    }
+    section.append(list);
+    body.prepend(section);
+    el('music-card-title').textContent = this.l(family.main.title);
   }
 
   visibleRecords() {
     const pool = [...this.records,...this.registry.datedProjects];
-    const visible = pool.filter(record => this.inRegion(record) && this.filters.has(record.category) && this.hasRecord(record));
-    if (this.state.mode !== 'all') visible.sort((a,b) => a.time.start - b.time.start);
+    const eligible = pool.filter(record => this.inRegion(record) && this.filters.has(record.category) && this.hasRecord(record));
+    const visible = [...new Map(eligible.map(record => { const main = this.catalogItem(record); return [main.id,main]; })).values()];
+    if (this.state.mode !== 'all') visible.sort((a,b) => (a.time?.start ?? Infinity) - (b.time?.start ?? Infinity));
     return visible;
   }
 
@@ -241,6 +357,12 @@ class MusicAtlas extends window.HistoricalAtlasController {
     return {x:left + width/2 - w/2,y:top + height/2 - h * (1+padTop-padBottom)/2,w,h,zoom:1000/w};
   }
 
+  showAllPeriods() {
+    this.catalogView = null;
+    this.connections.reset(null);
+    this.selectRegion('all');
+  }
+
   selectRegion(region) {
     if (!regionLabels.has(region)) return;
     this.stopAutoplay();
@@ -262,6 +384,7 @@ class MusicAtlas extends window.HistoricalAtlasController {
     if (id !== 'all' && !this.eraById.has(id)) return;
     this.stopAutoplay();
     this.state = id === 'all' ? {mode:'all',eraId:'prc',year:null} : {mode:'overview',eraId:id,year:null};
+    this.catalogView = null;
     this.selection = null;
     this.render();
   }
@@ -271,6 +394,7 @@ class MusicAtlas extends window.HistoricalAtlasController {
     let year = Math.max(this.minYear, Math.min(this.maxYear, Math.round(value)));
     if (!year) year = this.year < 0 ? 1 : -1;
     this.state = {mode:'year',eraId:this.eraAt(year).id,year};
+    this.catalogView = null;
     this.selection = this.events.find(event => event.year === year && this.inRegion(event)) || null;
     this.render();
   }
@@ -279,6 +403,7 @@ class MusicAtlas extends window.HistoricalAtlasController {
     const record = item.work ? this.recordsById.get(item.work) : item;
     if (!this.inRegion(item)) this.selectRegion('all');
     this.selection = item;
+    if (this.catalogFamily(item)?.members.length > 1) keepTime = true;
     if (!keepTime && item.work) {
       this.state = {mode:'year',eraId:this.eraAt(item.year).id,year:item.year};
     } else if (!keepTime && record.time?.era && !this.hasRecord(record) && this.connections.timeStatus(record)!=='current') {
@@ -319,6 +444,8 @@ class MusicAtlas extends window.HistoricalAtlasController {
   }
 
   hasRecord(record) {
+    const family = this.catalogFamily(record);
+    if (family?.members.length > 1) return this.state.mode === 'all' || family.members.some(item => this.memberInPeriod(item));
     if (this.state.mode === 'all') return !record.registered || record.time?.start != null;
     return this.hasReached(record.time?.era,record.time?.start);
   }
@@ -340,7 +467,9 @@ class MusicAtlas extends window.HistoricalAtlasController {
     const regional = this.region !== 'all';
     this.setPanel(el('workspace-body').classList.contains('music-panel-open'));
     for (const control of el('region-nav').querySelectorAll('button')) {
-      control.setAttribute('aria-pressed',String(control.dataset.region === this.region));
+      const active = control.dataset.region === this.region &&
+        (control.dataset.region !== 'all' || (allPeriods && !this.selection && this.guideIndex < 0));
+      control.setAttribute('aria-pressed',String(active));
     }
     for (const id of ['registry-open','regions-open']) el(id).hidden = regional;
     el('era-select').value = allPeriods ? 'all' : era.id;
@@ -368,6 +497,7 @@ class MusicAtlas extends window.HistoricalAtlasController {
     this.renderRegistry();
     this.renderMarkers();
     this.renderCard();
+    this.renderCatalogPeriods();
     this.connections.render();
     this.studies.render();
     this.renderSearch();
@@ -733,26 +863,29 @@ class MusicAtlas extends window.HistoricalAtlasController {
       const index = visible.findIndex(record => record.code === this.selection.code);
       if (index >= 0) visible[index] = this.selection;
     }
-    const all = [...eraEvents,...visible];
+    const all = [...new Map([...eraEvents,...visible].map(item => [item.id, item])).values()];
     if (this.selection && all.includes(this.selection)) {
       all.splice(all.indexOf(this.selection),1);
       all.push(this.selection);
     } else if (this.selection && !this.selection.registered) {
       all.push(this.selection);
     }
-    for (const item of all) {
+    const points = [...new Map(all.map(item => { const main = this.catalogItem(item); return [main.id,main]; })).values()];
+    for (const item of points) {
       const record = item.work ? this.recordsById.get(item.work) : item;
       const point = item.location || record.location;
       if (!point?.coordinates) continue;
       const [x,y] = this.projector.toScreen(...point.coordinates);
-      const group = this._svgNode('g',{transform:`translate(${x},${y})`},container);
+      const group = this._svgNode('g',{
+        transform:`translate(${x},${y})`, 'data-anchor-x':x, 'data-anchor-y':y,
+      },container);
       const pin = this._svgNode('g',{
         role:'button', tabindex:'0', class:`music-pin music-pin-${item.work ? 'events' : record.category}`,
         'data-search-match':String(!query || this.matchesQuery(item,query)),
         'data-music':item.id, 'aria-label':`${this.l(item.title)} · ${this.l(point.name)}`,
-        'aria-pressed':String(this.selection === item),
+        'aria-pressed':String(this.catalogItem(this.selection) === item),
       },group);
-      const activate = () => this.selectItem(item);
+      const activate = () => this.selectItem(item, {keepTime:true});
       pin.addEventListener('click', activate);
       pin.addEventListener('keydown', event => {
         if (event.key === 'Enter' || event.key === ' ') {
@@ -762,7 +895,7 @@ class MusicAtlas extends window.HistoricalAtlasController {
         }
       });
       this._svgNode('title',{},pin).textContent = this.l(item.title);
-      this._svgNode('circle',{r:this.selection === item ? 8 : 6},pin);
+      this._svgNode('circle',{r:this.catalogItem(this.selection) === item ? 8 : 6},pin);
       this._svgNode('circle',{r:2.2,class:'music-pin-centre'},pin);
       const label = this._svgNode('text',{x:10,y:4},pin);
       label.textContent = this.l(item.title);
@@ -775,9 +908,38 @@ class MusicAtlas extends window.HistoricalAtlasController {
     if (!box.width || !box.height) return;
     const unit = Math.max(this.camera.w / box.width, this.camera.h / box.height);
     this.svg.style.setProperty('--music-unit', unit.toFixed(4));
+    this.connections?.resizeMapRoutes(unit);
+    for (const badge of el('connection-places').querySelectorAll('.map-endpoint-badge')) {
+      const x = Number(badge.dataset.anchorX), y = Number(badge.dataset.anchorY);
+      const width = Number(badge.dataset.width), offset = Number(badge.dataset.offset);
+      const left = (this.camera.x - x) / unit + 8;
+      const right = (this.camera.x + this.camera.w - x) / unit - width - 8;
+      const top = (this.camera.y - y) / unit + 8;
+      const bottom = (this.camera.y + this.camera.h - y) / unit - 78;
+      const labelX = Math.max(left, Math.min(right, offset));
+      const labelY = Math.max(top, Math.min(bottom, 23));
+      badge.setAttribute('transform', `scale(${unit}) translate(${labelX - offset},${labelY - 23})`);
+    }
     for (const icon of el('connection-places').querySelectorAll('.connection-symbol')) icon.setAttribute('transform', `scale(${unit})`);
+    this.layoutMapMarkers(unit);
+  }
+
+  layoutMapMarkers(unit) {
+    const markers = [];
     for (const group of el('music-markers').children) {
-      group.firstElementChild.setAttribute('transform',`scale(${unit})`);
+      const pin = group.querySelector('.music-pin');
+      pin.setAttribute('transform', `scale(${unit})`);
+      if (this.camera.w > 50.001) continue;
+      const x = (Number(group.dataset.anchorX) - this.camera.x) / unit;
+      const y = (Number(group.dataset.anchorY) - this.camera.y) / unit;
+      const width = this.camera.w / unit, height = this.camera.h / unit;
+      if (x < -40 || x > width + 40 || y < -40 || y > height + 40) continue;
+      markers.push({pin, x, y, id:pin.dataset.music});
+    }
+    markers.sort((left, right) => left.id.localeCompare(right.id));
+    // 18 CSS pixels includes the largest selected marker's diameter and outline.
+    for (const {pin, dx, dy} of separateMarkerCenters(markers, 18)) {
+      pin.setAttribute('transform', `translate(${dx * unit},${dy * unit}) scale(${unit})`);
     }
   }
 
@@ -856,7 +1018,7 @@ class MusicAtlas extends window.HistoricalAtlasController {
     const record = item?.work ? this.recordsById.get(item.work) : item;
     const panelVisible = getComputedStyle(el('music-panel-body')).display !== 'none';
     // A manuscript or Voyager event must not present the modern Huang audio as its own.
-    const media = item?.light ? this.recordsById.get(item.mediaRef)?.media
+    const media = item?.type === 'heritage' ? null : item?.light ? this.recordsById.get(item.mediaRef)?.media
       : item?.work === 'guqin' ? null : record?.media;
     this.renderAudio(panelVisible ? media : null);
     if (!item) {
@@ -1176,7 +1338,7 @@ class MusicAtlas extends window.HistoricalAtlasController {
     const prev = button(this.t('prevGuide'),()=>this.selectGuide(this.guideIndex-1),'action-btn subtle');
     prev.disabled = this.guideIndex === 0;
     const next = this.guideIndex + 1 === guide.length
-      ? button(this.t('endGuide'),()=>this.selectGuide(-1),'action-btn subtle')
+      ? button(this.t('endGuide'),()=>this.showAllPeriods(),'action-btn subtle')
       : button(this.t('nextGuide'),()=>this.selectGuide(this.guideIndex+1),'action-btn subtle');
     controls.append(prev,next);
     view.replaceChildren(heading,node('p',this.l(message)),controls);
@@ -1242,7 +1404,8 @@ class MusicAtlas extends window.HistoricalAtlasController {
 
   bindControls() {
     for (const control of el('region-nav').querySelectorAll('button')) {
-      control.onclick = () => this.selectRegion(control.dataset.region);
+      control.onclick = () => control.dataset.region === 'all'
+        ? this.showAllPeriods() : this.selectRegion(control.dataset.region);
     }
     el('locale-zh').onclick = () => this.setLocale('zh');
     el('locale-en').onclick = () => this.setLocale('en');
@@ -1292,7 +1455,7 @@ class MusicAtlas extends window.HistoricalAtlasController {
     };
     window.matchMedia('(max-width: 900px)').addEventListener('change', () => this.renderCard());
     el('music-close').onclick = () => { this.selection = null; this.render(); };
-    el('guide-toggle').onclick = () => this.selectGuide(this.guideIndex < 0 ? 0 : -1);
+    el('guide-toggle').onclick = () => this.guideIndex < 0 ? this.selectGuide(0) : this.showAllPeriods();
     el('registry-open').onclick = () => this.toggleBrowse('registry',el('music-registry').hidden);
     el('regions-open').onclick = () => this.toggleBrowse('regions',el('music-regions').hidden);
     const filterRegistry = () => {

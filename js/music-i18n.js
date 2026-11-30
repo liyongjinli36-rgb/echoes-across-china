@@ -3,6 +3,7 @@ export const strings = {
   title: ['华夏乐踪：中国音乐时空图谱', 'Echoes Across China: An Interactive Atlas of Chinese Music Through Time and Space'],
   chooseRegion: ['选择地区', 'Choose a region'],
   areaAll: ['全国总览', 'National overview'],
+  nationalAllPeriods: ['全国 · 全部时期', 'Nationwide · All periods'],
   areaNorth: ['北方地区', 'North'],
   areaEast: ['华东与华中', 'East & Central'],
   areaSouth: ['华南与西南', 'South & Southwest'],
