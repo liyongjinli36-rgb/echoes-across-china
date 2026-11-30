@@ -14,4 +14,9 @@ jobs:
           node-version: '22'
       - run: node scripts/build_atlas.js --check
       - run: node scripts/check_music_atlas.cjs
+      - run: node scripts/audit_group_music.cjs
+      - run: node scripts/check_music_connections.cjs
+      - run: node scripts/check_teaching_cases.cjs
       - run: node scripts/stage_music_atlas.cjs
+      - run: node scripts/check_music_connections.cjs --staged
+      - run: node scripts/check_teaching_cases.cjs --staged

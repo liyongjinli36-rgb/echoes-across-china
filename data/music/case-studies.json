@@ -1,0 +1,364 @@
+[
+  {
+    "id": "opera",
+    "root": "peking-opera",
+    "era": "qing",
+    "places": [
+      "peking-opera",
+      "hui-voice",
+      "han-voice",
+      "qin-voice"
+    ],
+    "title": {
+      "zh": "京剧的形成与戏曲音乐交流",
+      "en": "The Formation of Peking Opera"
+    },
+    "question": {
+      "zh": "不同音乐传统如何通过交流形成新的戏曲音乐形态？",
+      "en": "How can exchange between musical traditions create a new form of drama?"
+    },
+    "context": {
+      "zh": "清代北京的祝寿演出给三庆徽班带来演出机会。1790年是一次可考的入京事件。道光年间来自湖北的演员与徽班合作，戏班长期排演才使西皮、二黄和不同角色程式得以整合。",
+      "en": "A court celebration brought the Sanqing troupe to Beijing in 1790. During the Daoguang reign performers from Hubei joined Hui companies. Repeated work together allowed xipi, erhuang and role conventions to become part of a shared theatrical practice."
+    },
+    "connections": [
+      "hui-voice",
+      "han-voice",
+      "anhui-troupe",
+      "kunqu",
+      "mei-tour"
+    ],
+    "clips": [
+      {
+        "recordId": "mudanting-youyuan",
+        "start": 994,
+        "end": 1022,
+        "label": {
+          "zh": "昆曲 · 杜丽娘看花",
+          "en": "Kunqu · Du Liniang sees the garden"
+        },
+        "guide": {
+          "zh": "赵秀君饰杜丽娘、王竹馨饰春香。用一口气跟唱“开遍”的收音，观察下一句之前花扇与水袖走了多远。",
+          "en": "Zhao Xiujun plays Du Liniang and Wang Zhuxin plays Chunxiang. Sustain the end of kai bian with the singer. Watch how far fan and sleeve travel before the next line."
+        }
+      },
+      {
+        "recordId": "peking-opera",
+        "start": 27,
+        "end": 62,
+        "label": {
+          "zh": "京剧 · 京胡到老生起唱",
+          "en": "Peking opera · From jinghu to the mature male voice"
+        },
+        "guide": {
+          "zh": "赵旭的京胡先行。谭孝曾在慢板中唱诸葛亮的自叙，听声母如何给长元音一个可辨的起点。",
+          "en": "Zhao Xu’s jinghu sounds first. Tan Xiaozeng sings Zhuge Liang’s self-portrait in slow metre. Follow how an initial consonant gives a long vowel a clear point of departure."
+        }
+      }
+    ],
+    "analysis": [
+      {
+        "title": {
+          "zh": "曲牌里的字与身段",
+          "en": "Text and gesture in a qupai"
+        },
+        "text": {
+          "zh": "《游园》【皂罗袍】给唱词提供特定的句式与旋律框架。对照“原来姹紫嫣红开遍”和下句，字数和延音时长并不成正比。曲笛可贴唱腔润饰，演员用扇、袖和视线把拖腔中的时间变成游园的动作。",
+          "en": "The Zaoluopao tune gives the Garden Stroll a particular pattern of verse and melody. Count the syllables across two lines, then follow how long one vowel lasts. A qudi flute can shadow the voice while fan, sleeve and gaze turn the time of a melisma into movement through the garden."
+        }
+      },
+      {
+        "title": {
+          "zh": "板式怎样承托人物",
+          "en": "How metre carries a role"
+        },
+        "text": {
+          "zh": "《空城计》剧本将“我本是卧龙岗散淡的人”标为西皮慢板。京胡过门先建立拍感，人声进入后与琴声相衬，慢速板眼给老生咬字和行腔留出空间。二黄是另一主腔。本场为音乐会清唱，司鼓在场；此图只标能核实的声部交接。",
+          "en": "The script labels the opening line xipi manban. The jinghu prelude establishes a pulse that continues under the voice. Slow metrical spacing gives the laosheng time to articulate consonants and extend vowels. Erhuang is the other principal system. This concert rendition credits a drummer. The diagram marks verifiable changes of performing focus."
+        }
+      }
+    ],
+    "figure": "opera-cues",
+    "culture": {
+      "zh": "戏班既雇演员也传授技巧。一位演员换班，带来的可能是某个行当的步法、某种伴奏习惯或一折戏。曲牌和板腔分别突出词格与板式的组织作用，两者可以同台并存。",
+      "en": "Troupes hired people who carried role training, accompaniment habits and particular scenes. Qupai foregrounds a named tune’s verse pattern and banqiang foregrounds metrical transformation. Performers can draw on both in the same theatrical world."
+    },
+    "finding": {
+      "zh": "同一组听觉问题能区分两种组织方法。昆曲可从曲牌如何容纳字和动作入手，京剧可从声腔如何借板式延伸一句入手。演员在北京长期合作，使这些选择有了共同的舞台。",
+      "en": "The two excerpts suggest different ways to hear a dramatic line. In Kunqu, trace how verse and gesture inhabit a named tune. In Peking opera, trace how a rhythmic pattern stretches the sung line. Troupes working together in Beijing made such choices available on a shared stage."
+    },
+    "sources": [
+      {
+        "id": "pgm-troupes"
+      },
+      {
+        "id": "dpm-jingju"
+      },
+      {
+        "id": "origin-kunqu"
+      },
+      {
+        "id": "script-peking-opera-kongchengji"
+      },
+      {
+        "id": "program-peking-opera-kongchengji"
+      },
+      {
+        "id": "media-peking-opera-kongchengji"
+      },
+      {
+        "id": "b-mudanting-youyuan-1"
+      },
+      {
+        "id": "xiqu-class",
+        "pages": "6,8"
+      },
+      {
+        "id": "b-mudanting-youyuan-3"
+      }
+    ]
+  },
+  {
+    "id": "regional-music",
+    "root": "jiangnan-sizhu",
+    "era": "ming",
+    "places": [
+      "jiangnan-sizhu",
+      "panyu-yu-da-bajiao"
+    ],
+    "title": {
+      "zh": "地域音乐、旋律变奏与支声织体",
+      "en": "Regional Music and Melodic Variation"
+    },
+    "question": {
+      "zh": "相同的骨干音，在不同曲目和不同乐手手里会发生什么变化？",
+      "en": "What happens to a shared melodic skeleton across pieces and in the hands of different players?"
+    },
+    "context": {
+      "zh": "在太仓、上海一带，乐社与茶馆的合奏给乐手留下相互听辨、临场加花的空间。珠三角的广东音乐也出现在民间聚会、戏棚和后来的音乐会中。地图定位两处实践，切换试听可比较两组乐手如何组织同一个拍子。",
+      "en": "Clubs and teahouses around Taicang and Shanghai gave musicians opportunities to listen and embellish together. Cantonese music in the Pearl River Delta also circulated through social gatherings, theatrical venues and concert stages. Compare how two ensembles organize a pulse in these different settings."
+    },
+    "connections": [
+      "lao-liuban",
+      "jiangnan-zhonghua-liuban",
+      "laohua-liuban",
+      "guangdong-music",
+      "panyu-yu-da-bajiao"
+    ],
+    "clips": [
+      {
+        "recordId": "jiangnan-zhonghua-liuban",
+        "start": 365,
+        "end": 390,
+        "label": {
+          "zh": "江南 · 《中花六板》合奏入口",
+          "en": "Jiangnan · Zhonghua Liuban, ensemble entrance"
+        },
+        "guide": {
+          "zh": "2025年10月20日，日内瓦高等音乐学院丝竹乐团在中央音乐学院演出。先跟一条较长的音，再听弹拨与管弦怎样在其间活动。选段位于《行街》之前。",
+          "en": "Geneva HEM ensemble at the Central Conservatory, 20 October 2025. Follow a sustained line, then attend to plucked attacks and moving wind or string lines around it. This window precedes the transition to Xingjie."
+        }
+      },
+      {
+        "recordId": "panyu-yu-da-bajiao",
+        "start": 76,
+        "end": 108,
+        "label": {
+          "zh": "广东 · 《雨打芭蕉》开头",
+          "en": "Guangdong · Rain on Banana Leaves, opening"
+        },
+        "guide": {
+          "zh": "2011年央视版，姜克美、李玲玲、吴玉霞、陈莎莎。先辨短促音头，再跟一道延长的弓弦线。留意音群疏密怎样营造雨点的动感。",
+          "en": "CCTV broadcast in 2011 with Jiang Kemei, Li Lingling, Wu Yuxia and Chen Shasha. Pick out short attacks and then a sustained bowed line. Listen for how changing density suggests droplets in motion."
+        }
+      }
+    ],
+    "analysis": [
+      {
+        "title": {
+          "zh": "一支母曲，数种拍距",
+          "en": "One mother tune, several spans"
+        },
+        "text": {
+          "zh": "对读教材开头一小节，两个3的时距从半拍拉到两拍。Witzleben第74页另将母曲、中速和慢速谱上下对齐，可跟踪3、3之后的6和2怎样被新音包围。Roeder谱例5分析的则是《老花六板》的二比一扩展。三份谱各有自己的版本和拍法。",
+          "en": "In the textbook opening the gap between the two 3s grows from half a beat to two beats. Witzleben’s p. 74 aligns a mother tune with medium and slow readings: follow how added notes surround 6 and 2 after the two 3s. Roeder’s example 5 treats a two-to-one expansion in Lao Hua Liuban. Each source specifies its own version and metre."
+        }
+      },
+      {
+        "title": {
+          "zh": "同一时刻的多种走法",
+          "en": "Different paths at the same instant"
+        },
+        "text": {
+          "zh": "图中取同一小节的两种写法，分别点按两拍查看音序。支声发生在不同乐手同时奏骨架的不同变体时；曲目之间的放慢加花可以先后演示。广东组只用于地域对听，粤胡的延音、扬琴等乐器的颗粒感为另一种音色组合。",
+          "en": "Select either beat to compare two readings of one bar. Heterophony arises when musicians sound different realizations together. Expansion across named pieces can instead be demonstrated successively. Cantonese music supplies a regional comparison, with sustained fiddle tones and granular attacks from instruments such as the yangqin."
+        }
+      }
+    ],
+    "figure": "liuban-cell",
+    "culture": {
+      "zh": "茶馆中能否听见旁人收句，是乐手决定何时加花、何时让声的一部分。在音乐会舞台上，固定编制和排练会改变这个协商过程。地域风格也由一起演奏的人和场所延续。",
+      "en": "In a teahouse a player listens for a colleague’s cadence before embellishing or leaving space. A rehearsed concert ensemble negotiates those choices under different conditions. Regional style is sustained by the people and places in which that listening happens."
+    },
+    "finding": {
+      "zh": "同一骨架可在较长时间内扩展为另一首曲子，也可在同一拍中让多件乐器分合。以骨干音、拍距、音头三项对听，可说明听到的是曲目变体、支声织体，还是地域音色差异。",
+      "en": "A skeleton can expand in time into another piece or branch simultaneously across instrumental parts. Track structural notes, pulse spacing and attack to distinguish repertory variation, heterophony and regional timbre."
+    },
+    "sources": [
+      {
+        "id": "pmph-liuban",
+        "pages": "48"
+      },
+      {
+        "id": "hku-sizhu",
+        "pages": "86–88"
+      },
+      {
+        "id": "yeung-sizhu",
+        "pages": "55–58,60–65"
+      },
+      {
+        "id": "roeder-liuban",
+        "pages": "175–177,197–199"
+      },
+      {
+        "id": "witzleben-sizhu",
+        "pages": "vii–xviii"
+      },
+      {
+        "id": "witzleben-score-reprint",
+        "pages": "25"
+      },
+      {
+        "id": "ccom-sizhu-workshop"
+      },
+      {
+        "id": "recording-jiangnan-zhonghua-liuban"
+      },
+      {
+        "id": "south-panyu-yu-da-bajiao-media"
+      },
+      {
+        "id": "course6",
+        "pages": "15–16"
+      }
+    ]
+  },
+  {
+    "id": "flowing-water",
+    "root": "guqin",
+    "year": 1425,
+    "places": [
+      "shenqi-mipu",
+      "tianwenge",
+      "guqin"
+    ],
+    "title": {
+      "zh": "古琴《流水》的历史传承与音乐审美",
+      "en": "Flowing Water Across Centuries"
+    },
+    "question": {
+      "zh": "谱本、演奏者和媒介不断变化，一首琴曲如何仍被辨认为《流水》？",
+      "en": "How does Flowing Water remain recognizable as its notation, players and media change?"
+    },
+    "context": {
+      "zh": "1425年《神奇秘谱》使我们能确认当时已有此曲。1876年《天闻阁琴谱》留下张孔山传本。NASA 列入1977年金唱片的是管平湖的演奏，本站选用 Charlie Huang 2006年在伯明翰录制的《流水》。",
+      "en": "The 1425 Shenqi Mipu attests the work in print. The 1876 Tianwenge Qinpu preserves a reading transmitted by Zhang Kongshan. NASA selected Guan Pinghu for the 1977 Golden Record. The atlas audio comes from Charlie Huang’s 2006 Birmingham session."
+    },
+    "connections": [
+      "shenqi-mipu",
+      "tianwenge",
+      "guan-performance",
+      "voyager",
+      "huang-performance"
+    ],
+    "clips": [
+      {
+        "recordId": "guqin",
+        "start": 4,
+        "end": 10,
+        "label": {
+          "zh": "4–10秒 · 拨后听余音",
+          "en": "4–10 s · Attack and decay"
+        },
+        "guide": {
+          "zh": "约第4秒和第6秒的音头后，振幅缩小。继续听到第9秒，比较余音和背景声。",
+          "en": "Attacks around seconds 4 and 6 give way to smaller amplitudes. Listen through second 9 and distinguish the tail from background noise."
+        }
+      },
+      {
+        "recordId": "guqin",
+        "start": 24,
+        "end": 32,
+        "label": {
+          "zh": "24–32秒 · 比较声势",
+          "en": "24–32 s · Changing intensity"
+        },
+        "guide": {
+          "zh": "约26至30秒的音头更紧密，随后余音退去。第二次听时，把注意力放在下一击之前的空隙。",
+          "en": "Listen to the cluster of attacks around seconds 26–30 and the quieter tail. On a second pass, follow the gaps before the next articulation."
+        }
+      }
+    ],
+    "analysis": [
+      {
+        "title": {
+          "zh": "从一次拨弦听到一个乐句",
+          "en": "From one attack to a phrase"
+        },
+        "text": {
+          "zh": "先听触弦的瞬间，保持注意直到余音减弱。古琴可用散音、按音与泛音改变音色，按音还可边移动边发声。这段录音中可辨强弱相间的起音与尾音；单凭幅度无法给某次拨弦指定指法。",
+          "en": "Stay with a pluck until its resonance falls away. Open, stopped and harmonic tones offer different timbres, and a stopped tone can slide while ringing. This recording reveals contrasting attacks and tails. Assigning a fingering requires evidence beyond amplitude."
+        }
+      },
+      {
+        "title": {
+          "zh": "从谱字到水势",
+          "en": "From tablature to moving water"
+        },
+        "text": {
+          "zh": "减字谱以弦、徽位和指法为核心。晚清张孔山传本有集中的滚拂段，滚与拂是沿多根弦连续扫奏的动作。时值、句间停留和扫奏密度仍可有不同处理。图中只标所选开头的实测振幅。 中国艺术研究院另藏管平湖8分08秒演奏，著录据《天闻阁琴谱》。NASA列出的金唱片轨为7分37秒。",
+          "en": "Qin tablature specifies strings, positions and gestures. Zhang Kongshan’s late Qing reading features sustained gun and fu sweeps across several strings. Dapu, the realization of tablature, leaves room for choices about timing, pauses and density. The plot measures only the opening excerpt. The Chinese National Academy of Arts also catalogues an 8:08 Guan performance from Tianwenge Qinpu. NASA gives 7:37 for its track."
+        }
+      }
+    ],
+    "figure": "waveform",
+    "culture": {
+      "zh": "在第9秒附近继续听几乎退尽的声音，再与第29秒附近较密的音头对照。可把这份疏密想象成水的远近，以意境谈听者构成的场景，以留白谈余音所占的空间。课程中的气韵生动、道家自然观与文人静听提供不同的读法。",
+      "en": "Compare the receding sound near second 9 with the cluster around second 29. One listener may imagine water shifting in distance. Yijing addresses this imagined scene, liubai the space left for resonance, and qiyun shengdong the felt vitality across a phrase. Daoist ideas of nature and literati listening offer additional readings."
+    },
+    "finding": {
+      "zh": "曲名、谱字与传人的选择共同维系作品的身份。把谱本刊年、一次录音与唱片发射分开后，可以具体说出每种媒介保存了哪些声音线索，又把哪些决定留给下一位演奏者。",
+      "en": "Title, tablature and interpretive choices help sustain the work’s identity. Distinguishing a print date, a recording session and a launch lets us identify what each medium preserves and which musical decisions remain for the next player."
+    },
+    "sources": [
+      {
+        "id": "edb-qin",
+        "pages": "104–105"
+      },
+      {
+        "id": "qin-tianwenge"
+      },
+      {
+        "id": "shenqi"
+      },
+      {
+        "id": "nasa"
+      },
+      {
+        "id": "cnaa-guan"
+      },
+      {
+        "id": "north-guqin-commons"
+      },
+      {
+        "id": "course2",
+        "pages": "4–6"
+      },
+      {
+        "id": "course5",
+        "pages": "14,21,23–24"
+      }
+    ]
+  }
+]

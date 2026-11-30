@@ -145,6 +145,18 @@ for (const per of Object.values(narrative.periods)) {
   for (const ev of per.musicalEvidence) if (!ids.has(ev.id) && !events.some(e => e.id === ev.id)) issue(ev.id, '叙事证据不存在');
 }
 
+// Include citations in research records and in nested case figures and timeline steps.
+function researchCitations(owner, value) {
+  if (!value || typeof value !== 'object') return;
+  if (Array.isArray(value.sources)) citations(value.id || owner, value.sources);
+  for (const [key,child] of Object.entries(value)) {
+    if (key !== 'sources') researchCitations(owner, child);
+  }
+}
+for (const name of ['connections','connection-nodes','connection-register','tradition-timelines','case-studies','analysis/listening-figures']) {
+  researchCitations(name, load(name));
+}
+
 async function readWeb(url, asJSON = false) {
   const response = await fetch(url, {signal: AbortSignal.timeout(14000), headers: {'User-Agent': 'Mozilla/5.0'}});
   if (!response.ok) throw new Error('HTTP ' + response.status);

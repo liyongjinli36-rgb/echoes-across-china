@@ -2561,5 +2561,120 @@
       "en": "China Intangible Cultural Heritage · Art of Guqin (First National List, 2006; UNESCO Proclamation 2003 / Representative List 2008)"
     },
     "url": "https://www.ihchina.cn/project_details/12484/"
+  },
+  "dpm-jingju": {
+    "title": {
+      "zh": "故宫博物院 · 京剧（秦徽、徽汉合流）",
+      "en": "Palace Museum · Peking opera and the Qin, Hui and Han troupes"
+    },
+    "url": "https://www.dpm.org.cn/lemmas/239867.html"
+  },
+  "pgm-troupes": {
+    "title": {
+      "zh": "恭王府博物馆 · 清代宫廷与王府的戏剧活动",
+      "en": "Prince Kung’s Palace Museum · Theatre at the Qing court and princely residences"
+    },
+    "url": "https://www.pgm.org.cn/pgm/xsyjou/200905/dd9f9f5bb2d04f4bb265f61a9eb14208.shtml"
+  },
+  "yeung-sizhu": {
+    "title": {
+      "zh": "杨伟杰 · 江南丝竹与粤乐，《中国音乐导赏》第三章（2009）",
+      "en": "Yeung Wai-kit · Jiangnan Sizhu and Cantonese Music, in Listening to Chinese Music, ch. 3 (2009)"
+    },
+    "url": "https://www.edb.gov.hk/attachment/en/curriculum-development/kla/arts-edu/resources/mus-curri/listening-to-chinese-music-e.pdf",
+    "year": 2009
+  },
+  "edb-qin": {
+    "title": {
+      "zh": "黄泉锋 · 《中国音乐导赏》第四章「古琴艺术」，徐允清英译（2009）",
+      "en": "Chuen-Fung Wong · The Art of Guqin Music, Listening to Chinese Music, ch. 4, trans. Tsui Wan-ching (2009)"
+    },
+    "url": "https://www.edb.gov.hk/attachment/en/curriculum-development/kla/arts-edu/resources/mus-curri/listening-to-chinese-music-e.pdf#page=104",
+    "year": 2009
+  },
+  "roeder-liuban": {
+    "title": {
+      "zh": "John Roeder · 江南丝竹旋律的分组，谱例 1、2、5（2011）",
+      "en": "John Roeder · Fluctuant Grouping in a Silk-and-Bamboo Melody, exx. 1, 2 and 5 (2011)"
+    },
+    "url": "https://journal.iftawm.org/wp-content/uploads/2022/02/Roeder_AAWM_Vol_1_2.pdf",
+    "year": 2011
+  },
+  "witzleben-sizhu": {
+    "title": {
+      "zh": "J. Lawrence Witzleben · 《上海的丝竹音乐》（1995）",
+      "en": "J. Lawrence Witzleben · “Silk and Bamboo” Music in Shanghai (1995), Kent State University Press"
+    },
+    "url": "https://www.fulcrum.org/concern/monographs/hm50ts10d?locale=en",
+    "year": 1995
+  },
+  "ccom-sizhu-workshop": {
+    "title": {
+      "zh": "中央音乐学院 · “汤家班”江南丝竹工作坊",
+      "en": "Central Conservatory of Music · Tang family Jiangnan sizhu workshop"
+    },
+    "url": "https://www.ccom.edu.cn/info/2641/33471.htm",
+    "year": 2023
+  },
+  "unesco-yue-opera": {
+    "title": {
+      "zh": "联合国教科文组织 · 粤剧（2009）",
+      "en": "UNESCO · Cantonese opera (2009)"
+    },
+    "url": "https://ich.unesco.org/en/RL/cantonese-opera-00203",
+    "year": 2009
+  },
+  "qin-tianwenge": {
+    "title": {
+      "zh": "四川音乐学院 · 章华英谈晚清民国巴蜀古琴传承（2023）",
+      "en": "Sichuan Conservatory · Zhang Huaying on qin transmission in late Qing and Republican Sichuan (2023)"
+    },
+    "url": "https://www.sccm.edu.cn/ky_zhctyyyjy/show-32.html",
+    "year": 2023
+  },
+  "xiqu-class": {
+    "title": {
+      "zh": "UCUG 2500 · 昆曲课堂材料 xiqu.pptx，第6、8页",
+      "en": "UCUG 2500 · Kunqu course slides (xiqu.pptx), slides 6 and 8"
+    }
+  },
+  "pmph-liuban": {
+    "title": {
+      "zh": "赵季平主编、杜永寿分册主编 · 《音乐鉴赏》上册，第48页对照谱（2022年排印本）",
+      "en": "Zhao Jiping and Du Yongshou, Music Appreciation, vol. 1, p. 48, comparative score (2022 typesetting)"
+    },
+    "url": "https://music.hgnu.edu.cn/_upload/article/files/09/d4/faf43ffb4e08b61cf64ee0adaf16/f952a486-61db-445b-83af-ada858d65ad0.pdf#page=57",
+    "year": 2022
+  },
+  "hku-sizhu": {
+    "title": {
+      "zh": "黄泉锋编 · 《听赏中国音乐》，香港大学出版社（2019），第六章图6.5",
+      "en": "Chuen-Fung Wong, ed., Soundscapes in Chinese Music, HKU Press (2019), ch. 6, fig. 6.5"
+    },
+    "url": "https://openbookshongkong.com/wp-content/uploads/2025/01/%E8%81%BD%E8%B3%9E%E4%B8%AD%E5%9C%8B%E9%9F%B3%E6%A8%82_9789888528110.pdf",
+    "year": 2019
+  },
+  "hkco-gaohu": {
+    "title": {
+      "zh": "香港中乐团 · 余其伟的音乐世界，高胡的历史说明（2020）",
+      "en": "Hong Kong Chinese Orchestra · The Musical World of Yu Qiwei, historical note on the gaohu (2020)"
+    },
+    "url": "https://www.hkco.org/en/Concerts/The-Musical-World-Of-Yu-Qiwei.html",
+    "year": 2020
+  },
+  "witzleben-score-reprint": {
+    "title": {
+      "zh": "Witzleben（1995）第74页谱例，载剑桥国际考试《音乐教师指南》印刷页25，图1（2017年出版，供2019年考试使用）",
+      "en": "Witzleben (1995), score on p. 74, reproduced in Cambridge IGCSE Music Teachers’ Guide, printed p. 25, fig. 1 (2017, for 2019)"
+    },
+    "url": "https://mes.govmu.org/mes/2020/pdf/6110_y19_gn.pdf#page=27",
+    "year": 2017
+  },
+  "cnaa-guan": {
+    "title": {
+      "zh": "中国艺术研究院图书馆 · 馆藏古琴音响档案珍萃（1950–1970），CD C 第5轨及琴家介绍第55页",
+      "en": "Chinese National Academy of Arts Library · Treasured Qin Audio Archives (1950–1970), CD C, track 5, and performer biography, p. 55"
+    },
+    "url": "https://lib.zgysyjy.org.cn/Uploads/File/2019/04/17/u5cb6dc03dda4e.pdf"
   }
 }

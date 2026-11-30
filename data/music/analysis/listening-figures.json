@@ -1,0 +1,252 @@
+{
+  "opera-cues": {
+    "sources": [
+      {
+        "id": "script-peking-opera-kongchengji"
+      },
+      {
+        "id": "media-peking-opera-kongchengji"
+      },
+      {
+        "id": "b-mudanting-youyuan-1"
+      },
+      {
+        "id": "b-mudanting-youyuan-3"
+      }
+    ],
+    "rows": [
+      {
+        "recordId": "mudanting-youyuan",
+        "points": [
+          [
+            994,
+            {
+              "zh": "“原来姹紫嫣红开遍”在屏",
+              "en": "First garden line on screen"
+            }
+          ],
+          [
+            1002,
+            {
+              "zh": "同句，扇与袖分开",
+              "en": "Same line, fan and sleeve apart"
+            }
+          ],
+          [
+            1012,
+            {
+              "zh": "同句，两人展开身段",
+              "en": "Same line, both actors extend their gestures"
+            }
+          ],
+          [
+            1021,
+            {
+              "zh": "字幕已换“似这般……”",
+              "en": "The next line is on screen"
+            }
+          ]
+        ]
+      },
+      {
+        "recordId": "peking-opera",
+        "points": [
+          [
+            27,
+            {
+              "zh": "镜头对准操琴者",
+              "en": "Camera on the jinghu player"
+            }
+          ],
+          [
+            34,
+            {
+              "zh": "京胡过门仍在继续",
+              "en": "Jinghu introduction continues"
+            }
+          ],
+          [
+            43,
+            {
+              "zh": "“我本是卧龙岗……”在屏",
+              "en": "First Wolonggang line on screen"
+            }
+          ],
+          [
+            52,
+            {
+              "zh": "同句，老生继续行腔",
+              "en": "Same line, the laosheng sustains it"
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "liuban-cell": {
+    "sources": [
+      {
+        "id": "yeung-sizhu",
+        "pages": "58"
+      }
+    ],
+    "measure": 2,
+    "meter": "2/4",
+    "tonic": "D",
+    "unit": "quarter beat",
+    "rows": [
+      [
+        [
+          "1̇",
+          0,
+          4,
+          true
+        ],
+        [
+          "5",
+          4,
+          2,
+          true
+        ],
+        [
+          "6",
+          6,
+          2,
+          true
+        ]
+      ],
+      [
+        [
+          "1̇",
+          0,
+          3,
+          true
+        ],
+        [
+          "6",
+          3,
+          1,
+          false
+        ],
+        [
+          "5",
+          4,
+          1,
+          true
+        ],
+        [
+          "3",
+          5,
+          1,
+          false
+        ],
+        [
+          "5",
+          6,
+          1,
+          false
+        ],
+        [
+          "6",
+          7,
+          1,
+          true
+        ]
+      ]
+    ],
+    "versionComparison": {
+      "sources": [
+        {
+          "id": "pmph-liuban",
+          "pages": "48"
+        },
+        {
+          "id": "hku-sizhu",
+          "pages": "86–88"
+        }
+      ],
+      "meter": [
+        "1/4",
+        "4/4"
+      ],
+      "measure": 1,
+      "rows": [
+        [
+          [
+            "3",
+            0,
+            8,
+            true
+          ],
+          [
+            "3",
+            8,
+            8,
+            true
+          ]
+        ],
+        [
+          [
+            "3",
+            0,
+            8,
+            true
+          ],
+          [
+            "3",
+            8,
+            2,
+            true
+          ],
+          [
+            "3",
+            10,
+            1,
+            false
+          ],
+          [
+            "2",
+            11,
+            1,
+            false
+          ],
+          [
+            "1",
+            12,
+            2,
+            false
+          ],
+          [
+            "5",
+            14,
+            1,
+            false
+          ],
+          [
+            "7",
+            15,
+            1,
+            false
+          ]
+        ]
+      ]
+    }
+  },
+  "waveform": {
+    "sources": [
+      {
+        "id": "north-guqin-commons"
+      }
+    ],
+    "windows": [
+      [
+        4,
+        10
+      ],
+      [
+        24,
+        32
+      ]
+    ]
+  }
+}

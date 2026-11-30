@@ -1,0 +1,580 @@
+{
+  "guqin": [
+    {
+      "nodeId": "shenqi-mipu",
+      "kind": "score",
+      "label": {
+        "zh": "1425 · 朱权刊录《流水》",
+        "en": "1425 · Zhu Quan’s printed witness"
+      },
+      "sources": [
+        {
+          "id": "shenqi"
+        },
+        {
+          "id": "edb-qin",
+          "pages": "104–105"
+        }
+      ]
+    },
+    {
+      "nodeId": "tianwenge",
+      "kind": "score",
+      "label": {
+        "zh": "1876 · 张孔山传谱刊行",
+        "en": "1876 · Zhang Kongshan’s reading appears in print"
+      },
+      "sources": [
+        {
+          "id": "qin-tianwenge"
+        },
+        {
+          "id": "edb-qin",
+          "pages": "104–105"
+        }
+      ]
+    },
+    {
+      "nodeId": "guan-performance",
+      "kind": "recording",
+      "label": {
+        "zh": "1977年前 · 管平湖演奏录音",
+        "en": "Before 1977 · Guan Pinghu’s recorded interpretation"
+      },
+      "sources": [
+        {
+          "id": "nasa"
+        }
+      ]
+    },
+    {
+      "nodeId": "voyager",
+      "kind": "circulation",
+      "label": {
+        "zh": "1977 · 管平湖版随金唱片发射",
+        "en": "1977 · Guan’s performance travels on Voyager"
+      },
+      "sources": [
+        {
+          "id": "nasa"
+        }
+      ]
+    },
+    {
+      "nodeId": "huang-performance",
+      "kind": "recording",
+      "label": {
+        "zh": "2006 · Huang 在伯明翰录音（本站音轨）",
+        "en": "2006 · Huang records in Birmingham (atlas audio)"
+      },
+      "sources": [
+        {
+          "id": "north-guqin-commons"
+        }
+      ]
+    }
+  ],
+  "peking-opera": [
+    {
+      "nodeId": "anhui-troupe",
+      "kind": "event",
+      "label": {
+        "zh": "1790 · 三庆入京",
+        "en": "1790 · Sanqing performs in Beijing"
+      },
+      "sources": [
+        {
+          "id": "pgm-troupes"
+        }
+      ]
+    },
+    {
+      "nodeId": "han-voice",
+      "kind": "fusion",
+      "label": {
+        "zh": "道光年间 · 汉调艺人入京",
+        "en": "Daoguang reign · Han performers arrive"
+      },
+      "sources": [
+        {
+          "id": "dpm-jingju"
+        }
+      ]
+    },
+    {
+      "nodeId": "peking-opera",
+      "kind": "development",
+      "label": {
+        "zh": "19世纪中叶前后 · 北京舞台的皮黄",
+        "en": "Mid-19th century · Pihuang on Beijing stages"
+      },
+      "sources": [
+        {
+          "id": "dpm-jingju"
+        }
+      ]
+    },
+    {
+      "nodeId": "mei-tour",
+      "kind": "circulation",
+      "label": {
+        "zh": "1930 · 梅兰芳访美",
+        "en": "1930 · Mei Lanfang tours the US"
+      },
+      "sources": [
+        {
+          "id": "hist-mei-tour"
+        }
+      ]
+    },
+    {
+      "nodeId": "jingju-inscription",
+      "kind": "safeguarding",
+      "label": {
+        "zh": "2010 · 联合国教科文组织列录",
+        "en": "2010 · UNESCO inscription"
+      },
+      "sources": [
+        {
+          "id": "jingju"
+        }
+      ]
+    }
+  ],
+  "kunqu": [
+    {
+      "nodeId": "kunqu",
+      "kind": "development",
+      "label": {
+        "zh": "元末明初 · 昆山腔",
+        "en": "Late Yuan–early Ming · Kunshan singing"
+      },
+      "sources": [
+        {
+          "id": "origin-kunqu"
+        }
+      ]
+    },
+    {
+      "nodeId": "shuimo",
+      "kind": "development",
+      "label": {
+        "zh": "明嘉靖年间 · 水磨调改革",
+        "en": "Jiajing reign · Refining the shuimo style"
+      },
+      "sources": [
+        {
+          "id": "origin-kunqu"
+        }
+      ]
+    },
+    {
+      "nodeId": "peony-pavilion",
+      "kind": "score",
+      "label": {
+        "zh": "1598 · 汤显祖完成剧本",
+        "en": "1598 · Tang completes the play"
+      },
+      "sources": [
+        {
+          "id": "peony"
+        }
+      ]
+    },
+    {
+      "nodeId": "kunqu-inscription",
+      "kind": "safeguarding",
+      "label": {
+        "zh": "2008 · 列入代表作名录",
+        "en": "2008 · Inscribed on the Representative List"
+      },
+      "sources": [
+        {
+          "id": "kunqu"
+        }
+      ]
+    }
+  ],
+  "jiangnan-sizhu": [
+    {
+      "nodeId": "jiangnan-sizhu",
+      "kind": "development",
+      "label": {
+        "zh": "明代 · 太仓的早期线索",
+        "en": "Ming · Evidence from Taicang"
+      },
+      "sources": [
+        {
+          "id": "sizhu"
+        }
+      ]
+    },
+    {
+      "nodeId": "hk-sizhu",
+      "kind": "transmission",
+      "label": {
+        "zh": "20世纪70年代末 · 香港教学",
+        "en": "Late 1970s · Teaching in Hong Kong"
+      },
+      "sources": [
+        {
+          "id": "yeung-sizhu",
+          "pages": "58–59"
+        }
+      ]
+    },
+    {
+      "nodeId": "shanghai-sizhu-fieldwork",
+      "kind": "practice",
+      "label": {
+        "zh": "1981–85 · 上海乐社中的学艺与田野",
+        "en": "1981–85 · learning and fieldwork in Shanghai clubs"
+      },
+      "sources": [
+        {
+          "id": "witzleben-sizhu",
+          "pages": "viii–x"
+        }
+      ]
+    },
+    {
+      "nodeId": "sizhu-workshop",
+      "kind": "transmission",
+      "label": {
+        "zh": "2023 · 北京工作坊",
+        "en": "2023 · Beijing workshop"
+      },
+      "sources": [
+        {
+          "id": "ccom-sizhu-workshop"
+        }
+      ]
+    },
+    {
+      "nodeId": "jiangnan-zhonghua-liuban",
+      "kind": "recording",
+      "label": {
+        "zh": "2025 · 日内瓦师生在北京合奏",
+        "en": "2025 · Geneva ensemble performs in Beijing"
+      },
+      "sources": [
+        {
+          "id": "recording-jiangnan-zhonghua-liuban"
+        }
+      ],
+      "year": 2025
+    }
+  ],
+  "pipa": [
+    {
+      "nodeId": "early-pipa",
+      "kind": "circulation",
+      "label": {
+        "zh": "北魏 · 四弦琵琶传入中国",
+        "en": "Northern Wei · four-string lutes enter China"
+      },
+      "sources": [
+        {
+          "id": "pipa"
+        }
+      ]
+    },
+    {
+      "nodeId": "nanbei-chengdu-wanfosi-musicians",
+      "kind": "documentation",
+      "label": {
+        "zh": "南朝 · 成都伎乐图像",
+        "en": "Southern dynasties · Wanfosi musicians"
+      },
+      "sources": [
+        {
+          "id": "hist-wanfosi-study"
+        }
+      ]
+    },
+    {
+      "nodeId": "pipa",
+      "kind": "documentation",
+      "label": {
+        "zh": "唐代 · 持琵琶女乐俑",
+        "en": "Tang · A musician holding a pipa"
+      },
+      "sources": [
+        {
+          "id": "tangPipa"
+        },
+        {
+          "id": "pipa"
+        }
+      ]
+    },
+    {
+      "nodeId": "qing-huashi-pipa-score",
+      "kind": "score",
+      "label": {
+        "zh": "清代 · 华氏刊谱（初刊纪年有异）",
+        "en": "Qing · Hua’s printed collection (dating varies)"
+      },
+      "sources": [
+        {
+          "id": "hist-qing-huashi"
+        }
+      ]
+    }
+  ],
+  "erquan-yingyue": [
+    {
+      "nodeId": "abing-recording",
+      "kind": "recording",
+      "label": {
+        "zh": "1950 · 无锡采录阿炳",
+        "en": "1950 · Abing recorded in Wuxi"
+      },
+      "sources": [
+        {
+          "id": "abing"
+        }
+      ]
+    },
+    {
+      "nodeId": "zhang-erquan",
+      "kind": "circulation",
+      "label": {
+        "zh": "2011 · 张沛坚版本上传",
+        "en": "2011 · Zhang Peijian’s performance uploaded"
+      },
+      "sources": [
+        {
+          "id": "b-erquan-yingyue-3"
+        }
+      ]
+    }
+  ],
+  "nanyin": [
+    {
+      "nodeId": "nanyin",
+      "kind": "documentation",
+      "label": {
+        "zh": "宋元 · 曲目渊源的文献线索",
+        "en": "Song–Yuan · Repertory references"
+      },
+      "sources": [
+        {
+          "id": "timeline-nanyin"
+        }
+      ]
+    },
+    {
+      "nodeId": "nanyin-inscription",
+      "kind": "safeguarding",
+      "label": {
+        "zh": "2009 · 名录列录",
+        "en": "2009 · UNESCO inscription"
+      },
+      "sources": [
+        {
+          "id": "nanyin"
+        }
+      ]
+    },
+    {
+      "nodeId": "nanyin-meihuacao",
+      "kind": "recording",
+      "label": {
+        "zh": "2016 · 《梅花操》演出录像",
+        "en": "2016 · Filmed performance of Meihua Cao"
+      },
+      "sources": [
+        {
+          "id": "recording-nanyin-meihuacao"
+        }
+      ],
+      "year": 2016
+    }
+  ],
+  "shache-muqam": [
+    {
+      "nodeId": "prc-xinjiang-muqam-project",
+      "kind": "documentation",
+      "label": {
+        "zh": "1951 · 万桐书等开始整理",
+        "en": "1951 · Wan Tongshu begins documentation"
+      },
+      "sources": [
+        {
+          "id": "hist-muqam-project"
+        }
+      ]
+    },
+    {
+      "nodeId": "shache-muqam",
+      "kind": "recording",
+      "label": {
+        "zh": "2016 · 天山雪莲木卡姆艺术团电视演出",
+        "en": "2016 · Televised Tianshan Snow Lotus ensemble"
+      },
+      "sources": [
+        {
+          "id": "north-shache-nawa-media"
+        }
+      ],
+      "year": 2016
+    },
+    {
+      "nodeId": "shache-muqam",
+      "kind": "event",
+      "label": {
+        "zh": "2023 · 莎车村中演奏序曲的记录",
+        "en": "2023 · A village prelude documented in Shache"
+      },
+      "sources": [
+        {
+          "id": "north-shache-nawa-village"
+        }
+      ],
+      "year": 2023
+    }
+  ],
+  "laoting-dagu": [
+    {
+      "nodeId": "qing-laoting-dagu-clappers",
+      "kind": "instrument_relation",
+      "label": {
+        "zh": "道光年间 · 乐亭艺人改用铁板",
+        "en": "Daoguang reign · Iron clappers enter local practice"
+      },
+      "sources": [
+        {
+          "id": "hist-qing-laoting"
+        }
+      ]
+    },
+    {
+      "nodeId": "laoting-dagu",
+      "kind": "transmission",
+      "label": {
+        "zh": "1979 · 何建春学唱《双锁山》",
+        "en": "1979 · He Jianchun learns Shuang Suo Shan"
+      },
+      "sources": [
+        {
+          "id": "north-laoting-he-interview"
+        }
+      ],
+      "year": 1979
+    },
+    {
+      "nodeId": "laoting-dagu",
+      "kind": "recording",
+      "label": {
+        "zh": "2025 · 元宵演出发布",
+        "en": "2025 · Lantern Festival performance published"
+      },
+      "sources": [
+        {
+          "id": "north-laoting-dagu-media"
+        }
+      ],
+      "year": 2025
+    }
+  ],
+  "guangdong-music": [
+    {
+      "nodeId": "guangdong-music",
+      "kind": "development",
+      "label": {
+        "zh": "明清之际 · 珠三角的合乐实践",
+        "en": "Ming–Qing transition · Ensemble practice in the delta"
+      },
+      "sources": [
+        {
+          "id": "origin-guangdong-music"
+        }
+      ]
+    },
+    {
+      "nodeId": "panyu-yu-da-bajiao",
+      "kind": "score",
+      "label": {
+        "zh": "约1917–1921 · 《雨打芭蕉》早期刊谱",
+        "en": "c. 1917–1921 · Early printed Rain on Banana Leaves"
+      },
+      "sources": [
+        {
+          "id": "south-rain-score"
+        }
+      ]
+    },
+    {
+      "nodeId": "gaohu",
+      "kind": "instrument_relation",
+      "label": {
+        "zh": "20世纪20年代 · 高胡领奏",
+        "en": "1920s · Gaohu takes a leading role"
+      },
+      "sources": [
+        {
+          "id": "hkco-gaohu"
+        }
+      ]
+    },
+    {
+      "nodeId": "zhuhai-hantianlei",
+      "kind": "recording",
+      "label": {
+        "zh": "2020 · 珠海乐团演奏《旱天雷》",
+        "en": "2020 · Thunder in a Drought at a Zhuhai concert"
+      },
+      "sources": [
+        {
+          "id": "south-zhuhai-hantianlei-media"
+        }
+      ],
+      "year": 2020
+    }
+  ],
+  "liuhe-molihua": [
+    {
+      "nodeId": "xianhua-collect",
+      "kind": "documentation",
+      "year": 1942,
+      "label": {
+        "zh": "1942 · 六合采记《鲜花调》",
+        "en": "1942 · Collecting Fresh Flowers in Liuhe"
+      },
+      "sources": [
+        {
+          "id": "b-liuhe-molihua-1"
+        }
+      ]
+    },
+    {
+      "nodeId": "liuhe-molihua",
+      "kind": "adaptation",
+      "year": 1957,
+      "label": {
+        "zh": "1957 · 留取咏茉莉一节，加工改词",
+        "en": "1957 · Editing the tune and selecting the jasmine verse"
+      },
+      "sources": [
+        {
+          "id": "b-liuhe-molihua-1"
+        }
+      ]
+    },
+    {
+      "nodeId": "liuhe-molihua",
+      "kind": "recording",
+      "year": 2022,
+      "label": {
+        "zh": "2022 · 李娜演唱的央视版",
+        "en": "2022 · CCTV broadcast of Li Na’s performance"
+      },
+      "sources": [
+        {
+          "id": "recording-liuhe-molihua"
+        }
+      ]
+    }
+  ]
+}

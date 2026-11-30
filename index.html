@@ -14,6 +14,7 @@
   <script defer src="js/music-era-data.js"></script>
   <script defer src="js/i18n_dict.js"></script>
   <script defer src="js/app.js" data-map-only></script>
+  <link rel="stylesheet" href="css/music-research.css">
   <script type="module" src="js/music-atlas.js"></script>
 </head>
 <body class="music-atlas">
@@ -27,6 +28,7 @@
       </div>
       <div class="control-strip" role="toolbar" data-label="toolbar">
         <button class="action-btn subtle" id="layers-toggle" aria-expanded="false" aria-controls="layers-popover" data-text="filters">图层</button>
+        <button class="action-btn subtle" id="studies-open" aria-haspopup="dialog" data-text="teachingCases">教学案例</button>
         <button class="action-btn subtle" id="guide-toggle" aria-pressed="false" data-text="journey">课堂导览</button>
         <div class="locale-pill-group" role="group" data-label="language">
           <button class="action-btn subtle music-lang" id="locale-zh" lang="zh-CN" data-label="chinese">简</button>
@@ -108,7 +110,9 @@
               <g id="grp-journey"></g>
               <g id="grp-challenge"></g>
               <g id="grp-genealogy"></g>
+              <g id="connection-lines"></g>
               <g id="music-markers"></g>
+              <g id="connection-places"></g>
             </g>
           </svg>
         </div>
@@ -122,6 +126,7 @@
           <ul id="music-results" class="search-results-list" hidden></ul>
         </div>
         <div id="map-key" aria-live="polite"></div>
+        <div id="connection-map-key" hidden></div>
         <div id="canvas-br-dock">
           <div class="music-zoom">
             <button id="zoom-out" type="button" class="canvas-reset-btn" data-label="zoomOut">−</button>
@@ -145,6 +150,7 @@
           </div>
         </div>
         <div id="music-panel-body">
+          <section id="study-panel" hidden></section>
           <div class="music-era">
             <nav id="history-phase-nav" class="history-phase-nav" data-label="historyPhaseNav"></nav>
             <label for="era-select" data-text="selectEra"></label>
@@ -159,6 +165,7 @@
               <button id="music-close" class="icon-close" type="button" data-label="close">×</button>
               <h3 id="music-card-title"></h3>
             </header>
+            <section id="musical-connections" hidden></section>
             <div id="music-audio" hidden>
               <h4 data-text="recording"></h4>
               <p id="audio-title"></p>
@@ -253,6 +260,7 @@
       </div>
     </footer>
   </div>
+  <dialog id="study-menu" aria-labelledby="study-menu-heading"></dialog>
   <p id="music-loading" role="status" aria-live="polite">正在载入音乐图谱</p>
   <noscript>此图谱需要 JavaScript。This atlas requires JavaScript.</noscript>
 </body>

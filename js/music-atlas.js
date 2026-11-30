@@ -1,6 +1,9 @@
 import { strings, guide, cities } from './music-i18n.js';
 import { buildRegistry, registerCategories, registerSources } from './music-registry.js';
 
+import { ConnectionExplorer } from './music-connections.js';
+import { TeachingCases } from './music-teaching-cases.js';
+
 const el = id => document.getElementById(id);
 const categories = [...new Set(['folk','solo','ensemble','narrative','opera',...registerCategories,'historicalEvidence','events'])];
 const regionLabels = new Map([['all','areaAll'],['north','areaNorth'],['east-central','areaEast'],['south','areaSouth']]);
@@ -40,7 +43,7 @@ function normalized(value) {
 }
 
 class MusicAtlas extends window.HistoricalAtlasController {
-  constructor(eras, records, events, sources, registry, comparisons, historical, origins, narrative) {
+  constructor(eras, records, events, sources, registry, comparisons, historical, origins, narrative, nodes, edges, timelines, bindings, cases, waveform, figures) {
     super({ mapOnly: true });
     this.eras = eras;
     this.eraById = new Map(eras.map(era => [era.id, era]));
@@ -57,6 +60,8 @@ class MusicAtlas extends window.HistoricalAtlasController {
     this.registryCategory = '';
     this.recordsById = new Map([...this.records,...this.registry.entries].map(record => [record.id, record]));
     this.eventsById = new Map(events.map(event => [event.id, event]));
+    this.connections = new ConnectionExplorer(this, nodes, edges, timelines, bindings);
+    this.studies = new TeachingCases(this, cases, waveform, figures);
     this.filters = new Set(categories);
     this.guideIndex = -1;
     this.playSpeed = 1;
@@ -119,9 +124,12 @@ class MusicAtlas extends window.HistoricalAtlasController {
       }, true);
     }
     this.bindControls();
+    this.studies.bind();
+    this.studies.readUrl(params);
     this.setLocale(this.locale);
     el('music-loading').hidden = true;
-    if (this.selection) this.revealCard();
+    if (this.studies.active) this.studies.reveal();
+    else if (this.selection) this.revealCard();
   }
 
   setStateFromUrl(params) {
@@ -133,8 +141,10 @@ class MusicAtlas extends window.HistoricalAtlasController {
     const formerListingLink = (item?.registered && rawYear === item.year) || event?.type === 'heritage';
     const legacyWork = event?.type === 'heritage' ? this.recordsById.get(event.work) : null;
     if (legacyWork) event = null;
-    const candidate = event?.year ?? (formerListingLink ? null : rawYear);
+    const researchItem = this.connections.lookup(params.get('node'));
+    const candidate = researchItem ? rawYear : event?.year ?? (formerListingLink ? null : rawYear);
     this.selection = event || item || legacyWork;
+    if (researchItem) this.selection = researchItem;
     if (this.selection && !this.inRegion(this.selection)) this.selection = null;
     if (Number.isInteger(candidate) && candidate >= this.minYear && candidate <= this.maxYear && candidate !== 0) {
       this.state = { mode:'year', eraId:this.eraAt(candidate).id, year:candidate };
@@ -150,18 +160,26 @@ class MusicAtlas extends window.HistoricalAtlasController {
   syncUrl() {
     const url = new URL(location.href);
     url.searchParams.set('lang', this.locale);
-    for (const entry of ['region','era','year','music','event']) url.searchParams.delete(entry);
+    for (const entry of ['region','era','year','music','event','node','study']) url.searchParams.delete(entry);
     if (this.region !== 'all') url.searchParams.set('region',this.region);
     if (this.state.mode === 'year') url.searchParams.set('year',this.state.year);
     if (this.state.mode === 'overview') url.searchParams.set('era',this.state.eraId);
     if (this.selection) url.searchParams.set('music', this.selection.work || this.selection.id);
     if (this.selection?.work) url.searchParams.set('event', this.selection.id);
+    if (this.selection?.light || this.selection?.type === 'heritage' || (this.selection?.registered && this.state.year===this.selection.year)
+      || (this.selection && !this.selection.work && this.events.some(e=>e.work===this.selection.id && e.year===this.state.year))) url.searchParams.set('node', this.selection.id);
+    if (this.studies.active) url.searchParams.set('study', this.studies.active.id);
     if (url.href !== location.href) history.replaceState(history.state, '', url);
     el('act-home').href = `?lang=${this.locale}`;
   }
 
   setLocale(locale) {
     if (locale !== 'zh' && locale !== 'en') return;
+    const network = el('musical-connections');
+    if (this.connections.center===this.selection?.id && network.querySelector('.network-disclosure')) {
+      this.connections.open = network.querySelector('.network-disclosure').open;
+      this.connections.timelineOpen = network.querySelector('.tradition-timeline')?.open ?? false;
+    }
     this.locale = locale;
     document.documentElement.lang = locale === 'en' ? 'en' : 'zh-CN';
     document.title = this.t('title');
@@ -226,6 +244,7 @@ class MusicAtlas extends window.HistoricalAtlasController {
   selectRegion(region) {
     if (!regionLabels.has(region)) return;
     this.stopAutoplay();
+    this.studies.leaveContext();
     this.region = region;
     this.selection = null;
     this.guideIndex = -1;
@@ -256,13 +275,13 @@ class MusicAtlas extends window.HistoricalAtlasController {
     this.render();
   }
 
-  selectItem(item, { focus = false } = {}) {
+  selectItem(item, { focus = false, reveal = true, keepTime = false } = {}) {
     const record = item.work ? this.recordsById.get(item.work) : item;
     if (!this.inRegion(item)) this.selectRegion('all');
     this.selection = item;
-    if (item.work) {
+    if (!keepTime && item.work) {
       this.state = {mode:'year',eraId:this.eraAt(item.year).id,year:item.year};
-    } else if (record.time?.era && !this.hasRecord(record)) {
+    } else if (!keepTime && record.time?.era && !this.hasRecord(record) && this.connections.timeStatus(record)!=='current') {
       const {era,start,end} = record.time;
       this.state = start === end
         ? {mode:'year',eraId:this.eraAt(start).id,year:start}
@@ -272,7 +291,17 @@ class MusicAtlas extends window.HistoricalAtlasController {
     if (focus && coordinates) this._ensureCoordInView(coordinates);
     this.setPanel(true);
     this.render();
-    this.revealCard();
+    if (reveal) this.revealCard();
+  }
+
+  fitMusicPlaces(ids) {
+    const points=ids.map(id=>this.connections.place(this.connections.lookup(id))?.coordinates).filter(Boolean).map(p=>this.projector.toScreen(...p));
+    if(!points.length)return;
+    const rect=this.svg.getBoundingClientRect(), aspect=rect.height/Math.max(rect.width,1);
+    const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]);
+    const lo=Math.min(...xs),hi=Math.max(...xs),top=Math.min(...ys),bottom=Math.max(...ys);
+    const w=Math.min(1000,Math.max(220,(hi-lo)*1.75,(bottom-top)*1.8/aspect)),h=w*aspect;
+    this._cancelCameraAnimation();this.camera={x:(lo+hi-w)/2,y:(top+bottom-h)/2-h*.055,w,h,zoom:1000/w};this._applyCamera(true);
   }
 
   revealCard() {
@@ -339,6 +368,8 @@ class MusicAtlas extends window.HistoricalAtlasController {
     this.renderRegistry();
     this.renderMarkers();
     this.renderCard();
+    this.connections.render();
+    this.studies.render();
     this.renderSearch();
     this.renderGuide();
     this.syncUrl();
@@ -712,6 +743,7 @@ class MusicAtlas extends window.HistoricalAtlasController {
     for (const item of all) {
       const record = item.work ? this.recordsById.get(item.work) : item;
       const point = item.location || record.location;
+      if (!point?.coordinates) continue;
       const [x,y] = this.projector.toScreen(...point.coordinates);
       const group = this._svgNode('g',{transform:`translate(${x},${y})`},container);
       const pin = this._svgNode('g',{
@@ -743,6 +775,7 @@ class MusicAtlas extends window.HistoricalAtlasController {
     if (!box.width || !box.height) return;
     const unit = Math.max(this.camera.w / box.width, this.camera.h / box.height);
     this.svg.style.setProperty('--music-unit', unit.toFixed(4));
+    for (const icon of el('connection-places').querySelectorAll('.connection-symbol')) icon.setAttribute('transform', `scale(${unit})`);
     for (const group of el('music-markers').children) {
       group.firstElementChild.setAttribute('transform',`scale(${unit})`);
     }
@@ -822,10 +855,17 @@ class MusicAtlas extends window.HistoricalAtlasController {
     card.hidden = !item;
     const record = item?.work ? this.recordsById.get(item.work) : item;
     const panelVisible = getComputedStyle(el('music-panel-body')).display !== 'none';
-    this.renderAudio(panelVisible ? record?.media : null);
+    // A manuscript or Voyager event must not present the modern Huang audio as its own.
+    const media = item?.light ? this.recordsById.get(item.mediaRef)?.media
+      : item?.work === 'guqin' ? null : record?.media;
+    this.renderAudio(panelVisible ? media : null);
     if (!item) {
       el('music-card-title').textContent = '';
       el('music-card-text').replaceChildren();
+      return;
+    }
+    if (item.light) {
+      this.connections.renderLightCard(item);
       return;
     }
     if (item.registered) {
@@ -917,9 +957,12 @@ class MusicAtlas extends window.HistoricalAtlasController {
   renderAudio(media) {
     const audio = el('audio-player');
     el('music-audio').hidden = !media;
-    if (audio.hasAttribute('src') && audio.getAttribute('src') !== media?.file) {
+    if (audio.hasAttribute('src') && audio.dataset.file !== media?.file) {
       audio.pause();
       audio.removeAttribute('src');
+      delete audio.dataset.file;
+      if (this.localAudioUrl) URL.revokeObjectURL(this.localAudioUrl);
+      this.localAudioUrl = null;
       audio.load();
     }
     this.renderOnlineMedia(media);
@@ -932,6 +975,7 @@ class MusicAtlas extends window.HistoricalAtlasController {
     if (media.file) {
       if (!audio.hasAttribute('src')) {
         this.audioState = 'idle';
+        audio.dataset.file = media.file;
         audio.src = media.file;
       }
       audio.setAttribute('aria-label', this.l(media.title));
@@ -1002,6 +1046,7 @@ class MusicAtlas extends window.HistoricalAtlasController {
       if (!active()) return;
       status.textContent = this.t('streamError');
       status.hidden = false;
+      video.dispatchEvent(new Event('atlas-stream-error'));
     };
     video.addEventListener('error',showError);
     const [start,end] = media.originalRangeSeconds || [];
@@ -1099,7 +1144,7 @@ class MusicAtlas extends window.HistoricalAtlasController {
     input.setAttribute('aria-expanded',String(open));
     if (!open) return;
     const eventMatches = this.region === 'all' && this.filters.has('events') ? this.events.filter(event => this.matchesQuery(event,query)) : [];
-    const searchable = this.region === 'all' ? this.records : this.visibleRecords();
+    const searchable = this.region === 'all' ? [...this.records,...this.connections.nodes] : this.visibleRecords();
     const recordMatchesList = searchable.filter(record => this.filters.has(record.category) && this.matchesQuery(record,query));
     const registryMatches = this.region === 'all' ? this.registry.entries.filter(record=>this.filters.has(record.category) && this.matchesQuery(record,query)) : [];
     for (const item of [...recordMatchesList,...eventMatches,...registryMatches].slice(0,16)) {
@@ -1138,6 +1183,7 @@ class MusicAtlas extends window.HistoricalAtlasController {
   }
 
   selectGuide(index) {
+    if (index >= 0) this.studies.leaveContext();
     if (index >= 0 && this.region !== 'all') this.selectRegion('all');
     this.guideIndex = index;
     if (index < 0) {
@@ -1350,8 +1396,9 @@ class MusicAtlas extends window.HistoricalAtlasController {
     window.addEventListener('popstate',() => {
       const params = new URLSearchParams(location.search);
       this.setStateFromUrl(params);
+      this.studies.readUrl(params);
       this.setLocale(localePreference(params));
-      this._animateCameraTo(this.regionCamera());
+      if (!this.studies.active) this._animateCameraTo(this.regionCamera());
     });
     this.bindMapControls();
   }
@@ -1388,7 +1435,7 @@ class MusicAtlas extends window.HistoricalAtlasController {
     frame.addEventListener('gesturecancel', endGesture);
 
     frame.addEventListener('wheel', event => {
-      const scrollable = event.target.closest?.('#music-results, .music-legend ul');
+      const scrollable = event.target.closest?.('#music-results, .music-legend ul, #connection-map-key');
       if (scrollable && scrollable.scrollHeight > scrollable.clientHeight + 1) return;
       event.preventDefault();
       const unit = event.deltaMode === 1 ? 30 : event.deltaMode === 2 ? 240 : 1;
@@ -1519,13 +1566,23 @@ document.documentElement.lang = locale === 'en' ? 'en' : 'zh-CN';
 document.title = text('title',locale);
 loading.textContent = text('loading',locale);
 
-Promise.all(['data/era-map-config.json','data/music/records.json','data/music/events.json','data/music/sources.json','data/music/registry.json','data/music/regional-comparisons.json','data/music/historical-records.json','data/music/origins.json','data/music/history-narrative.json'].map(async url => {
-  const response = await fetch(url);
-  if (!response.ok) throw new Error(`Failed to load ${url}`);
-  return response.json();
-})).then(args => {
-  window.musicAtlas = new MusicAtlas(...args);
-}).catch(error => {
+async function loadAtlas() {
+  const names = ['records','events','sources','registry','regional-comparisons','historical-records','origins','history-narrative',
+    'connection-nodes','connections','tradition-timelines','connection-register','case-studies','analysis/flowing-water','analysis/listening-figures'];
+  const urls = ['data/era-map-config.json', ...names.map(name => 'data/music/' + name + '.json')];
+  const data = [];
+  // Small static servers may reset bursts of short-lived HTTP connections.
+  for (let i = 0; i < urls.length; i += 3) {
+    const batch = await Promise.all(urls.slice(i,i+3).map(async url => {
+      const response = await fetch(url);
+      if (!response.ok) throw new Error('Failed to load ' + url);
+      return response.json();
+    }));
+    data.push(...batch);
+  }
+  window.musicAtlas = new MusicAtlas(...data);
+}
+loadAtlas().catch(error => {
   loading.textContent = text('loadError',locale);
   console.error(error);
 });

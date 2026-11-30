@@ -1,0 +1,771 @@
+[
+  {
+    "code": "IV-1",
+    "recordIds": [
+      "kunqu"
+    ],
+    "registrationIds": [
+      "ich-2006-iv-1"
+    ],
+    "sources": [
+      {
+        "id": "origin-kunqu"
+      }
+    ]
+  },
+  {
+    "code": "IV-28",
+    "recordIds": [
+      "peking-opera"
+    ],
+    "registrationIds": [
+      "ich-2006-iv-28",
+      "ich-2008-iv-28",
+      "ich-2011-iv-28"
+    ],
+    "sources": [
+      {
+        "id": "jingju"
+      }
+    ]
+  },
+  {
+    "code": "IV-29",
+    "recordIds": [
+      "hui-voice"
+    ],
+    "registrationIds": [
+      "ich-2006-iv-29"
+    ],
+    "sources": [
+      {
+        "id": "dpm-jingju"
+      }
+    ]
+  },
+  {
+    "code": "IV-30",
+    "recordIds": [
+      "han-voice"
+    ],
+    "registrationIds": [
+      "ich-2006-iv-30"
+    ],
+    "sources": [
+      {
+        "id": "hui"
+      }
+    ]
+  },
+  {
+    "code": "IV-16",
+    "recordIds": [
+      "qin-voice"
+    ],
+    "registrationIds": [
+      "ich-2006-iv-16",
+      "ich-2008-iv-16",
+      "ich-2014-iv-16"
+    ],
+    "sources": [
+      {
+        "id": "hist-qing-qinqiang"
+      }
+    ]
+  },
+  {
+    "code": "IV-36",
+    "recordIds": [
+      "canton-opera"
+    ],
+    "registrationIds": [
+      "ich-2006-iv-36",
+      "ich-2014-iv-36"
+    ],
+    "sources": [
+      {
+        "id": "unesco-yue-opera"
+      }
+    ]
+  },
+  {
+    "code": "IV-12",
+    "recordIds": [
+      "qing-sichuan-opera-voices"
+    ],
+    "registrationIds": [
+      "ich-2006-iv-12"
+    ],
+    "sources": [
+      {
+        "id": "south-chuanju-history"
+      }
+    ]
+  },
+  {
+    "code": "IV-132",
+    "recordIds": [
+      "qing-yunnan-dianju"
+    ],
+    "registrationIds": [
+      "ich-2008-iv-132"
+    ],
+    "sources": [
+      {
+        "id": "hist-qing-dianju"
+      }
+    ]
+  },
+  {
+    "code": "IV-130",
+    "recordIds": [
+      "qing-hainan-qiongju"
+    ],
+    "registrationIds": [
+      "ich-2008-iv-130"
+    ],
+    "sources": [
+      {
+        "id": "hist-qing-qiongju"
+      }
+    ]
+  },
+  {
+    "code": "IV-154",
+    "recordIds": [
+      "qing-haixing-xilu-bangzi"
+    ],
+    "registrationIds": [
+      "ich-2011-iv-154"
+    ],
+    "sources": [
+      {
+        "id": "hist-qing-xilu"
+      }
+    ]
+  },
+  {
+    "code": "IV-80",
+    "recordIds": [
+      "lhasa-tibetan-opera"
+    ],
+    "registrationIds": [
+      "ich-2006-iv-80"
+    ],
+    "sources": [
+      {
+        "id": "south-tibet-unesco"
+      }
+    ]
+  },
+  {
+    "code": "IV-53",
+    "recordIds": [
+      "yueju-shiba-xiangsong"
+    ],
+    "registrationIds": [
+      "ich-2006-iv-53"
+    ],
+    "sources": [
+      {
+        "id": "hist-yueju-dongwang"
+      }
+    ]
+  },
+  {
+    "code": "IV-60",
+    "recordIds": [
+      "huangmei-tianxianpei"
+    ],
+    "registrationIds": [
+      "ich-2006-iv-60"
+    ],
+    "sources": [
+      {
+        "id": "b-huangmei-tianxianpei-1"
+      }
+    ]
+  },
+  {
+    "code": "IV-23",
+    "recordIds": [
+      "gongyi-yuju-hua-mulan"
+    ],
+    "registrationIds": [
+      "ich-2006-iv-23"
+    ],
+    "sources": [
+      {
+        "id": "b-gongyi-yuju-hua-mulan-1"
+      }
+    ]
+  },
+  {
+    "code": "IV-76",
+    "recordIds": [
+      "qing-guilin-caidiao"
+    ],
+    "registrationIds": [
+      "ich-2006-iv-76"
+    ],
+    "sources": [
+      {
+        "id": "hist-qing-caidiao"
+      }
+    ]
+  },
+  {
+    "code": "IV-112",
+    "recordIds": [
+      "changde-liuhai-kanqiao"
+    ],
+    "registrationIds": [
+      "ich-2008-iv-112"
+    ],
+    "sources": [
+      {
+        "id": "b-changde-liuhai-kanqiao-1"
+      }
+    ]
+  },
+  {
+    "code": "II-40",
+    "recordIds": [
+      "jiangnan-sizhu"
+    ],
+    "registrationIds": [
+      "ich-2006-ii-40",
+      "ich-2008-ii-40"
+    ],
+    "sources": [
+      {
+        "id": "sizhu"
+      }
+    ]
+  },
+  {
+    "code": "II-49",
+    "recordIds": [
+      "guangdong-music"
+    ],
+    "registrationIds": [
+      "ich-2006-ii-49"
+    ],
+    "sources": [
+      {
+        "id": "gdm"
+      }
+    ]
+  },
+  {
+    "code": "II-34",
+    "recordIds": [
+      "guqin"
+    ],
+    "registrationIds": [
+      "ich-2006-ii-34",
+      "ich-2008-ii-34",
+      "ich-2014-ii-34",
+      "ich-2021-ii-34"
+    ],
+    "sources": [
+      {
+        "id": "ich-guqin"
+      }
+    ]
+  },
+  {
+    "code": "II-71",
+    "recordIds": [
+      "nanyin"
+    ],
+    "registrationIds": [
+      "ich-2006-ii-71"
+    ],
+    "sources": [
+      {
+        "id": "nanyin"
+      }
+    ]
+  },
+  {
+    "code": "II-45",
+    "recordIds": [
+      "shandong-guchui"
+    ],
+    "registrationIds": [
+      "ich-2006-ii-45",
+      "ich-2008-ii-45",
+      "ich-2011-ii-45"
+    ],
+    "sources": [
+      {
+        "id": "timeline-shandong-guchui"
+      }
+    ]
+  },
+  {
+    "code": "II-44",
+    "recordIds": [
+      "shifan-luogu"
+    ],
+    "registrationIds": [
+      "ich-2008-ii-44"
+    ],
+    "sources": [
+      {
+        "id": "timeline-shifan-luogu"
+      }
+    ]
+  },
+  {
+    "code": "II-57",
+    "recordIds": [
+      "xinjiang-jiangzhou-guyue"
+    ],
+    "registrationIds": [
+      "ich-2006-ii-57"
+    ],
+    "sources": [
+      {
+        "id": "north-jiangzhou-drums-heritage"
+      }
+    ]
+  },
+  {
+    "code": "II-70",
+    "recordIds": [
+      "shache-muqam"
+    ],
+    "registrationIds": [
+      "ich-2006-ii-70"
+    ],
+    "sources": [
+      {
+        "id": "north-shache-muqam-heritage"
+      }
+    ]
+  },
+  {
+    "code": "II-1",
+    "recordIds": [
+      "zuoquan-kaihua-diao"
+    ],
+    "registrationIds": [
+      "ich-2006-ii-1"
+    ],
+    "sources": [
+      {
+        "id": "north-zuoquan-kaihua-ich"
+      }
+    ]
+  },
+  {
+    "code": "II-3",
+    "recordIds": [
+      "xilingol-urtiin-duu"
+    ],
+    "registrationIds": [
+      "ich-2006-ii-3"
+    ],
+    "sources": [
+      {
+        "id": "north-urtiin-duu-ich"
+      }
+    ]
+  },
+  {
+    "code": "II-8",
+    "recordIds": [
+      "xingguo-da-zhi-shange"
+    ],
+    "registrationIds": [
+      "ich-2006-ii-8"
+    ],
+    "sources": [
+      {
+        "id": "b-xingguo-da-zhi-shange-1"
+      }
+    ]
+  },
+  {
+    "code": "II-10",
+    "recordIds": [
+      "sangzhi-masang-dengtai"
+    ],
+    "registrationIds": [
+      "ich-2006-ii-10"
+    ],
+    "sources": [
+      {
+        "id": "b-sangzhi-masang-dengtai-1"
+      }
+    ]
+  },
+  {
+    "code": "II-15",
+    "recordIds": [
+      "shizhu-taiyang-chulai"
+    ],
+    "registrationIds": [
+      "ich-2006-ii-15"
+    ],
+    "sources": [
+      {
+        "id": "south-shizhu-gov"
+      }
+    ]
+  },
+  {
+    "code": "II-20",
+    "recordIds": [
+      "kangle-lianhuashan-huaer",
+      "datong-laoyeshan-huaer",
+      "guyuan-shan-huaer"
+    ],
+    "registrationIds": [
+      "ich-2006-ii-20"
+    ],
+    "sources": [
+      {
+        "id": "north-kangle-festival"
+      },
+      {
+        "id": "north-datong-laoye"
+      },
+      {
+        "id": "north-guyuan-hui-huaer"
+      }
+    ]
+  },
+  {
+    "code": "II-24",
+    "recordIds": [
+      "chongqing-qifu-rao"
+    ],
+    "registrationIds": [
+      "ich-2006-ii-24"
+    ],
+    "sources": [
+      {
+        "id": "south-chuanjiang-ich"
+      }
+    ]
+  },
+  {
+    "code": "II-30",
+    "recordIds": [
+      "fuchuan-yaozu-hudiege",
+      "fuchuan-liushui-huange"
+    ],
+    "registrationIds": [
+      "ich-2008-ii-30"
+    ],
+    "sources": [
+      {
+        "id": "south-fuchuan-ich"
+      }
+    ]
+  },
+  {
+    "code": "II-31",
+    "recordIds": [
+      "shiping-haicaiqiang"
+    ],
+    "registrationIds": [
+      "ich-2006-ii-31"
+    ],
+    "sources": [
+      {
+        "id": "south-shiping-ich"
+      }
+    ]
+  },
+  {
+    "code": "II-73",
+    "recordIds": [
+      "xintianyou"
+    ],
+    "registrationIds": [
+      "ich-2008-ii-73"
+    ],
+    "sources": [
+      {
+        "id": "heritage-yanan-shaanbei-folk"
+      }
+    ]
+  },
+  {
+    "code": "II-109",
+    "recordIds": [
+      "miao-flight"
+    ],
+    "registrationIds": [
+      "ich-2008-ii-109",
+      "ich-2011-ii-109"
+    ],
+    "sources": [
+      {
+        "id": "south-flying-song"
+      }
+    ]
+  },
+  {
+    "code": "II-111",
+    "recordIds": [
+      "qiongzhong-wuzhishan-ge"
+    ],
+    "registrationIds": [
+      "ich-2008-ii-111"
+    ],
+    "sources": [
+      {
+        "id": "south-hainan-cctv-history"
+      }
+    ]
+  },
+  {
+    "code": "II-154",
+    "recordIds": [
+      "dongxing-zai-shui-yifang"
+    ],
+    "registrationIds": [
+      "ich-2011-ii-154"
+    ],
+    "sources": [
+      {
+        "id": "south-dongxing-ich"
+      }
+    ]
+  },
+  {
+    "code": "II-171",
+    "recordIds": [
+      "raohe-deng-age"
+    ],
+    "registrationIds": [
+      "ich-2021-ii-171"
+    ],
+    "sources": [
+      {
+        "id": "north-raohe-jialingkuo"
+      }
+    ]
+  },
+  {
+    "code": "III-75",
+    "recordIds": [
+      "mile-axi-tiaoyue"
+    ],
+    "registrationIds": [
+      "ich-2008-iii-75"
+    ],
+    "sources": [
+      {
+        "id": "south-mile-axi-ich"
+      }
+    ]
+  },
+  {
+    "code": "III-82",
+    "recordIds": [
+      "lazi-duixie-qingzang-gaoyuan"
+    ],
+    "registrationIds": [
+      "ich-2008-iii-82"
+    ],
+    "sources": [
+      {
+        "id": "south-lazi-ich"
+      }
+    ]
+  },
+  {
+    "code": "V-1",
+    "recordIds": [
+      "suzhou-pingtan"
+    ],
+    "registrationIds": [
+      "ich-2006-v-1",
+      "ich-2008-v-1",
+      "ich-2011-v-1"
+    ],
+    "sources": [
+      {
+        "id": "pingtan"
+      }
+    ]
+  },
+  {
+    "code": "V-6",
+    "recordIds": [
+      "jinzhou-dongbei-dagu"
+    ],
+    "registrationIds": [
+      "ich-2008-v-6"
+    ],
+    "sources": [
+      {
+        "id": "north-jinzhou-dagu-heritage"
+      }
+    ]
+  },
+  {
+    "code": "V-8",
+    "recordIds": [
+      "laoting-dagu"
+    ],
+    "registrationIds": [
+      "ich-2006-v-8"
+    ],
+    "sources": [
+      {
+        "id": "north-laoting-dagu-ich"
+      }
+    ]
+  },
+  {
+    "code": "V-14",
+    "recordIds": [
+      "shaanbei-shuoshu"
+    ],
+    "registrationIds": [
+      "ich-2006-v-14"
+    ],
+    "sources": [
+      {
+        "id": "shuoshu"
+      }
+    ]
+  },
+  {
+    "code": "V-29",
+    "recordIds": [
+      "tianjin-shidiao"
+    ],
+    "registrationIds": [
+      "ich-2006-v-29"
+    ],
+    "sources": [
+      {
+        "id": "north-tianjin-shidiao-ich"
+      }
+    ]
+  },
+  {
+    "code": "V-35",
+    "recordIds": [
+      "lishu-errenzhuan"
+    ],
+    "registrationIds": [
+      "ich-2006-v-35",
+      "ich-2014-v-35"
+    ],
+    "sources": [
+      {
+        "id": "north-lishu-errenzhuan-heritage"
+      }
+    ]
+  },
+  {
+    "code": "V-36",
+    "recordIds": [
+      "fengyang-huagu"
+    ],
+    "registrationIds": [
+      "ich-2006-v-36"
+    ],
+    "sources": [
+      {
+        "id": "b-fengyang-huagu-1"
+      }
+    ]
+  },
+  {
+    "code": "V-46",
+    "recordIds": [
+      "xingyi-junmin-tong-angyang"
+    ],
+    "registrationIds": [
+      "ich-2006-v-46"
+    ],
+    "sources": [
+      {
+        "id": "south-bayin-ich"
+      }
+    ]
+  },
+  {
+    "code": "V-48",
+    "recordIds": [
+      "jingyun-dagu"
+    ],
+    "registrationIds": [
+      "ich-2008-v-48"
+    ],
+    "sources": [
+      {
+        "id": "origin-jingyun-dagu"
+      }
+    ]
+  },
+  {
+    "code": "V-77",
+    "recordIds": [
+      "chengdu-xiao-fangfengzheng"
+    ],
+    "registrationIds": [
+      "ich-2008-v-77"
+    ],
+    "sources": [
+      {
+        "id": "south-qingyin-ich"
+      }
+    ]
+  },
+  {
+    "code": "V-142",
+    "recordIds": [
+      "dali-pangxie-diao"
+    ],
+    "registrationIds": [
+      "ich-2021-v-142"
+    ],
+    "sources": [
+      {
+        "id": "south-dabenqu-ich"
+      }
+    ]
+  },
+  {
+    "code": "II-14",
+    "recordIds": [
+      "danzhou-bayue-shiwu"
+    ],
+    "registrationIds": [
+      "ich-2006-ii-14"
+    ],
+    "sources": [
+      {
+        "id": "south-danzhou-ich"
+      }
+    ]
+  },
+  {
+    "code": "II-28",
+    "recordIds": [
+      "liping-shieryue-laodong"
+    ],
+    "registrationIds": [
+      "ich-2006-ii-28"
+    ],
+    "sources": [
+      {
+        "id": "south-liping-history"
+      },
+      {
+        "id": "south-liping-shieryue-laodong-media"
+      }
+    ]
+  }
+]

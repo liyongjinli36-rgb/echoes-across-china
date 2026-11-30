@@ -1,0 +1,3516 @@
+[
+  {
+    "id": "hui-voice--fusion--peking-opera",
+    "sourceId": "hui-voice",
+    "targetId": "peking-opera",
+    "type": "fusion",
+    "directed": true,
+    "description": {
+      "zh": "徽班进京并延揽其他戏班的演员，二黄进入京师多声腔的演出环境。",
+      "en": "Hui troupes performing in Beijing hired actors from other companies and brought erhuang into a theatrical setting with several singing styles."
+    },
+    "musicalExplanation": {
+      "zh": "同台带来共用剧目和伴奏的机会，二黄成为京剧的主要声腔之一。",
+      "en": "Sharing a stage allowed actors to exchange repertory and accompaniment. Erhuang became one principal tune system."
+    },
+    "sources": [
+      {
+        "id": "dpm-jingju"
+      },
+      {
+        "id": "pgm-troupes"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "peking-opera",
+    "map": true
+  },
+  {
+    "id": "han-voice--fusion--peking-opera",
+    "sourceId": "han-voice",
+    "targetId": "peking-opera",
+    "type": "fusion",
+    "directed": true,
+    "description": {
+      "zh": "道光年间，汉调演员进入北京的演出网络，徽、汉演员合作。",
+      "en": "Han performers joined Beijing stages in the Daoguang reign and worked with Hui actors."
+    },
+    "musicalExplanation": {
+      "zh": "西皮和二黄成为可轮换运用的主腔，老生剧目逐渐占据重要位置。",
+      "en": "Xipi and erhuang became complementary resources, and pieces for the mature male role gained prominence."
+    },
+    "sources": [
+      {
+        "id": "dpm-jingju"
+      },
+      {
+        "id": "pgm-troupes"
+      },
+      {
+        "id": "hui"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "han-voice",
+    "map": true
+  },
+  {
+    "id": "kunqu--influence--peking-opera",
+    "sourceId": "kunqu",
+    "targetId": "peking-opera",
+    "type": "influence",
+    "directed": true,
+    "description": {
+      "zh": "昆曲行当、身段和演出程式对京剧艺人产生影响，徽班也演昆腔。",
+      "en": "Kunqu role training and stage conventions influenced Peking opera actors. Hui companies also performed Kun repertory."
+    },
+    "musicalExplanation": {
+      "zh": "可比较旦角眼神、袖势和腔句的衔接；这一关系并不指两段录音共用一支旋律。",
+      "en": "Compare the alignment of gaze, sleeve and vocal phrase. The evidence concerns stagecraft, without identifying a common melody in the two clips."
+    },
+    "sources": [
+      {
+        "id": "origin-kunqu"
+      },
+      {
+        "id": "dpm-jingju"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "peking-opera"
+  },
+  {
+    "id": "qin-voice--influence--peking-opera",
+    "sourceId": "qin-voice",
+    "targetId": "peking-opera",
+    "type": "influence",
+    "directed": true,
+    "description": {
+      "zh": "魏长生等秦腔艺人进京，部分秦腔演员加入徽班。",
+      "en": "Qin performers such as Wei Changsheng travelled to Beijing. Some Qin actors joined Hui companies."
+    },
+    "musicalExplanation": {
+      "zh": "交流发生在演员、剧目与排演层面，现有资料不能把西皮的全部旋律归给秦腔。",
+      "en": "The sources document actors and repertory in contact. The melodic origin of xipi as a whole remains an open question."
+    },
+    "sources": [
+      {
+        "id": "dpm-jingju"
+      },
+      {
+        "id": "hist-qing-qinqiang"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "qing-qinqiang-wei-changsheng",
+    "map": true
+  },
+  {
+    "id": "qing-anqing-huiban--circulation--anhui-troupe",
+    "sourceId": "qing-anqing-huiban",
+    "targetId": "anhui-troupe",
+    "type": "circulation",
+    "directed": true,
+    "description": {
+      "zh": "《扬州画舫录》中的安庆花部与三庆班，可与1790年的北京演出对读。",
+      "en": "The Anqing huabu and Sanqing company in Yangzhou Huafang Lu can be read alongside the Beijing performance of 1790."
+    },
+    "musicalExplanation": {
+      "zh": "班社把演员及其多声腔剧目带到新的听众面前。",
+      "en": "A travelling company brought actors with multiple vocal repertories before a new audience."
+    },
+    "sources": [
+      {
+        "id": "hist-qing-huiban"
+      },
+      {
+        "id": "pgm-troupes"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "anhui-troupe",
+    "map": true
+  },
+  {
+    "id": "hui-voice--circulation--anhui-troupe",
+    "sourceId": "hui-voice",
+    "targetId": "anhui-troupe",
+    "type": "circulation",
+    "directed": true,
+    "description": {
+      "zh": "三庆班于1790年为乾隆祝寿进京，其他徽班随后入京。",
+      "en": "Sanqing travelled to Beijing for the Qianlong celebration in 1790. Other Hui companies followed."
+    },
+    "musicalExplanation": {
+      "zh": "进入京城的戏班已能演多种声腔。",
+      "en": "The arriving performers already commanded several vocal traditions."
+    },
+    "sources": [
+      {
+        "id": "pgm-troupes"
+      },
+      {
+        "id": "hist-qing-huiban"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "anhui-troupe",
+    "map": true
+  },
+  {
+    "id": "anhui-troupe--development--peking-opera",
+    "sourceId": "anhui-troupe",
+    "targetId": "peking-opera",
+    "type": "development",
+    "directed": true,
+    "description": {
+      "zh": "1790年的演出使徽班在京师获得立足点，剧种在随后数十年的合作中成形。",
+      "en": "The 1790 performance established a foothold for Hui companies. The genre formed across subsequent decades of collaboration."
+    },
+    "musicalExplanation": {
+      "zh": "长期排演让两种主腔、角色和伴奏惯例彼此适应。",
+      "en": "Repeated collaboration brought the two main tune systems, role conventions and accompanists into a working practice."
+    },
+    "sources": [
+      {
+        "id": "pgm-troupes"
+      },
+      {
+        "id": "dpm-jingju"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "anhui-troupe"
+  },
+  {
+    "id": "nanxi--development--kunqu",
+    "sourceId": "nanxi",
+    "targetId": "kunqu",
+    "type": "development",
+    "directed": true,
+    "description": {
+      "zh": "南戏在昆山与在地语音、歌舞结合，形成昆山腔的早期实践。",
+      "en": "Southern theatre interacted with local speech, dance and song in Kunshan during the formation of the Kunshan style."
+    },
+    "musicalExplanation": {
+      "zh": "唱词的声调与乐句发音在地方实践中相互调节。",
+      "en": "Local speech tones shaped the articulation and phrasing of sung text."
+    },
+    "sources": [
+      {
+        "id": "origin-kunqu"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "kunqu",
+    "map": true
+  },
+  {
+    "id": "kunqu--development--shuimo",
+    "sourceId": "kunqu",
+    "targetId": "shuimo",
+    "type": "development",
+    "directed": true,
+    "description": {
+      "zh": "魏良辅等在明代改革昆山腔。",
+      "en": "Wei Liangfu and fellow musicians reworked Kunshan singing during the Ming."
+    },
+    "musicalExplanation": {
+      "zh": "字的起、腹、尾和润腔使一个音节可以在数个音上展开。",
+      "en": "Articulating the onset, body and release of a syllable shapes a melisma."
+    },
+    "sources": [
+      {
+        "id": "origin-kunqu"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "shuimo"
+  },
+  {
+    "id": "qin-voice--influence--hui-voice",
+    "sourceId": "qin-voice",
+    "targetId": "hui-voice",
+    "type": "influence",
+    "directed": true,
+    "description": {
+      "zh": "北京的徽班接纳秦腔演员。",
+      "en": "Hui companies in Beijing took in Qin opera performers."
+    },
+    "musicalExplanation": {
+      "zh": "演员跨班改变了班社能够排演的唱腔与剧目。",
+      "en": "New personnel broadened the vocal repertory that a company could stage."
+    },
+    "sources": [
+      {
+        "id": "dpm-jingju"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "qin-voice"
+  },
+  {
+    "id": "qing-qinqiang-wei-changsheng--documentation--qin-voice",
+    "sourceId": "qing-qinqiang-wei-changsheng",
+    "targetId": "qin-voice",
+    "type": "documentation",
+    "directed": true,
+    "description": {
+      "zh": "魏长生的演出活动提供秦腔流动的具名个案。",
+      "en": "Wei Changsheng’s career provides a named instance of circulation."
+    },
+    "musicalExplanation": {
+      "zh": "戏班交流可以落实到一位演员的跨城演出。",
+      "en": "His engagements anchor a claim about performers moving between stages."
+    },
+    "sources": [
+      {
+        "id": "hist-qing-qinqiang"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "qing-qinqiang-wei-changsheng"
+  },
+  {
+    "id": "qin-voice--repertoire--xian-qinqiang",
+    "sourceId": "qin-voice",
+    "targetId": "xian-qinqiang",
+    "type": "repertoire",
+    "directed": true,
+    "description": {
+      "zh": "西安《三滴血》是秦腔的近现代剧目。",
+      "en": "Three Drops of Blood is a modern Xi’an Qin opera."
+    },
+    "musicalExplanation": {
+      "zh": "此段苦音二六的落字可用来听梆子声腔的板式。",
+      "en": "The excerpt sets its words in a kuyin erliu pattern, an audible example of bangzi metre."
+    },
+    "sources": [
+      {
+        "id": "north-xian-qin-script"
+      },
+      {
+        "id": "north-xian-qin-score"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "peking-opera--circulation--mei-tour",
+    "sourceId": "peking-opera",
+    "targetId": "mei-tour",
+    "type": "circulation",
+    "directed": true,
+    "description": {
+      "zh": "梅兰芳于1930年率团赴美演出。",
+      "en": "Mei Lanfang toured the United States with his company in 1930."
+    },
+    "musicalExplanation": {
+      "zh": "旦角的唱、做与舞台动作面对新的观演语境。",
+      "en": "Dan-role singing, gesture and stage movement reached a new audience."
+    },
+    "sources": [
+      {
+        "id": "hist-mei-tour"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "mei-tour"
+  },
+  {
+    "id": "yuan-zaju--comparison--kunqu",
+    "sourceId": "yuan-zaju",
+    "targetId": "kunqu",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "元刊杂剧与昆曲折子戏均可考察曲牌、角色和唱词的组织。",
+      "en": "Yuan printed plays and Kunqu scenes make it possible to compare named tunes, roles and verse."
+    },
+    "musicalExplanation": {
+      "zh": "把角色唱词放回曲牌位置，再观察演员如何处理句末。",
+      "en": "Place the text within its tune sequence and examine how a performer shapes a line ending."
+    },
+    "sources": [
+      {
+        "id": "hist-yuan-zaju"
+      },
+      {
+        "id": "origin-kunqu"
+      },
+      {
+        "id": "xiqu-class",
+        "pages": "6"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "peony-pavilion--documentation--mudanting-youyuan",
+    "sourceId": "peony-pavilion",
+    "targetId": "mudanting-youyuan",
+    "type": "documentation",
+    "directed": true,
+    "description": {
+      "zh": "《游园》出自汤显祖1598年完成的《牡丹亭》。",
+      "en": "The Garden Stroll is a scene of Tang Xianzu’s play completed in 1598."
+    },
+    "musicalExplanation": {
+      "zh": "戏本提供唱词和曲牌顺序，演员确定拖腔与身段的实际时长。",
+      "en": "The play gives verse and tune order. Performers determine the durations of melismas and gesture."
+    },
+    "sources": [
+      {
+        "id": "peony"
+      },
+      {
+        "id": "loc"
+      },
+      {
+        "id": "b-mudanting-youyuan-1"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "peony-pavilion"
+  },
+  {
+    "id": "kunqu--repertoire--peony-pavilion",
+    "sourceId": "kunqu",
+    "targetId": "peony-pavilion",
+    "type": "repertoire",
+    "directed": true,
+    "description": {
+      "zh": "《牡丹亭》成为昆曲舞台的代表剧目。",
+      "en": "The Peony Pavilion became a major work of the Kunqu stage."
+    },
+    "musicalExplanation": {
+      "zh": "曲牌联套把不同词格和人物情态排入同一场。",
+      "en": "A succession of named tunes accommodates changing verse patterns and moods within a scene."
+    },
+    "sources": [
+      {
+        "id": "origin-kunqu"
+      },
+      {
+        "id": "peony"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "peony-pavilion"
+  },
+  {
+    "id": "qing-guangzhou-bawo-guild--documentation--canton-opera",
+    "sourceId": "qing-guangzhou-bawo-guild",
+    "targetId": "canton-opera",
+    "type": "documentation",
+    "directed": true,
+    "description": {
+      "zh": "广州八和会馆保存粤剧艺人分工和班社组织的线索。",
+      "en": "Guangzhou’s Bawo guild documents the organization of Cantonese opera companies."
+    },
+    "musicalExplanation": {
+      "zh": "分行当和行会协作支持红船戏班沿珠江演出。",
+      "en": "Specialized roles and occupational cooperation sustained the river troupes."
+    },
+    "sources": [
+      {
+        "id": "hist-qing-bawo"
+      },
+      {
+        "id": "unesco-yue-opera"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "qing-guangzhou-bawo-guild"
+  },
+  {
+    "id": "canton-opera--repertoire--hong-kong-dinu-hua",
+    "sourceId": "canton-opera",
+    "targetId": "hong-kong-dinu-hua",
+    "type": "repertoire",
+    "directed": true,
+    "description": {
+      "zh": "《帝女花》的香港影像记录粤剧的舞台与银幕传播。",
+      "en": "Hong Kong film records preserve the screen circulation of the Cantonese opera Princess Changping."
+    },
+    "musicalExplanation": {
+      "zh": "听粤语字调与长腔，再看镜头怎样突出动作。",
+      "en": "Follow Cantonese tones into sustained singing and observe how the camera frames gesture."
+    },
+    "sources": [
+      {
+        "id": "south-hk-film-archive"
+      },
+      {
+        "id": "south-hong-kong-dinu-hua-media"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "lao-liuban--variation--jiangnan-zhonghua-liuban",
+    "sourceId": "lao-liuban",
+    "targetId": "jiangnan-zhonghua-liuban",
+    "type": "variation",
+    "directed": true,
+    "description": {
+      "zh": "《中花六板》是《六板》母曲的放慢加花曲。",
+      "en": "Zhonghua Liuban expands and ornaments the Liuban mother tune."
+    },
+    "musicalExplanation": {
+      "zh": "杨伟杰举一板一眼扩为一板三眼的例子，骨干音之间由更多音来连接。",
+      "en": "Yeung describes a two-pulse span expanding to four. Extra notes connect structural tones across the longer interval."
+    },
+    "sources": [
+      {
+        "id": "yeung-sizhu",
+        "pages": "55–58"
+      },
+      {
+        "id": "pmph-liuban",
+        "pages": "48"
+      },
+      {
+        "id": "hku-sizhu",
+        "pages": "86–88"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "lao-liuban--variation--laohua-liuban",
+    "sourceId": "lao-liuban",
+    "targetId": "laohua-liuban",
+    "type": "variation",
+    "directed": true,
+    "description": {
+      "zh": "Roeder 将《老花六板》开头与母曲逐拍对齐。",
+      "en": "Roeder aligns the opening of Lao Hua Liuban beat by beat with its model."
+    },
+    "musicalExplanation": {
+      "zh": "谱例5中，开头两种节奏型轮换，经过音填充跳进，改变听觉分组。",
+      "en": "In example 5 two opening rhythm patterns alternate. Passing notes fill leaps and affect grouping."
+    },
+    "sources": [
+      {
+        "id": "roeder-liuban",
+        "pages": "197–199"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "lao-liuban--variation--man-liuban",
+    "sourceId": "lao-liuban",
+    "targetId": "man-liuban",
+    "type": "variation",
+    "directed": true,
+    "description": {
+      "zh": "《慢六板》与《中花六板》均由《六板》发展。",
+      "en": "Man Liuban and Zhonghua Liuban are both elaborations of Liuban."
+    },
+    "musicalExplanation": {
+      "zh": "旋律可在放宽的拍距中展开，各版本的装饰不同。",
+      "en": "Expansion creates space between accents for distinct melodic decorations."
+    },
+    "sources": [
+      {
+        "id": "yeung-sizhu",
+        "pages": "55–57"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "man-liuban--shared_melody--jiangnan-zhonghua-liuban",
+    "sourceId": "man-liuban",
+    "targetId": "jiangnan-zhonghua-liuban",
+    "type": "shared_melody",
+    "directed": false,
+    "description": {
+      "zh": "两曲在同一母曲家族中各有位置。",
+      "en": "Both pieces belong to the same mother-tune family."
+    },
+    "musicalExplanation": {
+      "zh": "比较骨干音落点和拍距，可以跨版本追踪共同材料。",
+      "en": "Structural arrivals and spacing between accents provide points of comparison across versions."
+    },
+    "sources": [
+      {
+        "id": "yeung-sizhu",
+        "pages": "55–57"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "jiangnan-sizhu--repertoire--lao-liuban",
+    "sourceId": "jiangnan-sizhu",
+    "targetId": "lao-liuban",
+    "type": "repertoire",
+    "directed": true,
+    "description": {
+      "zh": "丝竹乐社用《老六板》作为基础曲调之一。",
+      "en": "Sizhu players use Lao Liuban as a foundational tune."
+    },
+    "musicalExplanation": {
+      "zh": "简谱保留的音列为多件乐器各自润饰留出空间。",
+      "en": "The notated tune leaves room for different instrumental elaborations."
+    },
+    "sources": [
+      {
+        "id": "roeder-liuban",
+        "pages": "175–177"
+      },
+      {
+        "id": "yeung-sizhu",
+        "pages": "55–58"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "jiangnan-sizhu--transmission--hk-sizhu",
+    "sourceId": "jiangnan-sizhu",
+    "targetId": "hk-sizhu",
+    "type": "transmission",
+    "directed": true,
+    "description": {
+      "zh": "汤良德在香港音乐事务处教习江南丝竹。",
+      "en": "Tang Liangde taught Jiangnan sizhu at Hong Kong’s Music Office."
+    },
+    "musicalExplanation": {
+      "zh": "集体合奏课把凭听觉协调加花的能力带入新教学环境。",
+      "en": "Learning to coordinate different realizations of a tune became part of institutional ensemble training."
+    },
+    "sources": [
+      {
+        "id": "yeung-sizhu",
+        "pages": "58–59"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "hk-sizhu"
+  },
+  {
+    "id": "jiangnan-sizhu--transmission--sizhu-workshop",
+    "sourceId": "jiangnan-sizhu",
+    "targetId": "sizhu-workshop",
+    "type": "transmission",
+    "directed": true,
+    "description": {
+      "zh": "汤家班在中央音乐学院示范江南丝竹。",
+      "en": "The Tang family workshop demonstrated Jiangnan sizhu at the Central Conservatory."
+    },
+    "musicalExplanation": {
+      "zh": "以老六板、中花六板等曲讲授工尺与加花。",
+      "en": "Repertory including Lao Liuban and Zhonghua Liuban supported teaching about notation and embellishment."
+    },
+    "sources": [
+      {
+        "id": "ccom-sizhu-workshop"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "sizhu-workshop",
+    "map": true,
+    "uncertainty": {
+      "zh": "太仓标出江南丝竹传承区，北京标出工作坊；报道没有提供乐手的出发地点或行程。",
+      "en": "Taicang locates the Jiangnan tradition and Beijing the workshop. The report does not give the players’ departure point or itinerary."
+    }
+  },
+  {
+    "id": "shenqi-mipu--documentation--guqin",
+    "sourceId": "shenqi-mipu",
+    "targetId": "guqin",
+    "type": "documentation",
+    "directed": true,
+    "description": {
+      "zh": "朱权于1425年刊行的谱集收《流水》。",
+      "en": "Zhu Quan’s 1425 collection contains Flowing Water."
+    },
+    "musicalExplanation": {
+      "zh": "减字谱保留弦位、指法等信息，今天的打谱还要决定时值与句法。",
+      "en": "Tablature encodes strings and gestures. Realizing it in sound requires decisions about duration and phrasing."
+    },
+    "sources": [
+      {
+        "id": "edb-qin",
+        "pages": "104–105"
+      },
+      {
+        "id": "shenqi"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "shenqi-mipu"
+  },
+  {
+    "id": "tianwenge--version--guqin",
+    "sourceId": "tianwenge",
+    "targetId": "guqin",
+    "type": "version",
+    "directed": true,
+    "description": {
+      "zh": "张孔山传本保存了不同于明谱的段落组织。",
+      "en": "Zhang Kongshan’s reading preserves a different sectional design from the Ming witness."
+    },
+    "musicalExplanation": {
+      "zh": "九段传本中的滚拂集中铺陈水势，早期谱传有八段说。",
+      "en": "Accounts contrast an eight-section design with a nine-section reading that expands the river-surge passage."
+    },
+    "sources": [
+      {
+        "id": "edb-qin",
+        "pages": "104–105"
+      },
+      {
+        "id": "qin-tianwenge"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "tianwenge"
+  },
+  {
+    "id": "shenqi-mipu--version--tianwenge",
+    "sourceId": "shenqi-mipu",
+    "targetId": "tianwenge",
+    "type": "version",
+    "directed": true,
+    "description": {
+      "zh": "两部谱集留下有明确刊年的同名曲目。",
+      "en": "Two dated printed witnesses preserve readings bearing the same title."
+    },
+    "musicalExplanation": {
+      "zh": "可比较段序和扫弦密度。两谱之间的师承链仍需其他文献。",
+      "en": "Sectional order and concentration of sweeping gestures can be compared. A teacher-to-student chain requires further evidence."
+    },
+    "sources": [
+      {
+        "id": "edb-qin",
+        "pages": "104–105"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "tianwenge"
+  },
+  {
+    "id": "guqin--recording--guan-performance",
+    "sourceId": "guqin",
+    "targetId": "guan-performance",
+    "type": "recording",
+    "directed": true,
+    "description": {
+      "zh": "管平湖的七弦琴《流水》有 NASA 曲目表可核。",
+      "en": "NASA identifies a seven-string qin performance by Guan Pinghu."
+    },
+    "musicalExplanation": {
+      "zh": "该目录列时长7分37秒，是可识别的单一演奏。",
+      "en": "The listing identifies one specific performance lasting 7:37."
+    },
+    "sources": [
+      {
+        "id": "nasa"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "guan-performance--circulation--voyager",
+    "sourceId": "guan-performance",
+    "targetId": "voyager",
+    "type": "circulation",
+    "directed": true,
+    "description": {
+      "zh": "1977年旅行者金唱片选入管平湖演奏的《流水》。",
+      "en": "The 1977 Voyager record carried Guan Pinghu’s performance."
+    },
+    "musicalExplanation": {
+      "zh": "同一录音进入跨文化选曲与唱片媒介的语境。",
+      "en": "A specific recorded interpretation travelled within a cross-cultural programme."
+    },
+    "sources": [
+      {
+        "id": "nasa"
+      },
+      {
+        "id": "si"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "voyager"
+  },
+  {
+    "id": "guqin--circulation--voyager",
+    "sourceId": "guqin",
+    "targetId": "voyager",
+    "type": "circulation",
+    "directed": true,
+    "description": {
+      "zh": "旅行者曲目表把中国七弦琴与其他地区的音乐并列。",
+      "en": "The Voyager programme placed the Chinese qin alongside music from other regions."
+    },
+    "musicalExplanation": {
+      "zh": "唱片固定了管平湖这一版演奏的声音和时长。",
+      "en": "The record fixed the sounding duration of Guan’s interpretation."
+    },
+    "sources": [
+      {
+        "id": "nasa"
+      },
+      {
+        "id": "si"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "voyager"
+  },
+  {
+    "id": "tianwenge--version--huang-performance",
+    "sourceId": "tianwenge",
+    "targetId": "huang-performance",
+    "type": "version",
+    "directed": true,
+    "description": {
+      "zh": "Huang 在原始文件说明中注明采用《天闻阁琴谱》。",
+      "en": "Huang identifies Tianwenge Qinpu as his tablature source in the file description."
+    },
+    "musicalExplanation": {
+      "zh": "同一谱系仍容许速度、滑音和停顿长度的演奏决定。",
+      "en": "Within this reading the player still decides how long to sustain, slide and pause."
+    },
+    "sources": [
+      {
+        "id": "north-guqin-commons"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "huang-performance"
+  },
+  {
+    "id": "guqin--recording--huang-performance",
+    "sourceId": "guqin",
+    "targetId": "huang-performance",
+    "type": "recording",
+    "directed": true,
+    "description": {
+      "zh": "站内《流水》取自 Charlie Huang 2006年的伯明翰录音。",
+      "en": "The atlas audio is the 2006 Birmingham performance by Charlie Huang."
+    },
+    "musicalExplanation": {
+      "zh": "开头音头与衰减可直接用该音轨测量。",
+      "en": "Attacks and decays at the opening can be measured directly from this file."
+    },
+    "sources": [
+      {
+        "id": "north-guqin-commons"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "huang-performance"
+  },
+  {
+    "id": "ming-qin-score--documentation--shenqi-mipu",
+    "sourceId": "ming-qin-score",
+    "targetId": "shenqi-mipu",
+    "type": "documentation",
+    "directed": true,
+    "description": {
+      "zh": "明代琴谱史料卡与刊行事件指向朱权同一谱集。",
+      "en": "The Ming evidence card and publication event refer to the same collection compiled by Zhu Quan."
+    },
+    "musicalExplanation": {
+      "zh": "谱字能记录手上动作，不能独自确定各音之间的时间。",
+      "en": "Its signs describe actions, leaving much of the timing to the reader."
+    },
+    "sources": [
+      {
+        "id": "hist-ming-qin-score"
+      },
+      {
+        "id": "shenqi"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "shenqi-mipu"
+  },
+  {
+    "id": "wu-opera-tune--adaptation--dongyang-san-wu-qi",
+    "sourceId": "wu-opera-tune",
+    "targetId": "dongyang-san-wu-qi",
+    "type": "adaptation",
+    "directed": true,
+    "description": {
+      "zh": "赵松庭以婺剧唱腔写笛曲《三五七》。",
+      "en": "Zhao Songting adapted Wu opera vocal material for his flute solo San Wu Qi."
+    },
+    "musicalExplanation": {
+      "zh": "人声拖腔转由气息连接，字音的转折可由笛指润饰。",
+      "en": "Breath now sustains the vocal contours, with flute fingerings articulating turns formerly shaped by syllables."
+    },
+    "sources": [
+      {
+        "id": "b-dongyang-san-wu-qi-1"
+      },
+      {
+        "id": "b-dongyang-san-wu-qi-2"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "dongyang-san-wu-qi"
+  },
+  {
+    "id": "miao-flight--adaptation--qiandongnan-miaoling-zaocheng",
+    "sourceId": "miao-flight",
+    "targetId": "qiandongnan-miaoling-zaocheng",
+    "type": "adaptation",
+    "directed": true,
+    "description": {
+      "zh": "《苗岭的早晨》以飞歌素材形成器乐作品，现有卡片采用竹笛与乐队版本。",
+      "en": "Morning in the Miao Hills draws on flying-song material. The atlas features a flute-and-orchestra realization."
+    },
+    "musicalExplanation": {
+      "zh": "开阔的长音和呼唤轮廓进入器乐声部。",
+      "en": "Open sustained tones and call-like contours pass into an instrumental line."
+    },
+    "sources": [
+      {
+        "id": "south-miaoling-textbook"
+      },
+      {
+        "id": "miaoling-yu-archive"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "wait-lover--shared_melody--raohe-deng-age",
+    "sourceId": "wait-lover",
+    "targetId": "raohe-deng-age",
+    "type": "shared_melody",
+    "directed": false,
+    "description": {
+      "zh": "《等阿哥》与《狩猎的哥哥回来了》有同调异词记录。",
+      "en": "These Hezhe songs are documented as alternate texts to the same melody."
+    },
+    "musicalExplanation": {
+      "zh": "换词时可追踪句尾音高和换气位置是否保留。",
+      "en": "Follow phrase endings and breath points as the text changes."
+    },
+    "sources": [
+      {
+        "id": "north-heze-tune-variants"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "abing-recording--recording--erquan-yingyue",
+    "sourceId": "abing-recording",
+    "targetId": "erquan-yingyue",
+    "type": "recording",
+    "directed": true,
+    "description": {
+      "zh": "1950年无锡采录留下阿炳演奏《二泉映月》的原声。",
+      "en": "The 1950 Wuxi session preserved Abing’s performance of Erquan Yingyue."
+    },
+    "musicalExplanation": {
+      "zh": "录音固定一回拉弓、滑音与乐句收束的处理。",
+      "en": "The recording preserves one set of bow strokes, slides and phrase endings."
+    },
+    "sources": [
+      {
+        "id": "abing"
+      },
+      {
+        "id": "b-erquan-yingyue-2"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "abing-recording"
+  },
+  {
+    "id": "erquan-yingyue--version--zhang-erquan",
+    "sourceId": "erquan-yingyue",
+    "targetId": "zhang-erquan",
+    "type": "version",
+    "directed": true,
+    "description": {
+      "zh": "同题曲目的张沛坚演奏有独立录音及授权。",
+      "en": "Zhang Peijian’s reading of the work has its own recording and licence."
+    },
+    "musicalExplanation": {
+      "zh": "比较相同乐句回归时各自的弓速和余音。",
+      "en": "Compare bow speed and resonance when a phrase returns in each reading."
+    },
+    "sources": [
+      {
+        "id": "b-erquan-yingyue-3"
+      },
+      {
+        "id": "abing"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "zhang-erquan"
+  },
+  {
+    "id": "tang-nanzhao-court-music--circulation--nanzhao-changan",
+    "sourceId": "tang-nanzhao-court-music",
+    "targetId": "nanzhao-changan",
+    "type": "circulation",
+    "directed": true,
+    "description": {
+      "zh": "南诏献乐经西川整理进入唐廷。",
+      "en": "Music offered by Nanzhao reached the Tang court through arrangements made in Xichuan."
+    },
+    "musicalExplanation": {
+      "zh": "材料经过宫廷排演与舞队编排，呈演场所改变了乐队配置。",
+      "en": "Court staging reorganized the musical materials for an arranged dance ensemble."
+    },
+    "sources": [
+      {
+        "id": "hist-nanzhao-music"
+      },
+      {
+        "id": "primary-xintangshu-liyue"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "tang-nanzhao-court-music",
+    "map": true
+  },
+  {
+    "id": "pipa--documentation--qing-huashi-pipa-score",
+    "sourceId": "pipa",
+    "targetId": "qing-huashi-pipa-score",
+    "type": "documentation",
+    "directed": true,
+    "description": {
+      "zh": "华氏在无锡考订南北派琵琶曲并刊谱。",
+      "en": "The Hua collection in Wuxi put northern and southern pipa repertories into print."
+    },
+    "musicalExplanation": {
+      "zh": "谱本可核曲名和指法。该处采用无锡地方史料所记的早期刊刻。",
+      "en": "The collection preserves titles and fingerings. The atlas follows local historical documentation for its early printing."
+    },
+    "sources": [
+      {
+        "id": "hist-qing-huashi"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "pipa--instrument_relation--nanyin",
+    "sourceId": "pipa",
+    "targetId": "nanyin",
+    "type": "instrument_relation",
+    "directed": false,
+    "description": {
+      "zh": "泉州南音在合奏中使用横抱琵琶。",
+      "en": "Quanzhou nanyin uses a horizontally held pipa in ensemble."
+    },
+    "musicalExplanation": {
+      "zh": "观察右手击弦位置以及与拍板、洞箫的应答。",
+      "en": "Compare the position of the plucking hand and its interplay with clappers and end-blown flute."
+    },
+    "sources": [
+      {
+        "id": "nanyin"
+      },
+      {
+        "id": "pipa"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "pipa--instrument_relation--jiangnan-sizhu",
+    "sourceId": "pipa",
+    "targetId": "jiangnan-sizhu",
+    "type": "instrument_relation",
+    "directed": false,
+    "description": {
+      "zh": "琵琶进入江南丝竹的弹拨声部。",
+      "en": "Pipa forms part of the plucked sound of a Jiangnan sizhu ensemble."
+    },
+    "musicalExplanation": {
+      "zh": "听弹拨短音怎样填在笛和二胡的长线条间。",
+      "en": "Listen for short plucked attacks between sustained flute and fiddle tones."
+    },
+    "sources": [
+      {
+        "id": "yeung-sizhu",
+        "pages": "53–58"
+      },
+      {
+        "id": "sizhu"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "dizi--instrument_relation--jiangnan-sizhu",
+    "sourceId": "dizi",
+    "targetId": "jiangnan-sizhu",
+    "type": "instrument_relation",
+    "directed": false,
+    "description": {
+      "zh": "陆春龄的笛乐与上海丝竹演奏实践紧密相连。",
+      "en": "Flute player Lu Chunling participated in the Shanghai sizhu tradition."
+    },
+    "musicalExplanation": {
+      "zh": "独奏中气息支撑的长音和指上加花，可与合奏中笛子的润饰并听。",
+      "en": "Compare breath-supported tones and finger ornaments in solo work with the flute line in ensemble."
+    },
+    "sources": [
+      {
+        "id": "lu"
+      },
+      {
+        "id": "sizhu"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "jiangnan-sizhu--comparison--orchestra",
+    "sourceId": "jiangnan-sizhu",
+    "targetId": "orchestra",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "小型丝竹与分声部乐团提供两种合奏组织实例。",
+      "en": "Small sizhu groups and section-based orchestras offer two models of ensemble organization."
+    },
+    "musicalExplanation": {
+      "zh": "在前者找同声异饰，在后者找旋律换组及齐奏。",
+      "en": "Follow individual ornaments around a shared tune, then listen for passing the line between sections."
+    },
+    "sources": [
+      {
+        "id": "yeung-sizhu",
+        "pages": "57–58"
+      },
+      {
+        "id": "hkco"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "qing-huashi-pipa-score--comparison--dunhuang-scores",
+    "sourceId": "qing-huashi-pipa-score",
+    "targetId": "dunhuang-scores",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "不同谱写系统留下弹弦实践的两类书面痕迹。",
+      "en": "Two notation traditions preserve different kinds of evidence for plucked music."
+    },
+    "musicalExplanation": {
+      "zh": "比较哪些手势、节奏可以直接读出，哪些要由读谱者推断。",
+      "en": "Compare which actions and durations a reader can recover directly and which require interpretation."
+    },
+    "sources": [
+      {
+        "id": "hist-qing-huashi"
+      },
+      {
+        "id": "hist-dunhuang-scores"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "sui-zither--instrument_relation--guzheng",
+    "sourceId": "sui-zither",
+    "targetId": "guzheng",
+    "type": "instrument_relation",
+    "directed": false,
+    "description": {
+      "zh": "弹筝女乐俑给横置拨弦乐器的演奏姿势留下物证。",
+      "en": "A Sui zheng-player figurine documents the posture of a horizontally played plucked zither."
+    },
+    "musicalExplanation": {
+      "zh": "比较弦面与双手的相对位置；俑像不足以复原调弦或曲调。",
+      "en": "Compare hand placement relative to the strings. The figurine leaves tuning and repertory open."
+    },
+    "sources": [
+      {
+        "id": "hist-sui-zither"
+      },
+      {
+        "id": "course5",
+        "pages": "17"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "nanbei-chengdu-wanfosi-musicians--instrument_relation--pipa",
+    "sourceId": "nanbei-chengdu-wanfosi-musicians",
+    "targetId": "pipa",
+    "type": "instrument_relation",
+    "directed": false,
+    "description": {
+      "zh": "万佛寺造像碑的乐器研究辨认出琵琶。",
+      "en": "Research on the Wanfosi stele identifies pipa among its instruments."
+    },
+    "musicalExplanation": {
+      "zh": "把图像中的持器姿势同后来的独奏姿势对看。",
+      "en": "Compare the holding posture in the relief with later solo technique."
+    },
+    "sources": [
+      {
+        "id": "hist-wanfosi-study"
+      },
+      {
+        "id": "pipa"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "han-voice--influence--qing-yunnan-dianju",
+    "sourceId": "han-voice",
+    "targetId": "qing-yunnan-dianju",
+    "type": "influence",
+    "directed": true,
+    "description": {
+      "zh": "滇剧项目资料把襄阳腔的流传与汉调联系。",
+      "en": "The Dian opera project associates its Xiangyang singing with Han-style transmission."
+    },
+    "musicalExplanation": {
+      "zh": "地方语音和艺人的排演改变传入声腔的发字和句法。",
+      "en": "Local diction and staging shape how the borrowed vocal material is phrased."
+    },
+    "sources": [
+      {
+        "id": "hist-qing-dianju"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "hui-voice--influence--qing-yunnan-dianju",
+    "sourceId": "hui-voice",
+    "targetId": "qing-yunnan-dianju",
+    "type": "influence",
+    "directed": true,
+    "description": {
+      "zh": "滇剧胡琴腔的一条来源线索是徽调在云南流传。",
+      "en": "The Dian opera account links its huqin singing to Hui traditions circulating in Yunnan."
+    },
+    "musicalExplanation": {
+      "zh": "剧种内多种声腔并存，这一条只涉及胡琴腔。",
+      "en": "Several vocal idioms coexist in Dian opera. This evidence concerns its huqin repertory."
+    },
+    "sources": [
+      {
+        "id": "hist-qing-dianju"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "qing-sichuan-opera-voices--repertoire--chengdu-chuanju-qiujiang",
+    "sourceId": "qing-sichuan-opera-voices",
+    "targetId": "chengdu-chuanju-qiujiang",
+    "type": "repertoire",
+    "directed": true,
+    "description": {
+      "zh": "《秋江》是现行川剧舞台中的一折。",
+      "en": "Autumn River is a scene in the Sichuan opera repertory."
+    },
+    "musicalExplanation": {
+      "zh": "观察船桨的虚拟动作如何随唱句伸缩。",
+      "en": "Watch how mimed rowing stretches and contracts with the sung phrases."
+    },
+    "sources": [
+      {
+        "id": "south-chuanju-history"
+      },
+      {
+        "id": "south-chengdu-chuanju-qiujiang-media"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "qing-sichuan-opera-voices--documentation--chengdu-chuanju-bianlian",
+    "sourceId": "qing-sichuan-opera-voices",
+    "targetId": "chengdu-chuanju-bianlian",
+    "type": "documentation",
+    "directed": true,
+    "description": {
+      "zh": "同一川剧传统中还保留变脸等舞台技艺。",
+      "en": "Face-changing is among the techniques preserved on the Sichuan opera stage."
+    },
+    "musicalExplanation": {
+      "zh": "以动作转折对照伴奏重音，和《秋江》的身段并听。",
+      "en": "Compare accent and gesture at the face change with movement in Autumn River."
+    },
+    "sources": [
+      {
+        "id": "south-chuanju-masks"
+      },
+      {
+        "id": "south-chuanju-history"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "qing-guilin-caidiao--development--nanning-xin-liusanjie",
+    "sourceId": "qing-guilin-caidiao",
+    "targetId": "nanning-xin-liusanjie",
+    "type": "development",
+    "directed": true,
+    "description": {
+      "zh": "桂北彩调的地方小调后来进入新编彩调剧《新刘三姐》。",
+      "en": "The local caidiao tradition is carried forward in the modern caidiao production New Liu Sanjie."
+    },
+    "musicalExplanation": {
+      "zh": "对歌、对白与小调的交替为新编舞台提供结构。",
+      "en": "Alternation between song, dialogue and local tunes structures the new stage work."
+    },
+    "sources": [
+      {
+        "id": "hist-qing-caidiao"
+      },
+      {
+        "id": "south-caidiao-new-liu"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "ming-tibetan-opera-formative--documentation--lhasa-tibetan-opera",
+    "sourceId": "ming-tibetan-opera-formative",
+    "targetId": "lhasa-tibetan-opera",
+    "type": "documentation",
+    "directed": true,
+    "description": {
+      "zh": "早期班社传统与拉萨当代表演提供不同年代的藏戏资料。",
+      "en": "Accounts of early troupes and a contemporary Lhasa performance document Tibetan opera at different dates."
+    },
+    "musicalExplanation": {
+      "zh": "唱、舞和扮相可以从现代演出观察；早期声响没有录音。",
+      "en": "Song, dance and costuming are observable in the modern performance. Earlier sound is undocumented."
+    },
+    "sources": [
+      {
+        "id": "hist-ming-tibetan-opera"
+      },
+      {
+        "id": "south-tibet-unesco"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "prc-xinjiang-muqam-project--documentation--shache-muqam",
+    "sourceId": "prc-xinjiang-muqam-project",
+    "targetId": "shache-muqam",
+    "type": "documentation",
+    "directed": true,
+    "description": {
+      "zh": "1950年代的整理与莎车艺人的当代演出分属木卡姆的采录和实践。",
+      "en": "Mid-century documentation and contemporary playing in Shache represent distinct practices in Muqam history."
+    },
+    "musicalExplanation": {
+      "zh": "《纳瓦》属于套曲，单个序曲不能代表十二套的全部结构。",
+      "en": "Nawa is one suite. A prelude offers a specific point of entry into the twelve-suite repertory."
+    },
+    "sources": [
+      {
+        "id": "hist-muqam-project"
+      },
+      {
+        "id": "hist-muqam-archive"
+      },
+      {
+        "id": "north-shache-nawa-village"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "qing-laoting-dagu-clappers--development--laoting-dagu",
+    "sourceId": "qing-laoting-dagu-clappers",
+    "targetId": "laoting-dagu",
+    "type": "development",
+    "directed": true,
+    "description": {
+      "zh": "铁板改革改变了乐亭大鼓演唱的节奏伴奏。",
+      "en": "The adoption of iron clappers changed rhythmic accompaniment in Laoting dagu."
+    },
+    "musicalExplanation": {
+      "zh": "金属板的短音头把鼓板与较长的唱词、三弦句拉开。",
+      "en": "Short metallic attacks articulate sung lines against the longer resonance of the sanxian."
+    },
+    "sources": [
+      {
+        "id": "hist-qing-laoting"
+      },
+      {
+        "id": "north-laoting-dagu-ich"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "jiang-kui-songs--documentation--yangzhou-jiang-kui-yangzhou-man",
+    "sourceId": "jiang-kui-songs",
+    "targetId": "yangzhou-jiang-kui-yangzhou-man",
+    "type": "documentation",
+    "directed": true,
+    "description": {
+      "zh": "《白石道人歌曲》的传本与《扬州慢》词谱可对读。",
+      "en": "Transmitted witnesses to Jiang Kui’s collection document Yangzhou Man."
+    },
+    "musicalExplanation": {
+      "zh": "二十世纪粤语吟诵有自己的拖腔和停顿，不能当作宋代原声。",
+      "en": "The modern Cantonese recitation has its own pacing and prolongations. The Song sound remains an interpretive question."
+    },
+    "sources": [
+      {
+        "id": "hist-jiang-kui-songs"
+      },
+      {
+        "id": "b-yangzhou-jiang-kui-yangzhou-man-2"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "han-nanyue-bronze-instruments--comparison--han-luozhuang-music",
+    "sourceId": "han-nanyue-bronze-instruments",
+    "targetId": "han-luozhuang-music",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "两座西汉墓都保存了编钟与石磬。",
+      "en": "Both Western Han tombs preserve sets of bells and stone chimes."
+    },
+    "musicalExplanation": {
+      "zh": "比较成编的音高与金、石两种材质的衰减。",
+      "en": "Compare ordered pitches and the decay of bronze and stone."
+    },
+    "sources": [
+      {
+        "id": "hist-nanyue-music"
+      },
+      {
+        "id": "hist-nanyue-comparison"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "warring-states-maoxian-bell--comparison--warring-states-fuling-bronze-zheng",
+    "sourceId": "warring-states-maoxian-bell",
+    "targetId": "warring-states-fuling-bronze-zheng",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "同一展览呈现川渝两种有明确出土背景的战国铜击器。",
+      "en": "Two excavated Warring States percussion objects from Sichuan and Chongqing appear in the same exhibition."
+    },
+    "musicalExplanation": {
+      "zh": "比较悬挂、持用和敲击部位，保留音高未知项。",
+      "en": "Compare suspension, handling and striking surfaces while leaving actual pitches open."
+    },
+    "sources": [
+      {
+        "id": "hist-bashu-exhibit"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "early-chengdu-jinsha-stone-chimes--comparison--han-luozhuang-music",
+    "sourceId": "early-chengdu-jinsha-stone-chimes",
+    "targetId": "han-luozhuang-music",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "金沙石磬和洛庄编磬提供不同年代的石质击乐器证据。",
+      "en": "Jinsha and Luozhuang document stone percussion at different dates."
+    },
+    "musicalExplanation": {
+      "zh": "单件与成编组合能回答不同层次的音高问题。",
+      "en": "An individual object and a matched set answer different questions about pitch."
+    },
+    "sources": [
+      {
+        "id": "hist-jinsha-chimes"
+      },
+      {
+        "id": "hist-nanyue-comparison"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "zhou-pitch--comparison--zeng-bells",
+    "sourceId": "zhou-pitch",
+    "targetId": "zeng-bells",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "礼乐钟的敲击位置与钟体形制影响发音。",
+      "en": "Bell shape and striking point affect the pitches available to ritual ensembles."
+    },
+    "musicalExplanation": {
+      "zh": "考察曾侯乙编钟的双音结构，再对照其他周钟可验证的形制。",
+      "en": "Test the two-tone principle against the documented shapes of other Zhou bells."
+    },
+    "sources": [
+      {
+        "id": "hist-zhou-pitch"
+      },
+      {
+        "id": "zeng"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "chu-art--comparison--zeng-bells",
+    "sourceId": "chu-art",
+    "targetId": "zeng-bells",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "长江中游礼乐考古提供曾侯乙材料的区域参照。",
+      "en": "Middle Yangzi ritual objects supply regional context for the Marquis Yi assemblage."
+    },
+    "musicalExplanation": {
+      "zh": "比较铭文与器物组合所能确认的音列和礼仪关系。",
+      "en": "Compare what inscriptions and assemblages establish about pitch order and ceremony."
+    },
+    "sources": [
+      {
+        "id": "hist-chu-art"
+      },
+      {
+        "id": "zeng"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "qin-performers--comparison--han-yinan-performance-relief",
+    "sourceId": "qin-performers",
+    "targetId": "han-yinan-performance-relief",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "秦俑与汉墓画像分别记录身体技巧和乐队位置。",
+      "en": "Qin figures and a Han tomb relief record bodily technique and ensemble placement."
+    },
+    "musicalExplanation": {
+      "zh": "从姿势辨认动作，区分可见的伴奏者与无法还原的节拍。",
+      "en": "Identify movements and visible accompanists while leaving tempo unresolved."
+    },
+    "sources": [
+      {
+        "id": "hist-qin-performers"
+      },
+      {
+        "id": "hist-yinan-relief"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "donghan-suide-drum-dance--comparison--han-yinan-performance-relief",
+    "sourceId": "donghan-suide-drum-dance",
+    "targetId": "han-yinan-performance-relief",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "两处东汉图像都将打击乐与百戏并置。",
+      "en": "Two Eastern Han images juxtapose percussion with acrobatic performance."
+    },
+    "musicalExplanation": {
+      "zh": "比较表演者与鼓的位置及伴奏群的规模。",
+      "en": "Compare the placement of drums and bodies and the size of the accompanying group."
+    },
+    "sources": [
+      {
+        "id": "hist-suide-drum-dance"
+      },
+      {
+        "id": "hist-suide-dating"
+      },
+      {
+        "id": "hist-yinan-relief"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "wei-mounted--comparison--dongjin-guanzhong-seated-musicians",
+    "sourceId": "wei-mounted",
+    "targetId": "dongjin-guanzhong-seated-musicians",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "骑马与坐奏俑呈现不同的演奏空间。",
+      "en": "Mounted and seated musicians imply different performance spaces."
+    },
+    "musicalExplanation": {
+      "zh": "动作范围受坐姿与器物支撑方式限制。",
+      "en": "Examine how posture and instrumental support constrain movement."
+    },
+    "sources": [
+      {
+        "id": "hist-wei-mounted"
+      },
+      {
+        "id": "hist-guanzhong-musicians"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "sui-drum--comparison--sui-zither",
+    "sourceId": "sui-drum",
+    "targetId": "sui-zither",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "两种隋代乐俑记录不同手部动作。",
+      "en": "Two Sui figurines preserve contrasting hand positions."
+    },
+    "musicalExplanation": {
+      "zh": "以击膜和拨弦的可见动作为分析起点。",
+      "en": "Begin with the visible distinction between striking a membrane and plucking a string."
+    },
+    "sources": [
+      {
+        "id": "hist-sui-drum"
+      },
+      {
+        "id": "hist-sui-zither"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "tang-mengjin-musician-figurines--comparison--sui-anyang-celadon-musicians",
+    "sourceId": "tang-mengjin-musician-figurines",
+    "targetId": "sui-anyang-celadon-musicians",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "成组隋唐墓俑保留乐队的排列和可见乐器。",
+      "en": "Sui and Tang tomb groups preserve player arrangements and visible instruments."
+    },
+    "musicalExplanation": {
+      "zh": "从乐器数、演奏姿态和舞者位置比较两组编制。",
+      "en": "Compare instrumentation, playing posture and placement of dancers."
+    },
+    "sources": [
+      {
+        "id": "hist-mengjin-tang"
+      },
+      {
+        "id": "hist-anyang-sui-celadon"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "xuanhua-mural--comparison--han-xizai",
+    "sourceId": "xuanhua-mural",
+    "targetId": "han-xizai",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "辽墓与夜宴画卷分别呈现宴享中的音乐。",
+      "en": "A Liao mural and a banquet handscroll depict music at feasts."
+    },
+    "musicalExplanation": {
+      "zh": "以演奏者面向、座位与乐器组合重读宴乐空间。",
+      "en": "Use orientation, seating and instrument groupings to read the rooms."
+    },
+    "sources": [
+      {
+        "id": "hist-xuanhua-mural"
+      },
+      {
+        "id": "hist-han-xizai"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "wudai-chengdu-yongling-musicians--comparison--tang-camel-ensemble",
+    "sourceId": "wudai-chengdu-yongling-musicians",
+    "targetId": "tang-camel-ensemble",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "固定的陵寝石刻和移动驼队形象都显示多乐器合奏。",
+      "en": "A tomb relief and a camel ensemble show different settings for multi-instrument music."
+    },
+    "musicalExplanation": {
+      "zh": "辨认弹、吹、击的配置，再检视造型材料造成的限制。",
+      "en": "Identify plucked, blown and struck instruments and the limits imposed by the sculptural medium."
+    },
+    "sources": [
+      {
+        "id": "hist-yongling-musicians"
+      },
+      {
+        "id": "hist-tang-camel-ensemble"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "song-luxian-theatre-relief--comparison--nansong-jin-dongming-theatre",
+    "sourceId": "song-luxian-theatre-relief",
+    "targetId": "nansong-jin-dongming-theatre",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "南宋和同时期金墓的戏剧图像可作对读。",
+      "en": "Southern Song and contemporary Jin tombs preserve comparable theatrical imagery."
+    },
+    "musicalExplanation": {
+      "zh": "比较角色分组、舞台位置和可见动作。",
+      "en": "Compare groupings of roles, stage positions and visible gestures."
+    },
+    "sources": [
+      {
+        "id": "hist-bashu-exhibit"
+      },
+      {
+        "id": "hist-houma-dongming"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "ming-henan-zhu-zaiyu-pitch--comparison--qing-lvlu-zhengyi",
+    "sourceId": "ming-henan-zhu-zaiyu-pitch",
+    "targetId": "qing-lvlu-zhengyi",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "两部律学著述各以数学和器物考察音高。",
+      "en": "Two tuning studies address pitch through calculations and instruments."
+    },
+    "musicalExplanation": {
+      "zh": "比较十二律的比例与管弦发音实验的问题设置。",
+      "en": "Compare questions about twelve pitch ratios with those about sounding pipes and strings."
+    },
+    "sources": [
+      {
+        "id": "hist-ming-zhu-pitch"
+      },
+      {
+        "id": "hist-zhu-dating"
+      },
+      {
+        "id": "hist-qing-lvlu"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "jin-xunxu--comparison--ming-henan-zhu-zaiyu-pitch",
+    "sourceId": "jin-xunxu",
+    "targetId": "ming-henan-zhu-zaiyu-pitch",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "荀勖考律与朱载堉的律学书提供两套处理尺度的文献。",
+      "en": "Xun Xu and Zhu Zaiyu provide different textual approaches to musical measurement."
+    },
+    "musicalExplanation": {
+      "zh": "读出长度、音高各自如何成为可比较的量。",
+      "en": "Trace the relation of length to pitch in each text."
+    },
+    "sources": [
+      {
+        "id": "hist-jin-xunxu"
+      },
+      {
+        "id": "hist-ming-zhu-pitch"
+      },
+      {
+        "id": "hist-zhu-dating"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "seven-sages--comparison--qin-painting",
+    "sourceId": "seven-sages",
+    "targetId": "qin-painting",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "砖画和《听琴图》都表现了弹琴者与听者。",
+      "en": "A brick relief and Listening to the Qin depict players and listeners."
+    },
+    "musicalExplanation": {
+      "zh": "观察侧身、手势和静听距离怎样组织观者的注意力。",
+      "en": "Compare turned bodies, hands and listening distance as cues to attention."
+    },
+    "sources": [
+      {
+        "id": "hist-seven-sages"
+      },
+      {
+        "id": "hist-qin-painting"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "dunhuang-foyemiaowan-qin--comparison--qin-painting",
+    "sourceId": "dunhuang-foyemiaowan-qin",
+    "targetId": "qin-painting",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "两幅图像都把弹者与听者置于同一场景。",
+      "en": "Both images situate a qin player and a listener in the same scene."
+    },
+    "musicalExplanation": {
+      "zh": "观察听者的手势与琴的位置，图像留下的是观看线索。",
+      "en": "Compare the listener’s gesture with the placement of the instrument."
+    },
+    "sources": [
+      {
+        "id": "hist-foyemiaowan-qin-p94"
+      },
+      {
+        "id": "hist-foyemiaowan-qin-p95"
+      },
+      {
+        "id": "hist-qin-painting"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "song-qin--comparison--yuan-qin",
+    "sourceId": "song-qin",
+    "targetId": "yuan-qin",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "传世宋琴与元琴可以从铭刻、琴体和漆面进行断代比较。",
+      "en": "Surviving Song and Yuan instruments can be studied through inscriptions, bodies and lacquer."
+    },
+    "musicalExplanation": {
+      "zh": "将制作年代与后刻铭文分别记录。",
+      "en": "Distinguish the making of a body from the addition of an inscription."
+    },
+    "sources": [
+      {
+        "id": "hist-song-qin"
+      },
+      {
+        "id": "hist-yuan-qin"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "tang-sichuan-jiuxiao-qin--comparison--song-qin",
+    "sourceId": "tang-sichuan-jiuxiao-qin",
+    "targetId": "song-qin",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "唐琴与宋琴提供有形的斫琴材料。",
+      "en": "Tang and Song qin preserve material evidence of craft."
+    },
+    "musicalExplanation": {
+      "zh": "比较琴体形制，制作者归属需另据铭文和鉴定。",
+      "en": "Compare body shapes and evaluate attributions separately through inscription and expertise."
+    },
+    "sources": [
+      {
+        "id": "hist-jiuxiao-qin"
+      },
+      {
+        "id": "hist-song-qin"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "sanguo-ji-kang-qin-fu--comparison--qin-painting",
+    "sourceId": "sanguo-ji-kang-qin-fu",
+    "targetId": "qin-painting",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "琴赋文字和图像分别呈现琴的制作、声音与聆听。",
+      "en": "Ji Kang’s literary account and a painting preserve different evidence for qin listening."
+    },
+    "musicalExplanation": {
+      "zh": "把文字形容的声音与画中所示弹奏环境对照。",
+      "en": "Compare verbal descriptions of sound with a depicted playing environment."
+    },
+    "sources": [
+      {
+        "id": "hist-ji-kang"
+      },
+      {
+        "id": "hist-ji-kang-qin"
+      },
+      {
+        "id": "hist-qin-painting"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "jingyun-dagu--comparison--kuaiban",
+    "sourceId": "jingyun-dagu",
+    "targetId": "kuaiban",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "京韵大鼓与快板都用击奏为叙事分句。",
+      "en": "Jingyun dagu and kuaiban both articulate narrative with percussion."
+    },
+    "musicalExplanation": {
+      "zh": "比较长拖腔回落到鼓点与口语音节贴板的两种组织。",
+      "en": "Compare sustained singing returning to drum accents with speech locked to clappers."
+    },
+    "sources": [
+      {
+        "id": "media-jingyun-dagu"
+      },
+      {
+        "id": "origin-jingyun-dagu"
+      },
+      {
+        "id": "north-kuaiban-li-shaojie"
+      },
+      {
+        "id": "north-kuaiban-interview"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "shaanbei-shuoshu--comparison--suzhou-pingtan",
+    "sourceId": "shaanbei-shuoshu",
+    "targetId": "suzhou-pingtan",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "陕北说书和苏州弹词均可由表演者自弹自唱。",
+      "en": "Shaanbei storytelling and Suzhou tanci can both feature self-accompanied singing."
+    },
+    "musicalExplanation": {
+      "zh": "比较方言口吻转入唱段时三弦的衔接与停顿。",
+      "en": "Listen for sanxian links and pauses as local speech turns into song."
+    },
+    "sources": [
+      {
+        "id": "shuoshu"
+      },
+      {
+        "id": "timeline-shaanbei-shuoshu"
+      },
+      {
+        "id": "pingtan"
+      },
+      {
+        "id": "timeline-suzhou-pingtan"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "han-story-drum--comparison--jingyun-dagu",
+    "sourceId": "han-story-drum",
+    "targetId": "jingyun-dagu",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "汉代俑的姿态和今天鼓曲的动作可作跨时代观察。",
+      "en": "A Han figurine and present-day drum song allow comparison of gesture across time."
+    },
+    "musicalExplanation": {
+      "zh": "比较持鼓、击点、讲述者的身体方向，无法据此确定谱系。",
+      "en": "Compare drum position, stroke and bodily orientation. Genealogy remains unestablished."
+    },
+    "sources": [
+      {
+        "id": "hist-han-story-drum"
+      },
+      {
+        "id": "media-jingyun-dagu"
+      },
+      {
+        "id": "origin-jingyun-dagu"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "jinzhou-dongbei-dagu--comparison--laoting-dagu",
+    "sourceId": "jinzhou-dongbei-dagu",
+    "targetId": "laoting-dagu",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "东北与冀东鼓曲的两套演出可用于对听。",
+      "en": "Northeastern and eastern Hebei drum-song performances offer a paired listening exercise."
+    },
+    "musicalExplanation": {
+      "zh": "在每段找一次换气，比较板、鼓、弦如何接过句尾。",
+      "en": "Find a breath in each and compare how clapper, drum or strings take up the ending."
+    },
+    "sources": [
+      {
+        "id": "north-jinzhou-dagu-heritage"
+      },
+      {
+        "id": "north-jinzhou-nainai-media"
+      },
+      {
+        "id": "north-laoting-dagu-ich"
+      },
+      {
+        "id": "north-laoting-he-interview"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "chengdu-chuanju-qiujiang--comparison--chengdu-chuanju-bianlian",
+    "sourceId": "chengdu-chuanju-qiujiang",
+    "targetId": "chengdu-chuanju-bianlian",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "两种川剧演出展示了两种身段与声音的配合。",
+      "en": "Two Sichuan opera performances present different relations of gesture to sound."
+    },
+    "musicalExplanation": {
+      "zh": "以划桨和变脸的动作节点比较伴奏重音。",
+      "en": "Compare accompaniment accents at an oar stroke and a change of face."
+    },
+    "sources": [
+      {
+        "id": "south-chuanju-history"
+      },
+      {
+        "id": "south-chengdu-chuanju-qiujiang-media"
+      },
+      {
+        "id": "south-chuanju-masks"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "hong-kong-ketu-qiuhen--comparison--nanyin",
+    "sourceId": "hong-kong-ketu-qiuhen",
+    "targetId": "nanyin",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "粤语地水南音与泉州南音同名异艺。",
+      "en": "Cantonese naamyam and Quanzhou nanyin share a romanized name but describe distinct traditions."
+    },
+    "musicalExplanation": {
+      "zh": "比较杜焕粤语叙事的拖腔与闽南丝管合乐的拍板。",
+      "en": "Compare Du Huan’s extended narrative phrases with clapper time in Minnan ensembles."
+    },
+    "sources": [
+      {
+        "id": "south-naamyam-hk"
+      },
+      {
+        "id": "south-hong-kong-ketu-qiuhen-media"
+      },
+      {
+        "id": "nanyin"
+      },
+      {
+        "id": "timeline-nanyin"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "kangle-lianhuashan-huaer--comparison--datong-laoyeshan-huaer",
+    "sourceId": "kangle-lianhuashan-huaer",
+    "targetId": "datong-laoyeshan-huaer",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "莲花山与老爷山花儿会留有不同曲令的演唱记录。",
+      "en": "Lianhuashan and Laoyeshan festival materials document different Hua’er song types."
+    },
+    "musicalExplanation": {
+      "zh": "比较句尾押韵与插入衬词的位置。",
+      "en": "Compare end rhyme and the placement of inserted vocables."
+    },
+    "sources": [
+      {
+        "id": "north-kangle-festival"
+      },
+      {
+        "id": "north-kangle-wen-repertoire"
+      },
+      {
+        "id": "north-datong-laoye"
+      },
+      {
+        "id": "north-datong-dove-2025"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "datong-laoyeshan-huaer--comparison--guyuan-shan-huaer",
+    "sourceId": "datong-laoyeshan-huaer",
+    "targetId": "guyuan-shan-huaer",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "河湟花儿与宁夏山花儿可从一个呼唤音或句尾比较。",
+      "en": "Hehuang and Ningxia Hua’er can be compared through calls and phrase endings."
+    },
+    "musicalExplanation": {
+      "zh": "在大通选段听滚动衬词，在固原选段听换词后的收音。",
+      "en": "Compare rolling vocables in the Datong clip with altered text and closure in Guyuan."
+    },
+    "sources": [
+      {
+        "id": "north-datong-laoye"
+      },
+      {
+        "id": "north-datong-dove-2025"
+      },
+      {
+        "id": "north-guyuan-hui-huaer"
+      },
+      {
+        "id": "north-guyuan-tears-genre"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "fuchuan-yaozu-hudiege--comparison--fuchuan-liushui-huange",
+    "sourceId": "fuchuan-yaozu-hudiege",
+    "targetId": "fuchuan-liushui-huange",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "两段资料均有富川蝴蝶歌的明确体裁说明。",
+      "en": "Both recordings explicitly identify Fuchuan butterfly song as their genre."
+    },
+    "musicalExplanation": {
+      "zh": "在合声处分辨声部分合，保留具体旋律是否相同的问题。",
+      "en": "Follow divergence and reunion of voices without presuming identical tunes."
+    },
+    "sources": [
+      {
+        "id": "south-fuchuan-ich"
+      },
+      {
+        "id": "south-fuchuan-yaozu-hudiege-media"
+      },
+      {
+        "id": "south-fuchuan-liushui-huange-media"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "liuzhou-shange-chunjiang--comparison--nanning-xin-liusanjie",
+    "sourceId": "liuzhou-shange-chunjiang",
+    "targetId": "nanning-xin-liusanjie",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "柳三姐题材在山歌表演和彩调舞台有不同载体。",
+      "en": "The Liu Sanjie subject appears in performed folk song and a staged caidiao production."
+    },
+    "musicalExplanation": {
+      "zh": "对照应答在歌者之间与在戏剧角色之间的作用。",
+      "en": "Compare a sung response between singers with a response between dramatic characters."
+    },
+    "sources": [
+      {
+        "id": "south-liuzhou-shiliuqing"
+      },
+      {
+        "id": "south-liuzhou-shange-chunjiang-media"
+      },
+      {
+        "id": "south-caidiao-new-liu"
+      },
+      {
+        "id": "south-nanning-xin-liusanjie-media"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "shifan-luogu--comparison--xinjiang-jiangzhou-guyue",
+    "sourceId": "shifan-luogu",
+    "targetId": "xinjiang-jiangzhou-guyue",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "楚州与绛州两种鼓乐提供不同的击奏组合。",
+      "en": "Chuzhou and Jiangzhou percussion give two distinct ensembles for comparison."
+    },
+    "musicalExplanation": {
+      "zh": "听鼓边、鼓面、金属延音怎样划分节奏层。",
+      "en": "Listen for rim, head and ringing metal articulating different rhythmic layers."
+    },
+    "sources": [
+      {
+        "id": "heritage2008"
+      },
+      {
+        "id": "timeline-shifan-luogu"
+      },
+      {
+        "id": "north-jiangzhou-drums-heritage"
+      },
+      {
+        "id": "north-jiangzhou-qinwang-analysis"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "xintianyou--comparison--zuoquan-kaihua-diao",
+    "sourceId": "xintianyou",
+    "targetId": "zuoquan-kaihua-diao",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "两种山歌都可用起兴和成对乐句组织短词。",
+      "en": "Both regional song practices can frame short verses in paired phrases with an evocative opening image."
+    },
+    "musicalExplanation": {
+      "zh": "比较如何从景物转入心事，以及转折处的句尾。",
+      "en": "Compare the turn from landscape to personal feeling at each phrase ending."
+    },
+    "sources": [
+      {
+        "id": "heritage:12603"
+      },
+      {
+        "id": "heritage-yanan-shaanbei-folk"
+      },
+      {
+        "id": "north-zuoquan-kaihua-ich"
+      },
+      {
+        "id": "north-zuoquan-song-collection"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "qing-guangzhou-bawo-guild--comparison--qing-guangzhou-waijiang-guild",
+    "sourceId": "qing-guangzhou-bawo-guild",
+    "targetId": "qing-guangzhou-waijiang-guild",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "广州本地与外江艺人的两处会馆分别留下行业史料。",
+      "en": "Two Guangzhou guilds preserve evidence of local and visiting theatre communities."
+    },
+    "musicalExplanation": {
+      "zh": "读会馆碑和行当分工，考察不同班社如何共用城市演出空间。",
+      "en": "Use inscriptions and guild organization to consider how companies shared urban stages."
+    },
+    "sources": [
+      {
+        "id": "hist-qing-bawo"
+      },
+      {
+        "id": "hist-qing-waijiang"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "warring-xianyang-lushi-chunqiu--comparison--qing-lvlu-zhengyi",
+    "sourceId": "warring-xianyang-lushi-chunqiu",
+    "targetId": "qing-lvlu-zhengyi",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "两部署名明确的乐论材料可比较乐律书写方式。",
+      "en": "Two dated writings offer different ways of reasoning about musical order."
+    },
+    "musicalExplanation": {
+      "zh": "对读数律、乐器和礼仪各在论述中所处的位置。",
+      "en": "Compare the roles of pitch calculation, instruments and ritual in the two arguments."
+    },
+    "sources": [
+      {
+        "id": "hist-lushi-dating"
+      },
+      {
+        "id": "hist-qing-lvlu"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "dongjin-guanzhong-seated-musicians--comparison--nanbei-chengdu-wanfosi-musicians",
+    "sourceId": "dongjin-guanzhong-seated-musicians",
+    "targetId": "nanbei-chengdu-wanfosi-musicians",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "墓俑与佛教伎乐石刻呈现不同语境的乐手。",
+      "en": "Tomb figurines and Buddhist reliefs place instrumentalists in different settings."
+    },
+    "musicalExplanation": {
+      "zh": "比较持器方式和乐队组合，区分礼仪场合。",
+      "en": "Compare instrumental posture and ensemble grouping in their distinct ritual contexts."
+    },
+    "sources": [
+      {
+        "id": "hist-guanzhong-musicians"
+      },
+      {
+        "id": "hist-wanfosi-study"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "beisong-chengdu-city-music--comparison--song-luxian-theatre-relief",
+    "sourceId": "beisong-chengdu-city-music",
+    "targetId": "song-luxian-theatre-relief",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "成都市井表演记载与南宋墓葬舞台图像可对读。",
+      "en": "Chengdu urban-performance evidence and a Southern Song stage relief support a comparison of performance spaces."
+    },
+    "musicalExplanation": {
+      "zh": "区分真实演出场所和对舞台的图像再现。",
+      "en": "Distinguish a documented venue from the representation of a stage in stone."
+    },
+    "sources": [
+      {
+        "id": "hist-chengdu-city-music"
+      },
+      {
+        "id": "hist-bashu-exhibit"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "roc-yanan-white-haired-girl--comparison--honghu-waves",
+    "sourceId": "roc-yanan-white-haired-girl",
+    "targetId": "honghu-waves",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "两部近现代歌剧都把地方性音乐资源用于戏剧人物。",
+      "en": "Two modern operas use regional musical resources to characterize their protagonists."
+    },
+    "musicalExplanation": {
+      "zh": "对照以独唱塑造人物与用对唱组织场面的差异。",
+      "en": "Compare characterization in solo song with the shaping of a scene in duet."
+    },
+    "sources": [
+      {
+        "id": "hist-yanan-white-haired"
+      },
+      {
+        "id": "b-honghu-waves-1"
+      },
+      {
+        "id": "b-honghu-waves-2"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "xintianyou--comparison--wuge",
+    "sourceId": "xintianyou",
+    "targetId": "wuge",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "陕北与江南 · 山歌和田歌",
+      "en": "Northern Shaanxi and Jiangnan · Singing in the hills and fields"
+    },
+    "musicalExplanation": {
+      "zh": "对照信天游中音区较高、尾音拉长的句子与吴歌田歌中的领唱和接句。分别听两种方言的字调怎样改变旋律。陕北山歌的不同场合与江南稻作合作中的田歌，提供了观察歌唱如何组织劳动、交流与抒情的两个例子。",
+      "en": "Compare the higher register and lengthened endings in examples of xintianyou with the entrances and responses of Wu field songs. Listen for how the tones of each dialect shape the melody. Northern Shaanxi hill songs and field singing in the rice-growing Jiangnan region offer two contexts for work, communication and lyrical expression."
+    },
+    "sources": [
+      {
+        "id": "course3",
+        "pages": "14, 12"
+      },
+      {
+        "id": "heritage:12603"
+      },
+      {
+        "id": "media-wuge"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "jiangnan-sizhu--comparison--guangdong-music",
+    "sourceId": "jiangnan-sizhu",
+    "targetId": "guangdong-music",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "江南与珠江三角洲 · 丝竹合奏",
+      "en": "Jiangnan and the Pearl River Delta · Silk-and-bamboo ensembles"
+    },
+    "musicalExplanation": {
+      "zh": "两地合奏都可围绕共享的曲调展开。江南丝竹可留意笛与二胡怎样交错装饰同一骨干音，广东音乐可听粤胡的线条和扬琴、秦琴的配合。再把音响和演出场合对起来，看看结社自娱、酒楼戏台及城市传播怎样影响编制与曲目。",
+      "en": "Ensembles in both regions may work around a shared tune. In Jiangnan sizhu, follow the different ornaments of dizi and erhu around its skeletal notes. In Guangdong music, hear the yuehu line in relation to yangqin and qinqin. Then consider how amateur clubs, urban venues and circulation shaped lineups and repertories."
+    },
+    "sources": [
+      {
+        "id": "course6",
+        "pages": "11, 15, 16"
+      },
+      {
+        "id": "sizhu"
+      },
+      {
+        "id": "gdm"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "jingyun-dagu--comparison--suzhou-pingtan",
+    "sourceId": "jingyun-dagu",
+    "targetId": "suzhou-pingtan",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "北京与苏州 · 鼓曲和弹词",
+      "en": "Beijing and Suzhou · Drum song and sung storytelling"
+    },
+    "musicalExplanation": {
+      "zh": "从京韵大鼓的鼓板和苏州弹词的弹弦伴奏入手，对照说白如何过渡到歌唱，标记伴奏何时替叙事转段。两地都有城市听众与书场文化，方言、乐器和讲故事的节奏各有变化。",
+      "en": "Start with drum and clappers in Jingyun Dagu and plucked strings in Suzhou tanci. Compare the transitions from speech to singing and listen for accompaniment marking a new section. Both traditions address urban audiences through storytelling venues, with local differences in dialect, instruments and narrative pacing."
+    },
+    "sources": [
+      {
+        "id": "course7",
+        "pages": "10, 14"
+      },
+      {
+        "id": "media-jingyun-dagu"
+      },
+      {
+        "id": "pingtan"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "nanyin--comparison--peking-opera",
+    "sourceId": "nanyin",
+    "targetId": "peking-opera",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "泉州与北京 · 南音和京剧",
+      "en": "Quanzhou and Beijing · Nanyin and Peking opera"
+    },
+    "musicalExplanation": {
+      "zh": "泉州南音可听横抱琵琶与洞箫怎样支撑舒展的唱句。京剧可留意京胡随腔，以及锣鼓如何衔接身段。把社群合乐和舞台角色的功能并读，能解释两种音乐为何对节奏和音色有不同要求。",
+      "en": "In Quanzhou nanyin, follow how horizontally held pipa and xiao support long vocal phrases. In Peking opera, attend to the jinghu shadowing the voice and the percussion cueing stage movement. Compare communal music-making with the demands of portraying a role on stage."
+    },
+    "sources": [
+      {
+        "id": "course7",
+        "pages": "13"
+      },
+      {
+        "id": "nanyin"
+      },
+      {
+        "id": "course1",
+        "pages": "8,17"
+      },
+      {
+        "id": "jingju"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "cantonese-tunes--repertoire--zhongshan-luo-yu-da",
+    "sourceId": "cantonese-tunes",
+    "targetId": "zhongshan-luo-yu-da",
+    "type": "repertoire",
+    "directed": true,
+    "description": {
+      "zh": "从粤语小调可进入具体曲例《落雨大》。",
+      "en": "Heavy Rain provides a specific example for studying Cantonese Tunes."
+    },
+    "musicalExplanation": {
+      "zh": "先轻读一句粤语唱词，再同演唱比较。看字音、停顿与拍子的重合处。",
+      "en": "First speak one line softly, then compare it with the singing. Listen for where speech sounds, pauses and the beat coincide."
+    },
+    "sources": [
+      {
+        "id": "course3",
+        "pages": "10"
+      },
+      {
+        "id": "south-zhongshan-cctv-history"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "cantonese-tunes--repertoire--zhongshan-song-lang",
+    "sourceId": "cantonese-tunes",
+    "targetId": "zhongshan-song-lang",
+    "type": "repertoire",
+    "directed": true,
+    "description": {
+      "zh": "从粤语小调可进入具体曲例《送郎一条花手巾》。",
+      "en": "A Flowered Handkerchief for My Love provides a specific example for studying Cantonese Tunes."
+    },
+    "musicalExplanation": {
+      "zh": "咸水歌的行腔可把字音延展成较长的旋律。对照两句的句末，留意音高和时值是否相同。",
+      "en": "The vocal line can extend a syllable into a longer melody. Compare the two line endings for similarities of pitch and duration."
+    },
+    "sources": [
+      {
+        "id": "course3",
+        "pages": "10"
+      },
+      {
+        "id": "south-tanzhou-ich"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "hubei-hunan--repertoire--lichuan-longchuan-diao",
+    "sourceId": "hubei-hunan",
+    "targetId": "lichuan-longchuan-diao",
+    "type": "repertoire",
+    "directed": true,
+    "description": {
+      "zh": "从鄂湘民歌可进入具体曲例《龙船调》。",
+      "en": "Dragon Boat Tune provides a specific example for studying Hubei and Hunan Folk Songs."
+    },
+    "musicalExplanation": {
+      "zh": "把两个人声分别当作过河人和船夫，留意说白般的应答怎样衔接歌唱。",
+      "en": "Follow passenger and boatman as separate voices and listen for speech-like replies alongside the sung lines."
+    },
+    "sources": [
+      {
+        "id": "course3",
+        "pages": "16"
+      },
+      {
+        "id": "b-lichuan-longchuan-diao-1"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "hubei-hunan--repertoire--sangzhi-masang-dengtai",
+    "sourceId": "hubei-hunan",
+    "targetId": "sangzhi-masang-dengtai",
+    "type": "repertoire",
+    "directed": true,
+    "description": {
+      "zh": "从鄂湘民歌可进入具体曲例《马桑树儿搭灯台》。",
+      "en": "A Lantern Stand on the Masang Tree provides a specific example for studying Hubei and Hunan Folk Songs."
+    },
+    "musicalExplanation": {
+      "zh": "在一个字跨过数个音高时继续跟住元音，把它与下一个字的音头分开听。",
+      "en": "Follow the vowel across notes and distinguish that continuous sound from the attack of the next syllable."
+    },
+    "sources": [
+      {
+        "id": "course3",
+        "pages": "16"
+      },
+      {
+        "id": "b-sangzhi-masang-dengtai-1"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "guzheng--instrument_relation--chaozhou-hanya-xishui",
+    "sourceId": "guzheng",
+    "targetId": "chaozhou-hanya-xishui",
+    "type": "instrument_relation",
+    "directed": false,
+    "description": {
+      "zh": "从古筝可进入具体曲例《寒鸦戏水》。",
+      "en": "Jackdaws Playing in the Water provides a specific example for studying Guzheng."
+    },
+    "musicalExplanation": {
+      "zh": "右手拨弦产生音头，左手按弦可以在余音中调节音高。把这两个动作同听见的音高变化对应起来。",
+      "en": "The right hand produces the attack and the left hand can bend the pitch as the note decays. Match each action to what you hear."
+    },
+    "sources": [
+      {
+        "id": "course5",
+        "pages": "17"
+      },
+      {
+        "id": "south-chaozhou-ich"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "guzheng--instrument_relation--yuncheng-siduanjin",
+    "sourceId": "guzheng",
+    "targetId": "yuncheng-siduanjin",
+    "type": "instrument_relation",
+    "directed": false,
+    "description": {
+      "zh": "从古筝可进入具体曲例《四段锦》。",
+      "en": "Four Sections of Brocade provides a specific example for studying Guzheng."
+    },
+    "musicalExplanation": {
+      "zh": "盯住一次拨弦后的余音，听新音与前一个音怎样短暂重叠。",
+      "en": "Follow the resonance after a pluck to hear where its decay overlaps the next note."
+    },
+    "sources": [
+      {
+        "id": "course5",
+        "pages": "17, 4"
+      },
+      {
+        "id": "b-yuncheng-siduanjin-1"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "guzheng--instrument_relation--dengzhou-naoyuanxiao",
+    "sourceId": "guzheng",
+    "targetId": "dengzhou-naoyuanxiao",
+    "type": "instrument_relation",
+    "directed": false,
+    "description": {
+      "zh": "从古筝可进入具体曲例《闹元宵》。",
+      "en": "Lantern Festival Revelry provides a specific example for studying Guzheng."
+    },
+    "musicalExplanation": {
+      "zh": "在一串拨弦中选一个重音，再听接下来几个音怎样改变节奏。",
+      "en": "Pick out an accent within a string of plucked notes and follow the rhythm immediately after it."
+    },
+    "sources": [
+      {
+        "id": "course5",
+        "pages": "17, 4"
+      },
+      {
+        "id": "b-dengzhou-naoyuanxiao-1"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "shandong-guchui--repertoire--bainiao-chaofeng",
+    "sourceId": "shandong-guchui",
+    "targetId": "bainiao-chaofeng",
+    "type": "repertoire",
+    "directed": true,
+    "description": {
+      "zh": "从山东鼓吹可进入具体曲例《百鸟朝凤》。",
+      "en": "A Hundred Birds Paying Homage to the Phoenix provides a specific example for studying Shandong Guchui."
+    },
+    "musicalExplanation": {
+      "zh": "在领奏暂停时留意乐队，再听唢呐重新进入时怎样从合奏中显出。",
+      "en": "Attend to the orchestra while the soloist pauses, then hear the suona emerge again from the ensemble."
+    },
+    "sources": [
+      {
+        "id": "course6",
+        "pages": "10, 13"
+      },
+      {
+        "id": "timeline-shandong-guchui"
+      },
+      {
+        "id": "b-bainiao-chaofeng-1"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "jiangnan-sizhu--repertoire--jiangnan-zhonghua-liuban",
+    "sourceId": "jiangnan-sizhu",
+    "targetId": "jiangnan-zhonghua-liuban",
+    "type": "repertoire",
+    "directed": true,
+    "description": {
+      "zh": "从江南丝竹可进入具体曲例《中花六板》。",
+      "en": "Zhonghua Liuban provides a specific example for studying Jiangnan Sizhu."
+    },
+    "musicalExplanation": {
+      "zh": "先哼一条较长的旋律线，再把快速的加花音放回这条线上。",
+      "en": "Hum the main contour, then fit the quicker ornamental notes back around it."
+    },
+    "sources": [
+      {
+        "id": "course6",
+        "pages": "11, 15"
+      },
+      {
+        "id": "sizhu"
+      },
+      {
+        "id": "b-jiangnan-zhonghua-liuban-1"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "guangdong-music--repertoire--panyu-yu-da-bajiao",
+    "sourceId": "guangdong-music",
+    "targetId": "panyu-yu-da-bajiao",
+    "type": "repertoire",
+    "directed": true,
+    "description": {
+      "zh": "从广东音乐可进入具体曲例《雨打芭蕉》。",
+      "en": "Rain on the Plantain Leaves provides a specific example for studying Guangdong Music."
+    },
+    "musicalExplanation": {
+      "zh": "比较短音群和连贯旋律的音符密度。可用其中一次变化讨论演奏者怎样用音响写雨。",
+      "en": "Compare the note density of the short groups and the flowing phrases. Use one transition to discuss how musicians evoke rain."
+    },
+    "sources": [
+      {
+        "id": "course6",
+        "pages": "11, 16, 11、16"
+      },
+      {
+        "id": "gdm"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "guangdong-music--repertoire--shawan-sailong-duojin",
+    "sourceId": "guangdong-music",
+    "targetId": "shawan-sailong-duojin",
+    "type": "repertoire",
+    "directed": true,
+    "description": {
+      "zh": "从广东音乐可进入具体曲例《赛龙夺锦》。",
+      "en": "Dragon Boat Race provides a specific example for studying Guangdong Music."
+    },
+    "musicalExplanation": {
+      "zh": "比较引子与齐奏段的音响。以反复出现的打击乐型为线索，辨认旋律进入的位置。",
+      "en": "Compare the introduction with the ensemble section. Use recurring percussion patterns to track where the melody enters."
+    },
+    "sources": [
+      {
+        "id": "course6",
+        "pages": "11, 16, 11、16"
+      },
+      {
+        "id": "gdm"
+      },
+      {
+        "id": "south-shawan-score"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "guangdong-music--repertoire--zhuhai-hantianlei",
+    "sourceId": "guangdong-music",
+    "targetId": "zhuhai-hantianlei",
+    "type": "repertoire",
+    "directed": true,
+    "description": {
+      "zh": "从广东音乐可进入具体曲例《旱天雷》。",
+      "en": "Thunder in the Dry Season provides a specific example for studying Guangdong Music."
+    },
+    "musicalExplanation": {
+      "zh": "集中听旋律反复时的句尾。留意伴奏在哪些落点增强重音。",
+      "en": "Focus on line endings when the melody recurs. Listen for where the accompaniment reinforces the accents."
+    },
+    "sources": [
+      {
+        "id": "course6",
+        "pages": "11, 16, 11、16"
+      },
+      {
+        "id": "gdm"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "guangdong-music--repertoire--zhongshan-pinghu-qiuyue",
+    "sourceId": "guangdong-music",
+    "targetId": "zhongshan-pinghu-qiuyue",
+    "type": "repertoire",
+    "directed": true,
+    "description": {
+      "zh": "从广东音乐可进入具体曲例《平湖秋月》。",
+      "en": "Autumn Moon over a Calm Lake provides a specific example for studying Guangdong Music."
+    },
+    "musicalExplanation": {
+      "zh": "先辨认一句较长的旋律，再听各声部是否在同一时刻加花。",
+      "en": "Identify a longer melodic phrase, then listen for whether the players ornament it together."
+    },
+    "sources": [
+      {
+        "id": "course6",
+        "pages": "11, 16, 11、16"
+      },
+      {
+        "id": "gdm"
+      },
+      {
+        "id": "south-guangdong-repertoire"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "guangdong-music--repertoire--guangzhou-niao-tou-lin",
+    "sourceId": "guangdong-music",
+    "targetId": "guangzhou-niao-tou-lin",
+    "type": "repertoire",
+    "directed": true,
+    "description": {
+      "zh": "从广东音乐可进入具体曲例《鸟投林》。",
+      "en": "Birds Returning to the Grove provides a specific example for studying Guangdong Music."
+    },
+    "musicalExplanation": {
+      "zh": "把鸟鸣式的短音和持续的伴奏分开听，留意短音聚在一起时造成的空间感。",
+      "en": "Listen separately to the short bird-like figures and the sustained accompaniment. Notice the effect when the short figures cluster."
+    },
+    "sources": [
+      {
+        "id": "course6",
+        "pages": "11, 16, 11、16"
+      },
+      {
+        "id": "gdm"
+      },
+      {
+        "id": "south-guangdong-repertoire"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "nanyin--repertoire--bainiao-guichao",
+    "sourceId": "nanyin",
+    "targetId": "bainiao-guichao",
+    "type": "repertoire",
+    "directed": true,
+    "description": {
+      "zh": "从泉州南音可进入具体曲例《百鸟归巢》。",
+      "en": "A Hundred Birds Return to the Nest provides a specific example for studying Quanzhou Nanyin."
+    },
+    "musicalExplanation": {
+      "zh": "人声唱出谱字，竹器击节，先后跟听这两层就能辨认彼此的落点。",
+      "en": "Listen to the sung notation and the bamboo percussion in turn, then put the two layers together."
+    },
+    "sources": [
+      {
+        "id": "course7",
+        "pages": "13"
+      },
+      {
+        "id": "nanyin"
+      },
+      {
+        "id": "b-bainiao-guichao-1"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "nanyin--repertoire--nanyin-meihuacao",
+    "sourceId": "nanyin",
+    "targetId": "nanyin-meihuacao",
+    "type": "repertoire",
+    "directed": true,
+    "description": {
+      "zh": "从泉州南音可进入具体曲例《梅花操》。",
+      "en": "Plum Blossom Melody provides a specific example for studying Quanzhou Nanyin."
+    },
+    "musicalExplanation": {
+      "zh": "跟着器乐旋律哼唱长短音，和同在泉州的《百鸟归巢》比较乐句。",
+      "en": "Hum the long and short notes of this instrumental line and compare its phrasing with A Hundred Birds Return to the Nest."
+    },
+    "sources": [
+      {
+        "id": "course7",
+        "pages": "13"
+      },
+      {
+        "id": "nanyin"
+      },
+      {
+        "id": "b-bainiao-guichao-1"
+      },
+      {
+        "id": "recording-nanyin-meihuacao"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "suzhou-pingtan--repertoire--liumengmei-shihua",
+    "sourceId": "suzhou-pingtan",
+    "targetId": "liumengmei-shihua",
+    "type": "repertoire",
+    "directed": true,
+    "description": {
+      "zh": "从苏州评弹可进入具体曲例《柳梦梅拾画（弹词开篇）》。",
+      "en": "Liu Mengmei Finds the Portrait (tanci opening ballad) provides a specific example for studying Suzhou Pingtan."
+    },
+    "musicalExplanation": {
+      "zh": "一句吴语唱词快收住时，把注意力转到紧接着的弹拨声。",
+      "en": "Near the end of a line in the Wu dialect, shift your attention to the next plucked notes."
+    },
+    "sources": [
+      {
+        "id": "course7",
+        "pages": "14"
+      },
+      {
+        "id": "pingtan"
+      },
+      {
+        "id": "b-liumengmei-shihua-1"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "kunqu--repertoire--mudanting-youyuan",
+    "sourceId": "kunqu",
+    "targetId": "mudanting-youyuan",
+    "type": "repertoire",
+    "directed": true,
+    "description": {
+      "zh": "从昆曲可进入具体曲例《牡丹亭·游园》。",
+      "en": "The Peony Pavilion: A Stroll in the Garden provides a specific example for studying Kunqu Opera."
+    },
+    "musicalExplanation": {
+      "zh": "看袖子的动作与唱腔怎样一起展开，一字可以延伸到几个音。",
+      "en": "Watch the movement of the sleeves alongside the vocal line. A single syllable can span several notes."
+    },
+    "sources": [
+      {
+        "id": "course1",
+        "pages": "8, 17"
+      },
+      {
+        "id": "kunqu"
+      },
+      {
+        "id": "b-mudanting-youyuan-1"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "zeng-bells--instrument_relation--suizhou-chu-shang",
+    "sourceId": "zeng-bells",
+    "targetId": "suizhou-chu-shang",
+    "type": "instrument_relation",
+    "directed": false,
+    "description": {
+      "zh": "《楚商》的现代编钟演出可与曾侯乙编钟的考古材料并读。",
+      "en": "The modern chime-bell performance of Chu Shang can be heard alongside the archaeological evidence from Marquis Yi’s tomb."
+    },
+    "musicalExplanation": {
+      "zh": "敲击带来清楚的音头，余音与下一次敲击可以重叠。",
+      "en": "Each strike has a clear attack, while its resonance can overlap the following strike."
+    },
+    "sources": [
+      {
+        "id": "zeng"
+      },
+      {
+        "id": "b-suizhou-chu-shang-1"
+      },
+      {
+        "id": "b-suizhou-chu-shang-2"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "orchestra--instrument_relation--zhuhai-hantianlei",
+    "sourceId": "orchestra",
+    "targetId": "zhuhai-hantianlei",
+    "type": "instrument_relation",
+    "directed": false,
+    "description": {
+      "zh": "现有音乐会版采用乐团编配。",
+      "en": "The selected concert performance uses an orchestral arrangement."
+    },
+    "musicalExplanation": {
+      "zh": "听不同乐器组如何交接或叠奏同一乐句。",
+      "en": "Track a phrase as it passes between sections or is doubled by them."
+    },
+    "sources": [
+      {
+        "id": "south-zhuhai-hantianlei-media"
+      },
+      {
+        "id": "course6",
+        "pages": "12"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "orchestra--instrument_relation--shawan-sailong-duojin",
+    "sourceId": "orchestra",
+    "targetId": "shawan-sailong-duojin",
+    "type": "instrument_relation",
+    "directed": false,
+    "description": {
+      "zh": "现有音乐会版采用乐团编配。",
+      "en": "The selected concert performance uses an orchestral arrangement."
+    },
+    "musicalExplanation": {
+      "zh": "听不同乐器组如何交接或叠奏同一乐句。",
+      "en": "Track a phrase as it passes between sections or is doubled by them."
+    },
+    "sources": [
+      {
+        "id": "south-shawan-sailong-duojin-media"
+      },
+      {
+        "id": "course6",
+        "pages": "12"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "kunqu--safeguarding--kunqu-inscription",
+    "sourceId": "kunqu",
+    "targetId": "kunqu-inscription",
+    "type": "safeguarding",
+    "directed": true,
+    "description": {
+      "zh": "联合国教科文组织名录记录该传统的保护事件。",
+      "en": "The UNESCO entry dates the recognition of this tradition."
+    },
+    "musicalExplanation": {
+      "zh": "可将列录文本中的表演实践同站内现存演出对读。",
+      "en": "Compare the performing practices described in the nomination with a surviving performance."
+    },
+    "sources": [
+      {
+        "id": "kunqu"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "kunqu-inscription"
+  },
+  {
+    "id": "nanyin--safeguarding--nanyin-inscription",
+    "sourceId": "nanyin",
+    "targetId": "nanyin-inscription",
+    "type": "safeguarding",
+    "directed": true,
+    "description": {
+      "zh": "联合国教科文组织名录记录该传统的保护事件。",
+      "en": "The UNESCO entry dates the recognition of this tradition."
+    },
+    "musicalExplanation": {
+      "zh": "可将列录文本中的表演实践同站内现存演出对读。",
+      "en": "Compare the performing practices described in the nomination with a surviving performance."
+    },
+    "sources": [
+      {
+        "id": "nanyin"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "nanyin-inscription"
+  },
+  {
+    "id": "peking-opera--safeguarding--jingju-inscription",
+    "sourceId": "peking-opera",
+    "targetId": "jingju-inscription",
+    "type": "safeguarding",
+    "directed": true,
+    "description": {
+      "zh": "联合国教科文组织名录记录该传统的保护事件。",
+      "en": "The UNESCO entry dates the recognition of this tradition."
+    },
+    "musicalExplanation": {
+      "zh": "可将列录文本中的表演实践同站内现存演出对读。",
+      "en": "Compare the performing practices described in the nomination with a surviving performance."
+    },
+    "sources": [
+      {
+        "id": "jingju"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "jingju-inscription"
+  },
+  {
+    "id": "gaohu--development--guangdong-music",
+    "sourceId": "gaohu",
+    "targetId": "guangdong-music",
+    "type": "development",
+    "directed": true,
+    "description": {
+      "zh": "二十世纪高胡在粤乐组合中逐渐担任领奏。",
+      "en": "The gaohu gained a leading position in twentieth-century Cantonese ensembles."
+    },
+    "musicalExplanation": {
+      "zh": "高区持续弓音和回滑可穿过扬琴短促的击弦声。",
+      "en": "High bowed tones and returning slides carry across the struck attacks of the yangqin."
+    },
+    "sources": [
+      {
+        "id": "hkco-gaohu"
+      },
+      {
+        "id": "hku-sizhu",
+        "pages": "88–89"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "gaohu"
+  },
+  {
+    "id": "gaohu--instrument_relation--guangzhou-niao-tou-lin",
+    "sourceId": "gaohu",
+    "targetId": "guangzhou-niao-tou-lin",
+    "type": "instrument_relation",
+    "directed": false,
+    "description": {
+      "zh": "广州地方曲目说明记有以高胡高音区表现《鸟投林》鸟鸣的演法。",
+      "en": "Guangzhou’s repertory notes describe high-register gaohu bird calls in Birds Returning to the Woods."
+    },
+    "musicalExplanation": {
+      "zh": "把明亮的短动机同伴奏的持续声分开听。",
+      "en": "Separate bright, compact calls from sustained accompaniment."
+    },
+    "sources": [
+      {
+        "id": "south-guangdong-repertoire"
+      },
+      {
+        "id": "hkco-gaohu"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "gaohu--instrument_relation--zhongshan-pinghu-qiuyue",
+    "sourceId": "gaohu",
+    "targetId": "zhongshan-pinghu-qiuyue",
+    "type": "instrument_relation",
+    "directed": false,
+    "description": {
+      "zh": "《听赏中国音乐》图6.6记录余其伟在《平湖秋月》中的高胡加花。",
+      "en": "Figure 6.6 of Soundscapes documents Yu Qiwei’s gaohu embellishment in Autumn Moon over the Calm Lake."
+    },
+    "musicalExplanation": {
+      "zh": "比较谱中第5至8小节的骨干音和回滑，站内音轨另有演奏者。",
+      "en": "Compare structural tones and returning slides in bars 5–8 of the printed example. The atlas recording is a different performance."
+    },
+    "sources": [
+      {
+        "id": "hku-sizhu",
+        "pages": "88–89"
+      },
+      {
+        "id": "pinghu-qiuyue-lcsd-notes"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "xianhua-collect--adaptation--liuhe-molihua",
+    "sourceId": "xianhua-collect",
+    "targetId": "liuhe-molihua",
+    "type": "adaptation",
+    "directed": true,
+    "description": {
+      "zh": "何仿于1957年整理早年采记的《鲜花调》，保留咏茉莉的一节。",
+      "en": "In 1957 He Fang reworked the earlier field-collected tune, retaining the jasmine verse."
+    },
+    "musicalExplanation": {
+      "zh": "把唱词取舍与旋律骨干分别比较，能够说明同一传播过程怎样重新组织一段歌。",
+      "en": "Compare the selection of verses with the retained melodic outline to hear what the editor changed."
+    },
+    "sources": [
+      {
+        "id": "b-liuhe-molihua-1"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "zhedong-percussion--adaptation--dragon-drum",
+    "sourceId": "zhedong-percussion",
+    "targetId": "dragon-drum",
+    "type": "adaptation",
+    "directed": true,
+    "description": {
+      "zh": "李民雄把浙东锣鼓素材写入《龙腾虎跃》，另有吕黄的鼓乐与交响乐队编配。",
+      "en": "Li Minxiong used eastern Zhejiang percussion material. A later arrangement by Lü Huang features drums and symphony orchestra."
+    },
+    "musicalExplanation": {
+      "zh": "先辨鼓面与鼓边的音色，再听乐队加入时重音如何被放大。",
+      "en": "Follow contrasts of head and rim, then hear how the orchestra amplifies the accents."
+    },
+    "sources": [
+      {
+        "id": "hist-dragon-creation"
+      },
+      {
+        "id": "gso-dragon"
+      },
+      {
+        "id": "recording-dragon-drum"
+      }
+    ],
+    "confidence": "documented"
+  },
+  {
+    "id": "shanghai-conservatory--comparison--orchestra",
+    "sourceId": "shanghai-conservatory",
+    "targetId": "orchestra",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "上海的音乐院教育与大同乐会等乐团实践可放入同一城市史中对读。",
+      "en": "Conservatory education and Shanghai ensemble experiments such as the Datong Music Society can be studied within the same urban history."
+    },
+    "musicalExplanation": {
+      "zh": "课堂训练和分声部的大型排练都需要协调多人合奏。两者之间的直接机构传承尚待考证。",
+      "en": "Professional training and sectional rehearsal organize collective playing. Direct institutional descent remains unestablished."
+    },
+    "sources": [
+      {
+        "id": "hist-shcm-founding"
+      },
+      {
+        "id": "timeline-orchestra"
+      },
+      {
+        "id": "course6",
+        "pages": "12"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "qiongzhong-wuzhishan-ge--adaptation--qionghai-wanquanhe",
+    "sourceId": "qiongzhong-wuzhishan-ge",
+    "targetId": "qionghai-wanquanhe",
+    "type": "adaptation",
+    "directed": true,
+    "description": {
+      "zh": "杜鸣心回忆写舞剧插曲时加工《五指山歌》的旋律。",
+      "en": "Du Mingxin describes adapting melodic material from Wuzhi Mountain Song for the ballet number."
+    },
+    "musicalExplanation": {
+      "zh": "比较民歌曲调与舞剧合唱的句法，琼中站所播是后来演唱的实例。",
+      "en": "Compare vocal phrasing with the staged choral treatment. The Qiongzhong clip is a later example."
+    },
+    "sources": [
+      {
+        "id": "south-wanquan-du"
+      },
+      {
+        "id": "south-qiongzhong-wuzhishan-ge-media"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "qionghai-wanquanhe"
+  },
+  {
+    "id": "dali-hudie-quanbian--comparison--qionghai-wanquanhe",
+    "sourceId": "dali-hudie-quanbian",
+    "targetId": "qionghai-wanquanhe",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "一首以电影传播，另一首为舞剧而作。",
+      "en": "One song circulated in a film and the other was written for ballet."
+    },
+    "musicalExplanation": {
+      "zh": "比较角色对唱和集体歌唱怎样把地方景物带入戏剧。",
+      "en": "Compare how duet and collective singing place local scenery inside a dramatic scene."
+    },
+    "sources": [
+      {
+        "id": "south-five-golden-flowers"
+      },
+      {
+        "id": "south-wanquan-du"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "ili-dombra--comparison--mile-axi-tiaoyue",
+    "sourceId": "ili-dombra",
+    "targetId": "mile-axi-tiaoyue",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "伊犁冬布拉舞曲和弥勒集体歌舞都可从拨弦与舞步关系入手。",
+      "en": "The Ili dombra dance and Mile group dance both invite listening to the relation of plucked attacks and footsteps."
+    },
+    "musicalExplanation": {
+      "zh": "用一步作时间单位，听乐器重音是否与脚步同落。",
+      "en": "Take a step as a unit and listen for coincidence or displacement of the instrumental accent."
+    },
+    "sources": [
+      {
+        "id": "north-ili-kara-dombra"
+      },
+      {
+        "id": "south-mile-axi-gov"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "han-dancers--comparison--tang-dance",
+    "sourceId": "han-dancers",
+    "targetId": "tang-dance",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "馆藏舞俑为两个时代的乐舞留下姿态证据。",
+      "en": "Museum figures from two periods preserve evidence of dancing posture."
+    },
+    "musicalExplanation": {
+      "zh": "比较袖部和重心的方向，静态造型不能独立给出音乐速度。",
+      "en": "Compare sleeve and weight placement. Static posture alone leaves tempo unresolved."
+    },
+    "sources": [
+      {
+        "id": "hist-han-dancers"
+      },
+      {
+        "id": "hist-tang-dance"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "qing-palace-opera--documentation--anhui-troupe",
+    "sourceId": "qing-palace-opera",
+    "targetId": "anhui-troupe",
+    "type": "documentation",
+    "directed": true,
+    "description": {
+      "zh": "恭王府资料记述了1790年进京祝寿与此后戏班在王府、民间的演出。",
+      "en": "Prince Kung’s Palace documents the 1790 celebration and subsequent princely and public engagements."
+    },
+    "musicalExplanation": {
+      "zh": "同一戏班在不同场合能选择清唱或带身段的戏剧表演。",
+      "en": "One company could offer concert singing or fully staged performance in different settings."
+    },
+    "sources": [
+      {
+        "id": "pgm-troupes"
+      },
+      {
+        "id": "hist-qing-palace-opera"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "anhui-troupe"
+  },
+  {
+    "id": "qing-nanjing-peach-blossom-fan--comparison--peony-pavilion",
+    "sourceId": "qing-nanjing-peach-blossom-fan",
+    "targetId": "peony-pavilion",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "孔尚任与汤显祖的传奇剧本都以成套曲词组织场次。",
+      "en": "The chuanqi plays of Kong Shangren and Tang Xianzu both organize scenes around sequences of song texts."
+    },
+    "musicalExplanation": {
+      "zh": "先比较主角在一场中何时由说转唱，再追问版本和舞台处理。",
+      "en": "Compare transitions from speech to song in a scene before asking how a particular staging realizes them."
+    },
+    "sources": [
+      {
+        "id": "hist-qing-peach-fan"
+      },
+      {
+        "id": "loc"
+      },
+      {
+        "id": "peony"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "huan-yi-flute--comparison--dizi",
+    "sourceId": "huan-yi-flute",
+    "targetId": "dizi",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "桓伊的吹笛文献与陆春龄的录音提供两种不同的聆听材料。",
+      "en": "A textual account of Huan Yi and a recording associated with Lu Chunling provide different evidence for flute playing."
+    },
+    "musicalExplanation": {
+      "zh": "把文献里的演奏场合，与实际录音可听的气息、音头分开描述。",
+      "en": "Describe the social encounter in the text separately from breath and attack audible in the recording."
+    },
+    "sources": [
+      {
+        "id": "hist-huan-yi-flute"
+      },
+      {
+        "id": "lu"
+      },
+      {
+        "id": "b-dizi-3"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "xijin-chengdu-chenghan-whistle--comparison--sui-anyang-celadon-musicians",
+    "sourceId": "xijin-chengdu-chenghan-whistle",
+    "targetId": "sui-anyang-celadon-musicians",
+    "type": "comparison",
+    "directed": false,
+    "description": {
+      "zh": "成都吹哨俑与安阳伎乐俑都以墓中实物记录吹奏动作。",
+      "en": "The Chengdu whistler and Anyang musicians both preserve playing gestures in burial objects."
+    },
+    "musicalExplanation": {
+      "zh": "并读口部、双手和持器位置，保留实际声音的不确定性。",
+      "en": "Compare mouth, hands and instrument support while leaving actual sound open."
+    },
+    "sources": [
+      {
+        "id": "hist-chenghan-whistle"
+      },
+      {
+        "id": "hist-anyang-sui-celadon"
+      }
+    ],
+    "confidence": "interpretive"
+  },
+  {
+    "id": "early-pipa--development--pipa",
+    "sourceId": "early-pipa",
+    "targetId": "pipa",
+    "type": "development",
+    "directed": true,
+    "description": {
+      "zh": "北魏时期传入的四弦琵琶与唐代演奏图像呈现持法与触弦方式的变化。",
+      "en": "The Northern Wei introduction and Tang images document changes in how the four-string pipa was held and sounded."
+    },
+    "musicalExplanation": {
+      "zh": "早期横抱用拨子；唐代逐渐见起竖的琴身与指甲弹奏。七世纪晚期的乐俑仍示横抱，不同持法有重叠。",
+      "en": "Horizontal playing with a plectrum coexisted with the gradual move toward a more upright instrument and fingernail plucking. Late seventh-century figurines still show a horizontal hold."
+    },
+    "sources": [
+      {
+        "id": "pipa"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "early-pipa"
+  },
+  {
+    "id": "jiangnan-sizhu--documentation--shanghai-sizhu-fieldwork",
+    "sourceId": "jiangnan-sizhu",
+    "targetId": "shanghai-sizhu-fieldwork",
+    "type": "documentation",
+    "directed": true,
+    "description": {
+      "zh": "韦慈朋的序言指明了调查年份与学习曲目的场所。",
+      "en": "Witzleben’s preface identifies visits to Shanghai clubs where he learned the repertory."
+    },
+    "musicalExplanation": {
+      "zh": "合奏排练和亲自学曲，使研究者能比较同一曲调在不同人的声部中怎样改变。",
+      "en": "Learning pieces and hearing clubs play made the differences among realizations of a shared tune available for comparison."
+    },
+    "sources": [
+      {
+        "id": "witzleben-sizhu",
+        "pages": "viii–x"
+      }
+    ],
+    "confidence": "documented",
+    "timeRef": "shanghai-sizhu-fieldwork"
+  },
+  {
+    "id": "shanghai-sizhu-fieldwork--transmission--cuhk-sizhu",
+    "sourceId": "shanghai-sizhu-fieldwork",
+    "targetId": "cuhk-sizhu",
+    "type": "transmission",
+    "directed": true,
+    "description": {
+      "zh": "杨伟杰记述，曾在上海学艺的韦慈朋后来在港中大指导中乐合奏。",
+      "en": "Yeung identifies the Shanghai-trained Witzleben as the director of a Chinese instrumental group at CUHK."
+    },
+    "musicalExplanation": {
+      "zh": "来源记载其学习二胡等多种丝竹乐器，并在大学环境中开展合奏。两点标出学艺与教学的城市。",
+      "en": "Yeung names the erhu and other instruments studied in Shanghai and describes ensemble instruction in Hong Kong. The map connects places of learning and teaching."
+    },
+    "sources": [
+      {
+        "id": "witzleben-sizhu",
+        "pages": "viii–x"
+      },
+      {
+        "id": "yeung-sizhu",
+        "pages": "58–59"
+      }
+    ],
+    "confidence": "documented",
+    "map": true
+  }
+]

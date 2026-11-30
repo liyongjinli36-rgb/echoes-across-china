@@ -1,4 +1,5 @@
 export const strings = {
+  teachingCases: ['教学案例', 'Teaching Cases'],
   title: ['华夏乐踪：中国音乐时空图谱', 'Echoes Across China: An Interactive Atlas of Chinese Music Through Time and Space'],
   chooseRegion: ['选择地区', 'Choose a region'],
   areaAll: ['全国总览', 'National overview'],

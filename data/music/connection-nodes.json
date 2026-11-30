@@ -1,0 +1,1113 @@
+[
+  {
+    "id": "hui-voice",
+    "title": {
+      "zh": "徽调与徽班",
+      "en": "Hui singing and Anhui troupes"
+    },
+    "kind": "vocal",
+    "time": {
+      "era": "qing",
+      "start": 1736,
+      "end": 1850,
+      "precision": "period"
+    },
+    "period": {
+      "zh": "清代中期",
+      "en": "Mid-Qing"
+    },
+    "location": {
+      "name": {
+        "zh": "安庆一带",
+        "en": "Anqing area"
+      },
+      "coordinates": [
+        117.05,
+        30.53
+      ]
+    },
+    "description": {
+      "zh": "三庆等徽班以二黄见长，还由同台演员带入昆、梆等声腔。",
+      "en": "The Sanqing and other Hui troupes performed erhuang alongside Kun and bangzi repertories brought by their actors."
+    },
+    "uncertainty": {
+      "zh": "地图使用地区参照点，史料所及为区域。",
+      "en": "The point locates the documented region at city scale."
+    },
+    "sources": [
+      {
+        "id": "dpm-jingju"
+      },
+      {
+        "id": "pgm-troupes"
+      },
+      {
+        "id": "hist-qing-huiban"
+      }
+    ]
+  },
+  {
+    "id": "han-voice",
+    "title": {
+      "zh": "汉调（楚调）",
+      "en": "Han singing (Chudiao)"
+    },
+    "kind": "vocal",
+    "time": {
+      "era": "qing",
+      "start": 1821,
+      "end": 1850,
+      "precision": "period"
+    },
+    "period": {
+      "zh": "道光年间入京",
+      "en": "Daoguang reign, troupes in Beijing"
+    },
+    "location": {
+      "name": {
+        "zh": "湖北汉口一带",
+        "en": "Hankou, Hubei"
+      },
+      "coordinates": [
+        114.28,
+        30.58
+      ]
+    },
+    "description": {
+      "zh": "湖北汉调演员为北京戏班带来西皮等唱法，合作使两种主腔得以同台。",
+      "en": "Singers from Hubei brought xipi and other practices to troupes in Beijing, where two main vocal systems shared the stage."
+    },
+    "uncertainty": {
+      "zh": "时段指进京交流。汉口为区域参照。",
+      "en": "Dates refer to the exchange in Beijing. Hankou locates the Hubei tradition."
+    },
+    "sources": [
+      {
+        "id": "hui"
+      },
+      {
+        "id": "dpm-jingju"
+      },
+      {
+        "id": "pgm-troupes"
+      }
+    ]
+  },
+  {
+    "id": "nanxi",
+    "title": {
+      "zh": "南戏",
+      "en": "Southern theatre (nanxi)"
+    },
+    "kind": "vocal",
+    "time": {
+      "era": "nansong",
+      "start": 1127,
+      "end": 1367,
+      "precision": "period"
+    },
+    "period": {
+      "zh": "南宋至元",
+      "en": "Southern Song and Yuan"
+    },
+    "location": {
+      "name": {
+        "zh": "温州一带",
+        "en": "Wenzhou area"
+      },
+      "coordinates": [
+        120.7,
+        28.0
+      ]
+    },
+    "description": {
+      "zh": "南戏传入昆山后，与当地语音、音乐和歌舞相结合。",
+      "en": "Southern theatre reached Kunshan, where local speech, music and dance shaped its performance."
+    },
+    "uncertainty": {
+      "zh": "地图使用地区参照点，史料所及为区域。",
+      "en": "The point locates the documented region at city scale."
+    },
+    "sources": [
+      {
+        "id": "origin-kunqu"
+      },
+      {
+        "id": "primary-nanci-xulu"
+      }
+    ]
+  },
+  {
+    "id": "shuimo",
+    "title": {
+      "zh": "魏良辅等人的水磨调改革",
+      "en": "Wei Liangfu and the shuimo style"
+    },
+    "kind": "practice",
+    "time": {
+      "era": "ming",
+      "start": 1522,
+      "end": 1566,
+      "precision": "period"
+    },
+    "period": {
+      "zh": "明嘉靖年间",
+      "en": "Jiajing reign, Ming"
+    },
+    "location": {
+      "name": {
+        "zh": "昆山一带",
+        "en": "Kunshan area"
+      },
+      "coordinates": [
+        120.98,
+        31.39
+      ]
+    },
+    "description": {
+      "zh": "昆山腔吸收不同声腔的资源，细分字音、润饰长腔，形成水磨调的唱法。",
+      "en": "Singers refined Kunshan melodies through sustained, delicately articulated syllables, drawing on other vocal traditions."
+    },
+    "uncertainty": {
+      "zh": "以年号表示改革时期，多位艺人参与。",
+      "en": "The reign dates a collective process of reform."
+    },
+    "sources": [
+      {
+        "id": "origin-kunqu"
+      },
+      {
+        "id": "kunqu"
+      }
+    ]
+  },
+  {
+    "id": "qin-voice",
+    "title": {
+      "zh": "秦腔与入京演员",
+      "en": "Qin opera and its travelling actors"
+    },
+    "kind": "vocal",
+    "time": {
+      "era": "qing",
+      "start": 1736,
+      "end": 1820,
+      "precision": "period"
+    },
+    "period": {
+      "zh": "乾隆至嘉庆年间的戏班交流",
+      "en": "Troupe exchanges in the Qianlong–Jiaqing period"
+    },
+    "location": {
+      "name": {
+        "zh": "西安",
+        "en": "Xi’an"
+      },
+      "coordinates": [
+        108.94,
+        34.26
+      ]
+    },
+    "description": {
+      "zh": "秦腔演员在北京演出，也加入徽班。魏长生留下可追踪的入京活动记录。",
+      "en": "Qin opera actors performed in Beijing and some joined Hui troupes. Wei Changsheng is one documented travelling performer."
+    },
+    "uncertainty": {
+      "zh": "地图使用地区参照点，史料所及为区域。",
+      "en": "The point locates the documented region at city scale."
+    },
+    "sources": [
+      {
+        "id": "hist-qing-qinqiang"
+      },
+      {
+        "id": "dpm-jingju"
+      }
+    ]
+  },
+  {
+    "id": "lao-liuban",
+    "title": {
+      "zh": "老六板",
+      "en": "Lao Liuban · Old Six Beats"
+    },
+    "kind": "tune",
+    "time": {
+      "era": null,
+      "start": null,
+      "end": null,
+      "precision": "undated"
+    },
+    "period": {
+      "zh": "传统曲调，成曲年代待考",
+      "en": "Traditional tune, date of composition undetermined"
+    },
+    "location": {
+      "name": {
+        "zh": "江南",
+        "en": "Lower Yangzi"
+      },
+      "coordinates": [
+        121.1,
+        31.46
+      ]
+    },
+    "description": {
+      "zh": "江南丝竹的母曲之一。谱中骨干音及其落点帮助乐人记忆曲调，演奏时可放慢和加花。",
+      "en": "One of the mother tunes of Jiangnan sizhu. Its structural tones and their placement guide memory as players expand and ornament the tune."
+    },
+    "uncertainty": {
+      "zh": "名称和谱例对应特定资料中的版本。",
+      "en": "Names and readings follow the cited edition."
+    },
+    "sources": [
+      {
+        "id": "roeder-liuban"
+      },
+      {
+        "id": "yeung-sizhu",
+        "pages": "55–58"
+      }
+    ]
+  },
+  {
+    "id": "laohua-liuban",
+    "title": {
+      "zh": "老花六板",
+      "en": "Lao Hua Liuban · Old Flowered Six Beats"
+    },
+    "kind": "tune",
+    "time": {
+      "era": null,
+      "start": null,
+      "end": null,
+      "precision": "undated"
+    },
+    "period": {
+      "zh": "传统曲调，成曲年代待考",
+      "en": "Traditional tune, date of composition undetermined"
+    },
+    "location": {
+      "name": {
+        "zh": "江南",
+        "en": "Lower Yangzi"
+      },
+      "coordinates": [
+        121.1,
+        31.46
+      ]
+    },
+    "description": {
+      "zh": "Roeder 谱例5对齐母曲和二比一扩展的花奏，可见经过音及乐句重组。",
+      "en": "Example 5 in Roeder aligns the mother tune with a two-to-one expansion, showing passing tones and changed grouping."
+    },
+    "uncertainty": {
+      "zh": "名称和谱例对应特定资料中的版本。",
+      "en": "Names and readings follow the cited edition."
+    },
+    "sources": [
+      {
+        "id": "roeder-liuban",
+        "pages": "197–199"
+      }
+    ]
+  },
+  {
+    "id": "man-liuban",
+    "title": {
+      "zh": "慢六板",
+      "en": "Man Liuban · Slow Six Beats"
+    },
+    "kind": "tune",
+    "time": {
+      "era": null,
+      "start": null,
+      "end": null,
+      "precision": "undated"
+    },
+    "period": {
+      "zh": "传统曲调，成曲年代待考",
+      "en": "Traditional tune, date of composition undetermined"
+    },
+    "location": {
+      "name": {
+        "zh": "江南",
+        "en": "Lower Yangzi"
+      },
+      "coordinates": [
+        121.1,
+        31.46
+      ]
+    },
+    "description": {
+      "zh": "属六板曲调家族，在较宽的节拍间隔内安放更多装饰。",
+      "en": "A member of the Liuban family in which a wider span between structural accents accommodates ornament."
+    },
+    "uncertainty": {
+      "zh": "名称和谱例对应特定资料中的版本。",
+      "en": "Names and readings follow the cited edition."
+    },
+    "sources": [
+      {
+        "id": "yeung-sizhu",
+        "pages": "55–57"
+      }
+    ]
+  },
+  {
+    "id": "tianwenge",
+    "title": {
+      "zh": "《天闻阁琴谱》张孔山传《流水》",
+      "en": "Zhang Kongshan’s Flowing Water in Tianwenge Qinpu"
+    },
+    "kind": "score",
+    "time": {
+      "era": "qing",
+      "start": 1876,
+      "end": 1876,
+      "precision": "year"
+    },
+    "period": {
+      "zh": "1876年刊本",
+      "en": "1876 publication"
+    },
+    "location": {
+      "name": {
+        "zh": "成都",
+        "en": "Chengdu"
+      },
+      "coordinates": [
+        104.07,
+        30.67
+      ]
+    },
+    "description": {
+      "zh": "这部蜀地琴谱收张孔山传本，滚拂段落以连续扫弦描绘水势。",
+      "en": "This Sichuan handbook preserves Zhang Kongshan’s reading with a passage of repeated sweeps across the strings."
+    },
+    "uncertainty": {
+      "zh": "刻本有初刻与补刻之别，1876年对应刊谱。",
+      "en": "Editions differ. The date refers to the print witness."
+    },
+    "sources": [
+      {
+        "id": "edb-qin",
+        "pages": "104–105"
+      },
+      {
+        "id": "qin-tianwenge"
+      }
+    ]
+  },
+  {
+    "id": "guan-performance",
+    "title": {
+      "zh": "管平湖演奏《流水》",
+      "en": "Guan Pinghu’s performance"
+    },
+    "kind": "recording",
+    "time": {
+      "era": null,
+      "start": null,
+      "end": null,
+      "precision": "undated"
+    },
+    "period": {
+      "zh": "录于1977年收录以前，录音年份待核",
+      "en": "Recorded before the 1977 selection, session year unverified"
+    },
+    "location": {
+      "name": {
+        "zh": "北京",
+        "en": "Beijing"
+      },
+      "coordinates": [
+        116.39,
+        39.9
+      ]
+    },
+    "description": {
+      "zh": "NASA 的曲目表列出演奏者 Kuan P’ing-hu 与七弦琴。北京是琴家的活动参照。",
+      "en": "NASA credits Kuan P’ing-hu on the seven-string qin. Beijing locates the performer’s musical activity."
+    },
+    "uncertainty": {
+      "zh": "北京是琴家活动地。NASA列时长7分37秒。中国艺术研究院另列一轨8分08秒并注明《天闻阁琴谱》，两份目录未证实使用同一母带。",
+      "en": "Beijing locates Guan’s work. NASA lists 7:37. The Academy separately identifies an 8:08 performance based on Tianwenge Qinpu. The catalogues do not establish a common master tape."
+    },
+    "sources": [
+      {
+        "id": "nasa"
+      },
+      {
+        "id": "si"
+      },
+      {
+        "id": "cnaa-guan"
+      }
+    ]
+  },
+  {
+    "id": "huang-performance",
+    "title": {
+      "zh": "Charlie Huang 演奏《流水》",
+      "en": "Charlie Huang’s Flowing Water"
+    },
+    "kind": "recording",
+    "time": {
+      "era": "prc",
+      "start": 2006,
+      "end": 2006,
+      "precision": "year"
+    },
+    "period": {
+      "zh": "2006年录音 · 英国伯明翰",
+      "en": "2006 recording · Birmingham, UK"
+    },
+    "location": null,
+    "description": {
+      "zh": "Charlie Huang 据1876年谱本演奏。文件说明记载2006年4月15日录于英国伯明翰，文件历史也将首次上传列在同一天。站内波形以这次演奏的MP3转码计算。",
+      "en": "Huang credits the 1876 handbook and dates the Birmingham session to 15 April 2006. The file history independently dates the original upload to the same day. The waveform uses the atlas MP3 of this performance."
+    },
+    "uncertainty": {
+      "zh": "录音地点在中国底图以外。",
+      "en": "The session took place outside the Chinese basemap."
+    },
+    "sources": [
+      {
+        "id": "north-guqin-commons"
+      }
+    ],
+    "mediaRef": "guqin",
+    "geography": {
+      "zh": "录音地点：英国伯明翰，位于底图以外。",
+      "en": "Recording location: Birmingham, UK, outside the atlas."
+    }
+  },
+  {
+    "id": "wu-opera-tune",
+    "title": {
+      "zh": "婺剧三五七唱腔",
+      "en": "San Wu Qi singing in Wu opera"
+    },
+    "kind": "vocal",
+    "time": {
+      "era": null,
+      "start": null,
+      "end": null,
+      "precision": "undated"
+    },
+    "period": {
+      "zh": "传统唱腔",
+      "en": "Traditional vocal tune"
+    },
+    "location": {
+      "name": {
+        "zh": "浙江东阳",
+        "en": "Dongyang, Zhejiang"
+      },
+      "coordinates": [
+        120.24,
+        29.29
+      ]
+    },
+    "description": {
+      "zh": "婺剧的三五七唱腔给赵松庭创作同名笛曲提供了音乐材料。",
+      "en": "Zhao Songting drew on a Wu opera vocal tune when making his flute solo of the same name."
+    },
+    "uncertainty": {
+      "zh": "名称和谱例对应特定资料中的版本。",
+      "en": "Names and readings follow the cited edition."
+    },
+    "sources": [
+      {
+        "id": "b-dongyang-san-wu-qi-1"
+      },
+      {
+        "id": "b-dongyang-san-wu-qi-2"
+      }
+    ]
+  },
+  {
+    "id": "miao-flight",
+    "title": {
+      "zh": "苗族飞歌",
+      "en": "Miao flying songs"
+    },
+    "kind": "vocal",
+    "time": {
+      "era": null,
+      "start": null,
+      "end": null,
+      "precision": "undated"
+    },
+    "period": {
+      "zh": "黔东南歌唱传统",
+      "en": "Southeastern Guizhou singing tradition"
+    },
+    "location": {
+      "name": {
+        "zh": "黔东南",
+        "en": "Southeastern Guizhou"
+      },
+      "coordinates": [
+        107.98,
+        26.58
+      ]
+    },
+    "description": {
+      "zh": "户外高声歌唱的声区和呼唤感也成为《苗岭的早晨》器乐写作的资源。",
+      "en": "The register and calling quality of outdoor singing provide material for the instrumental Morning in the Miao Hills."
+    },
+    "uncertainty": {
+      "zh": "作品借用音乐素材，尚无单一原歌可对应全曲。",
+      "en": "The evidence identifies a musical idiom rather than a single source song for the whole work."
+    },
+    "sources": [
+      {
+        "id": "south-flying-song"
+      },
+      {
+        "id": "south-miaoling-textbook"
+      }
+    ]
+  },
+  {
+    "id": "wait-lover",
+    "title": {
+      "zh": "《等阿哥》",
+      "en": "Waiting for My Love"
+    },
+    "kind": "tune",
+    "time": {
+      "era": null,
+      "start": null,
+      "end": null,
+      "precision": "undated"
+    },
+    "period": {
+      "zh": "赫哲族嫁令阔曲调",
+      "en": "Hezhe Jialingkuo tune"
+    },
+    "location": {
+      "name": {
+        "zh": "黑龙江饶河",
+        "en": "Raohe, Heilongjiang"
+      },
+      "coordinates": [
+        134.01,
+        46.8
+      ]
+    },
+    "description": {
+      "zh": "这一嫁令阔曲调可以换词演唱，与《狩猎的哥哥回来了》共用旋律材料。",
+      "en": "Alternate texts circulate on this Jialingkuo tune, also heard in The Hunter Has Returned."
+    },
+    "uncertainty": {
+      "zh": "名称和谱例对应特定资料中的版本。",
+      "en": "Names and readings follow the cited edition."
+    },
+    "sources": [
+      {
+        "id": "north-heze-tune-variants"
+      }
+    ]
+  },
+  {
+    "id": "zhang-erquan",
+    "title": {
+      "zh": "张沛坚演奏《二泉映月》",
+      "en": "Zhang Peijian’s Erquan Yingyue"
+    },
+    "kind": "recording",
+    "time": {
+      "era": "prc",
+      "start": 2011,
+      "end": 2011,
+      "precision": "year"
+    },
+    "period": {
+      "zh": "2011年上传，录制日期待考",
+      "en": "2011 upload, session date undetermined"
+    },
+    "location": null,
+    "description": {
+      "zh": "现有播放器使用张沛坚的演奏选段，另可查无锡采录的阿炳原声。",
+      "en": "The player uses an excerpt of Zhang’s interpretation. The Wuxi archive separately documents Abing’s performance."
+    },
+    "uncertainty": {
+      "zh": "仅上传事件有明确年份。",
+      "en": "Only the upload has a verified year."
+    },
+    "sources": [
+      {
+        "id": "b-erquan-yingyue-3"
+      },
+      {
+        "id": "abing"
+      }
+    ],
+    "mediaRef": "erquan-yingyue",
+    "geography": {
+      "zh": "录音文件未指明此次演奏地点。",
+      "en": "The recording credits give no session location."
+    }
+  },
+  {
+    "id": "hk-sizhu",
+    "title": {
+      "zh": "香港音乐事务处丝竹教学",
+      "en": "Teaching sizhu in Hong Kong"
+    },
+    "kind": "practice",
+    "time": {
+      "era": "prc",
+      "start": 1977,
+      "end": 1979,
+      "precision": "period"
+    },
+    "period": {
+      "zh": "20世纪70年代末",
+      "en": "Late 1970s"
+    },
+    "location": {
+      "name": {
+        "zh": "香港",
+        "en": "Hong Kong"
+      },
+      "coordinates": [
+        114.17,
+        22.32
+      ]
+    },
+    "description": {
+      "zh": "汤良德由北京赴港后在音乐事务处推动丝竹教学。杨伟杰亦记述当地吕培原等人的早期演出。",
+      "en": "Yeung documents the teaching of sizhu at the Music Office after Tang Liangde moved from Beijing, alongside earlier performances by Lui Pui-yuen."
+    },
+    "uncertainty": {
+      "zh": "此处记录教学活动。江南到香港的直达路线待考。",
+      "en": "This entry dates teaching activity. A direct Jiangnan–Hong Kong journey is unverified."
+    },
+    "sources": [
+      {
+        "id": "yeung-sizhu",
+        "pages": "58–59"
+      }
+    ]
+  },
+  {
+    "id": "sizhu-workshop",
+    "title": {
+      "zh": "汤家班丝竹工作坊",
+      "en": "Tang family sizhu workshop"
+    },
+    "kind": "event",
+    "time": {
+      "era": "prc",
+      "start": 2023,
+      "end": 2023,
+      "precision": "year"
+    },
+    "period": {
+      "zh": "2023年教学记录",
+      "en": "2023 teaching record"
+    },
+    "location": {
+      "name": {
+        "zh": "北京",
+        "en": "Beijing"
+      },
+      "coordinates": [
+        116.39,
+        39.9
+      ]
+    },
+    "description": {
+      "zh": "汤良兴用《中花六板》等讲解丝竹，学生合奏《老六板》等曲，讲习与舞台示范并行。",
+      "en": "Tang Liangxing demonstrated Zhonghua Liuban. Students played Lao Liuban and other pieces in a workshop combining demonstration and ensemble learning."
+    },
+    "uncertainty": {
+      "zh": "年份对应学院的活动报道。",
+      "en": "The year dates the conservatory’s workshop report."
+    },
+    "sources": [
+      {
+        "id": "ccom-sizhu-workshop"
+      }
+    ]
+  },
+  {
+    "id": "nanzhao-changan",
+    "title": {
+      "zh": "南诏乐舞在长安的宫廷呈演",
+      "en": "Nanzhao music at the Chang’an court"
+    },
+    "kind": "event",
+    "time": {
+      "era": "tang",
+      "start": 785,
+      "end": 805,
+      "precision": "period"
+    },
+    "period": {
+      "zh": "唐贞元年间（785–805）",
+      "en": "Tang, Zhenyuan reign (785–805)"
+    },
+    "location": {
+      "name": {
+        "zh": "长安",
+        "en": "Chang’an"
+      },
+      "coordinates": [
+        108.94,
+        34.26
+      ]
+    },
+    "description": {
+      "zh": "《南诏奉圣乐》经西川整理后呈于唐廷，舞队和器乐编排见于史籍。",
+      "en": "Nanzhao Fengsheng Yue was arranged in Xichuan and presented at the Tang court. Historical accounts describe its dancers and instrumental forces."
+    },
+    "uncertainty": {
+      "zh": "800年可系于献乐。《新唐书》卷二十二记德宗在麟德殿阅乐，未在该段单列阅乐日期。",
+      "en": "The offering is dated to 800. The account of the emperor hearing it in Linde Hall in Xin Tangshu, juan 22, gives no separate date for the hearing."
+    },
+    "sources": [
+      {
+        "id": "hist-nanzhao-music"
+      },
+      {
+        "id": "primary-xintangshu-liyue"
+      }
+    ]
+  },
+  {
+    "id": "canton-opera",
+    "title": {
+      "zh": "粤剧",
+      "en": "Cantonese opera"
+    },
+    "kind": "vocal",
+    "time": {
+      "era": null,
+      "start": null,
+      "end": null,
+      "precision": "undated"
+    },
+    "period": {
+      "zh": "珠江流域、香港与澳门",
+      "en": "Pearl River region, Hong Kong and Macao"
+    },
+    "location": {
+      "name": {
+        "zh": "广州",
+        "en": "Guangzhou"
+      },
+      "coordinates": [
+        113.26,
+        23.13
+      ]
+    },
+    "description": {
+      "zh": "粤语唱念、弦管伴奏和锣鼓共同组织舞台。戏班、会馆和电影留下不同的传播记录。",
+      "en": "Cantonese speech and song, strings, winds and percussion shape the stage action. Troupes, guilds and films document different modes of circulation."
+    },
+    "uncertainty": {
+      "zh": "地图使用地区参照点，史料所及为区域。",
+      "en": "The point locates the documented region at city scale."
+    },
+    "sources": [
+      {
+        "id": "unesco-yue-opera"
+      },
+      {
+        "id": "hist-qing-bawo"
+      }
+    ]
+  },
+  {
+    "id": "gaohu",
+    "kind": "practice",
+    "title": {
+      "zh": "高胡与广东音乐",
+      "en": "Gaohu in Cantonese music"
+    },
+    "time": {
+      "start": 1920,
+      "end": 1929,
+      "era": "roc",
+      "precision": "period"
+    },
+    "period": {
+      "zh": "20世纪20年代的乐器改革",
+      "en": "Instrumental experiments of the 1920s"
+    },
+    "location": {
+      "name": {
+        "zh": "珠三角",
+        "en": "Pearl River Delta"
+      },
+      "coordinates": [
+        113.26,
+        23.13
+      ]
+    },
+    "description": {
+      "zh": "香港中乐团把高胡的发展与司徒梦岩、吕文成的实践联系起来。高胡逐渐担起广东音乐的主奏。",
+      "en": "The HKCO attributes development of the gaohu to Situ Mengyan and Lui Man-shing. It took up a leading role in Cantonese music."
+    },
+    "uncertainty": {
+      "zh": "地图标示实践区域。乐团资料中取消的2020年音乐会只作为节目解说的出版背景。",
+      "en": "The map locates the regional practice. The HKCO note accompanied a cancelled 2020 concert."
+    },
+    "sources": [
+      {
+        "id": "hkco-gaohu"
+      },
+      {
+        "id": "gdm"
+      }
+    ]
+  },
+  {
+    "id": "xianhua-collect",
+    "kind": "event",
+    "title": {
+      "zh": "何仿采记六合《鲜花调》",
+      "en": "He Fang collects the Fresh Flowers Tune"
+    },
+    "time": {
+      "start": 1942,
+      "end": 1942,
+      "era": "roc",
+      "precision": "year"
+    },
+    "period": {
+      "zh": "1942年冬 · 采集",
+      "en": "Winter 1942 · Collection"
+    },
+    "location": {
+      "name": {
+        "zh": "南京六合",
+        "en": "Liuhe, Nanjing"
+      },
+      "coordinates": [
+        118.84,
+        32.34
+      ]
+    },
+    "description": {
+      "zh": "何仿在六合听李忠贤唱《鲜花调》并采记。后来整理时选留茉莉一节。",
+      "en": "He Fang collected Li Zhongxian’s Fresh Flowers Tune in Liuhe. His later edition retained the jasmine verse."
+    },
+    "uncertainty": {
+      "zh": "此日期对应采记。口传曲调的形成时间待考。",
+      "en": "The date is the collection event. The oral tune’s origin remains undated."
+    },
+    "sources": [
+      {
+        "id": "b-liuhe-molihua-1"
+      }
+    ]
+  },
+  {
+    "id": "zhedong-percussion",
+    "kind": "practice",
+    "title": {
+      "zh": "浙东锣鼓素材",
+      "en": "Eastern Zhejiang gong-and-drum material"
+    },
+    "time": {
+      "start": null,
+      "end": null,
+      "era": null,
+      "precision": "undated"
+    },
+    "period": {
+      "zh": "地方吹打与打击乐传统",
+      "en": "Regional percussion tradition"
+    },
+    "location": {
+      "name": {
+        "zh": "浙东",
+        "en": "Eastern Zhejiang"
+      },
+      "coordinates": [
+        121.55,
+        29.87
+      ]
+    },
+    "description": {
+      "zh": "李民雄创作《龙腾虎跃》时吸取浙东锣鼓素材。",
+      "en": "Li Minxiong drew on percussion from eastern Zhejiang when composing Dragon Leaps, Tiger Springs."
+    },
+    "uncertainty": {
+      "zh": "来源支持取材关系，不能据此指定全曲的单一原型。",
+      "en": "The source identifies a musical resource. No single prototype is established for the whole work."
+    },
+    "sources": [
+      {
+        "id": "hist-dragon-creation"
+      }
+    ]
+  },
+  {
+    "id": "shanghai-conservatory",
+    "kind": "event",
+    "title": {
+      "zh": "上海国立音乐院成立",
+      "en": "Founding of the National Conservatory"
+    },
+    "time": {
+      "start": 1927,
+      "end": 1927,
+      "era": "roc",
+      "precision": "year"
+    },
+    "period": {
+      "zh": "1927年 · 专业音乐教育",
+      "en": "1927 · Professional music education"
+    },
+    "location": {
+      "name": {
+        "zh": "上海",
+        "en": "Shanghai"
+      },
+      "coordinates": [
+        121.47,
+        31.23
+      ]
+    },
+    "description": {
+      "zh": "国立音乐院在上海成立，为现代专业演奏、作曲教学提供制度背景。",
+      "en": "The National Conservatory was founded in Shanghai, providing an institutional setting for professional performance and composition."
+    },
+    "uncertainty": {
+      "zh": "同城的乐团和学院各有其历史，联系限于教育背景的比较。",
+      "en": "Shanghai ensembles and the conservatory have distinct histories. The comparison is institutional."
+    },
+    "sources": [
+      {
+        "id": "hist-shcm-founding"
+      }
+    ]
+  },
+  {
+    "id": "early-pipa",
+    "title": {
+      "zh": "西域传入的梨形琵琶",
+      "en": "West and Central Asian pear-shaped lutes"
+    },
+    "kind": "practice",
+    "time": {
+      "era": "nanbei",
+      "start": 386,
+      "end": 534,
+      "precision": "period"
+    },
+    "period": {
+      "zh": "北魏时期的传入记录",
+      "en": "Arrival during Northern Wei"
+    },
+    "location": null,
+    "description": {
+      "zh": "大都会艺术博物馆据器物与图像将四弦琵琶追溯到西亚、中亚的形制。早期横抱，以拨子触弦。",
+      "en": "The Metropolitan Museum traces the four-string pipa to West and Central Asian models. Early players held it horizontally and used a plectrum."
+    },
+    "uncertainty": {
+      "zh": "文献只能支持大区之间的传入，沿途城市与传入年份待考。",
+      "en": "The evidence identifies regions and a period. Individual stops and a single year of arrival remain uncertain."
+    },
+    "sources": [
+      {
+        "id": "pipa"
+      }
+    ],
+    "geography": {
+      "zh": "西亚、中亚至中国北方，具体地点待考。",
+      "en": "West and Central Asia to northern China, with no established single departure point."
+    }
+  },
+  {
+    "id": "shanghai-sizhu-fieldwork",
+    "title": {
+      "zh": "上海丝竹乐社与韦慈朋的学艺",
+      "en": "Witzleben learns in Shanghai sizhu clubs"
+    },
+    "kind": "practice",
+    "time": {
+      "era": "prc",
+      "start": 1981,
+      "end": 1985,
+      "precision": "period"
+    },
+    "period": {
+      "zh": "1981–82及1984–85年在沪",
+      "en": "Shanghai visits in 1981–82 and 1984–85"
+    },
+    "location": {
+      "name": {
+        "zh": "上海",
+        "en": "Shanghai"
+      },
+      "coordinates": [
+        121.47,
+        31.23
+      ]
+    },
+    "description": {
+      "zh": "韦慈朋回忆在上海听乐社演奏、跟人学曲，并在1984年回到上海开展持续田野考察。",
+      "en": "Witzleben describes hearing music clubs, meeting musicians and learning local pieces in Shanghai. He returned in 1984 for extended fieldwork."
+    },
+    "uncertainty": {
+      "zh": "所列区间含两段访学，中间曾离沪。",
+      "en": "The range spans two visits with an interval away from Shanghai."
+    },
+    "sources": [
+      {
+        "id": "witzleben-sizhu",
+        "pages": "viii–x"
+      }
+    ]
+  },
+  {
+    "id": "cuhk-sizhu",
+    "title": {
+      "zh": "香港中文大学的丝竹合奏",
+      "en": "Sizhu ensemble at the Chinese University of Hong Kong"
+    },
+    "kind": "practice",
+    "time": {
+      "era": null,
+      "start": null,
+      "end": null,
+      "precision": "undated"
+    },
+    "period": {
+      "zh": "2007年退休前的教学",
+      "en": "Teaching before retirement in 2007"
+    },
+    "location": {
+      "name": {
+        "zh": "香港沙田",
+        "en": "Sha Tin, Hong Kong"
+      },
+      "coordinates": [
+        114.21,
+        22.42
+      ]
+    },
+    "description": {
+      "zh": "杨伟杰记述韦慈朋在香港中文大学指导中乐小组，并具体介绍他在上海所学的丝竹乐器。",
+      "en": "Yeung describes Witzleben’s Chinese instrumental group at CUHK and the sizhu instruments he studied in Shanghai."
+    },
+    "uncertainty": {
+      "zh": "资料给出退休年份，未逐一列出合奏课程的开课年份。",
+      "en": "Yeung dates retirement, leaving the exact years of the ensemble classes open."
+    },
+    "sources": [
+      {
+        "id": "yeung-sizhu",
+        "pages": "58–59"
+      }
+    ]
+  }
+]
