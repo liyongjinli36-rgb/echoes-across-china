@@ -399,6 +399,20 @@ class MusicAtlas extends window.HistoricalAtlasController {
     this.render();
   }
 
+  toggleMapItem(item, { connected = false } = {}) {
+    if (this.catalogItem(this.selection)?.id === this.catalogItem(item)?.id) {
+      this.stopAutoplay();
+      this.guideIndex = -1;
+      this.selection = null;
+      this.catalogView = null;
+      this.connections.reset(null);
+      this.render();
+      return;
+    }
+    if (connected) this.connections.go(item.id);
+    else this.selectItem(item, {keepTime:true});
+  }
+
   selectItem(item, { focus = false, reveal = true, keepTime = false } = {}) {
     const record = item.work ? this.recordsById.get(item.work) : item;
     if (!this.inRegion(item)) this.selectRegion('all');
@@ -885,7 +899,7 @@ class MusicAtlas extends window.HistoricalAtlasController {
         'data-music':item.id, 'aria-label':`${this.l(item.title)} · ${this.l(point.name)}`,
         'aria-pressed':String(this.catalogItem(this.selection) === item),
       },group);
-      const activate = () => this.selectItem(item, {keepTime:true});
+      const activate = () => this.toggleMapItem(item);
       pin.addEventListener('click', activate);
       pin.addEventListener('keydown', event => {
         if (event.key === 'Enter' || event.key === ' ') {

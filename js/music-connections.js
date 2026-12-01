@@ -741,7 +741,8 @@ export class ConnectionExplorer {
       if (root || routePlaces.has(itemId) || studyPlaces.includes(itemId)) {
         svg('text', { x: root ? 13 : 9, y: root ? -9 : 15 }, icon).textContent = a.l(point.name);
       }
-      activateSvg(icon, label, () => this.go(itemId));
+      activateSvg(icon, label, () => a.toggleMapItem(item, {connected:true}));
+      icon.setAttribute('aria-pressed', String(root));
     }
     if (activeEdge) {
       const colocated = coords.has(activeEdge.sourceId) && coords.has(activeEdge.targetId) &&
